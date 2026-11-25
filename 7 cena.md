@@ -14,7 +14,7 @@ Estaba de pie junto a su mesa, con una carpeta bajo el brazo. David tardó un se
 
 Se fue. David la siguió con la mirada hasta la puerta del despacho. Luego volvió a la pantalla.
 
-La miraba a menudo. No todo el tiempo; lo justo para que pareciera que miraba el ordenador. Gema hablaba por teléfono, discutía con un transportista, se reía con Elena. A David le parecía que se reía de otra manera cuando estaba con Elena. No sabía qué hacer con eso.
+La miraba a menudo, siempre vigilando que nadie se diera cuenta. No todo el tiempo; lo justo para que pareciera que miraba el ordenador. Gema hablaba por teléfono, discutía con un transportista, se reía con Elena. A David le parecía que se reía de otra manera cuando estaba con Elena. No sabía qué hacer con eso.
 
 Un día estaba siguiendo a Gema con la mirada cuando, al girar la cabeza, se topó con Elena. Estaba a su lado, con una carpeta en la mano, y lo miraba como si acabara de ver un unicornio.
 
@@ -26,7 +26,7 @@ Un día estaba siguiendo a Gema con la mirada cuando, al girar la cabeza, se top
 
 —Nada, nada.
 
-Elena siguió andando. David miró la pantalla. No había nada en la pantalla.
+Elena siguió andando. David miró la pantalla: no tenía ninguna ventana abierta. Alzó la vista hacia el despacho de Gema y volvió a bajarla.
 
 ***
 
@@ -34,7 +34,7 @@ Elena se apoyó en la mesa de Rafa.
 
 —¿Sabes qué? Que Gema va a ir a la cena de la dirección sin pareja.
 
-—Qué horror —dijo Rafa.
+—Qué horror —dijo Rafa con exagerada ironía.
 
 —Un error —dijo Elena—. Solo van los jefes y algún político. A esas cenas hay que ir con pareja.
 
@@ -58,31 +58,37 @@ Rafa se giró hacia la pantalla. Le temblaban los hombros.
 
 —¿Tú sabías esto? —preguntó David.
 
-—Yo no sé nada.
+—Por supuesto, yo no sabía nada y se alejó rápidamente.
 
 ***
 
 A las cuatro, un mensajero dejó un traje en recepción. David se lo probó en el baño. Le quedaba bien. Se miró en el espejo: azul oscuro, como los de antes. Se ajustó los puños. Se dijo que iba por compromiso. Se lo repitió despacio.
 
-La cena era en un hotel del centro. Un salón con lámparas de araña, un árbol de Navidad demasiado grande y una mesa larga con tarjetas. David llegó diez minutos tarde. Había dado dos vueltas a la manzana. Gema estaba al otro lado del salón, con un vestido negro y una copa en la mano. No parecía la misma persona.
+Gema se había ido a casa a cambiarse. David la recogió en un taxi. Cuando ella salió del portal, él abrió la puerta y se quedó mirándola. Llevaba un vestido negro y sonreía mientras se abrochaba el abrigo. A él le pareció una princesa de cuento de hadas. Se le ocurrió decírselo, pero no encontró las palabras.
 
-Gema lo vio y sonrió.
+—¿Me haces sitio? —preguntó ella.
 
-—Llegas tarde.
+David se apartó de golpe.
 
-—Diez minutos.
+—Sí. Perdona. Claro.
 
-—Para mí son veinte.
-
-Le miró el traje.
+Gema subió y le miró el traje.
 
 —Te queda bien.
 
-—Es de Elena.
+—Es de Elena. Bueno, no es suyo. Ella lo ha... —Se miró las mangas—. Lo ha conseguido.
 
-—Lo sé.
+—Me alegro. Pensaba que iba a tener que cenar rodeada de jefes.
 
-David se sentó a su lado. Había tres copas delante de cada plato. Cogió la de la izquierda. Gema le movió la mano hacia la derecha.
+—Sí, yo también.
+
+Gema lo miró. David notó que se le calentaban las orejas.
+
+—Quiero decir que me alegro de que no cenes sola. Yo no soy un jefe.
+
+—Eso espero —dijo ella, sonriendo.
+
+La cena era en un hotel del centro, en un salón con lámparas de araña, un árbol de Navidad demasiado grande y una mesa larga con tarjetas. David se sentó al lado de Gema. Había tres copas delante de cada plato. Cogió la de la izquierda. Gema le movió la mano hacia la derecha.
 
 —El agua está a la derecha —dijo, sin mirarlo.
 
@@ -170,13 +176,19 @@ Salas se quedó un segundo pensativo. Luego asintió despacio.
 
 —Seguro —dijo ella, y volvió a coger el tenedor.
 
-David la miró de reojo. Salas acababa de aceptar que el problema no era apretar a la plantilla, y parecía convencido de que la idea había salido de la mesa. David no habría sabido explicar en qué momento había ocurrido.
+Salas acababa de aceptar que el problema no era apretar a la plantilla, y parecía convencido de que la idea había salido de la mesa. David no habría sabido explicar en qué momento había ocurrido.
+
+Gema siguió hablando con el concejal. David se quedó mirándola: sus ojos, sus labios al hablar. Durante un momento no hubo nada más en el mundo que ella.
+
+Cuando levantó la vista, la mujer de los sesenta lo estaba mirando. Ella se señaló discretamente la comisura de los labios con la servilleta. David cogió la suya y se limpió la boca. Al apartarla, comprobó que no había ninguna mancha.
+
+La mujer sonrió y volvió a su plato.
 
 Al final de la cena, Salas levantó la copa.
 
 —Por la empresa. Y por la gente que la hace posible.
 
-Todos levantaron la copa. Gema también. David la miró. Ella tenía la vista fija en Salas.
+Todos levantaron la copa. Gema también. David la miró. Ella le devolvió la mirada y le sonrió antes de beber.
 
 ***
 
@@ -245,6 +257,10 @@ David la miró.
 —¿Y lo toleras?
 
 —Es divertido veros titubear a los nuevos.
+
+—Yo no te tenía miedo.
+
+—Lo sé, genio —dijo Gema, mirándolo de reojo.
 
 —Un poco cruel sí eres.
 

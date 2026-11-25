@@ -346,7 +346,11 @@ Al entrar, David encontró a una mujer frente al mostrador, buscando algo en el 
 
 —Espera un momento, por favor.
 
-La mujer cogió el teléfono. En la oficina había gente de pie junto a las mesas, mirando pantallas o hablando a la vez. Un hombre cruzó con una carpeta bajo el brazo.
+La mujer cogió el teléfono y, después de colgar, miró a David.
+
+—Perdona. Un camión ha tenido un accidente y estamos intentando sacar adelante la entrega. Hoy tenemos un día de locos.
+
+En la oficina había gente de pie junto a las mesas, mirando pantallas o hablando a la vez. Un hombre cruzó con una carpeta bajo el brazo.
 
 —¡El de Getafe no contesta! —gritó hacia el fondo.
 
@@ -448,17 +452,19 @@ Se alejó con la carpeta y David regresó a recepción con la hoja en la mano. A
 
 El lunes, Elena lo recibió en la oficina.
 
-—Tú eres David, ¿no? Soy Elena. Ven, te enseño esto antes de que empiecen a llegar los transportistas.
+—Tú eres David, ¿no? Soy Elena. Ven, te enseño esto antes de que empiecen a llegar los transportistas. ¿Cómo acabaste aquí?
 
-—Vine por Enrique. Él me habló del trabajo.
+—Vine por un amigo, Enrique. Él me habló del trabajo.
 
-—No me digas que te ha contado lo del ciclista profesional.
+—¿Enrique? ¿No me digas que te ha contado lo del ciclista profesional?
 
 Elena se rio.
 
-—Si yo te contara. ¿Todavía va contando ese chiste?
+—¿Todavía va contando ese chiste?
 
 —Me temo que sí.
+
+—Cualquier día de estos le daré un tirón de orejas y le diré que busque un chiste nuevo.
 
 Elena le enseñó las mesas de la oficina, la zona de recepción de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
 
@@ -478,11 +484,11 @@ Se sentó a su lado y le mostró dónde encontrar cada envío en el ordenador. D
 
 En la primera página había una mancha de café que tapaba parte de una fecha.
 
-—Esa fui yo —dijo Rafa, que acababa de pasar junto a ellos.
+—Esa mancha es mía —dijo Rafa, que acababa de pasar junto a ellos—. Se me cayó el café el viernes.
 
-—No te estaba preguntando —dijo Elena.
+—Por eso no dejamos las tazas encima de los albaranes —dijo Elena.
 
-—Ya, pero luego siempre me preguntáis.
+—Ahora ya lo sé.
 
 Elena buscó la fecha en el ordenador y la anotó en el margen. Después le pasó el bolígrafo a David.
 

@@ -316,4 +316,4 @@ Rafa esperó a que Elena se alejara.
 
 —¿Sí? ¿Y eso?
 
-—No conoces a Gema. —Rafa se mordió el labio—. Pero por menos que eso ha decapitado a unos cuantos.
+—No conoces a Gema. —Rafa se mordió el labio—. Por menos que eso ha decapitado a unos cuantos.
