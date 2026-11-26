@@ -58,11 +58,13 @@ Rafa se giró hacia la pantalla. Le temblaban los hombros.
 
 —¿Tú sabías esto? —preguntó David.
 
-—Por supuesto, yo no sabía nada y se alejó rápidamente.
+—Por supuesto, yo no sabía nada —dijo Rafa, y se alejó rápidamente.
 
 ***
 
 A las cuatro, un mensajero dejó un traje en recepción. David se lo probó en el baño. Le quedaba bien. Se miró en el espejo: azul oscuro, como los de antes. Se ajustó los puños. Se dijo que iba por compromiso. Se lo repitió despacio.
+
+Antes de marcharse, Gema le dio su dirección y quedaron en compartir un taxi hasta el hotel.
 
 Gema se había ido a casa a cambiarse. David la recogió en un taxi. Cuando ella salió del portal, él abrió la puerta y se quedó mirándola. Llevaba un vestido negro y sonreía mientras se abrochaba el abrigo. A él le pareció una princesa de cuento de hadas. Se le ocurrió decírselo, pero no encontró las palabras.
 
@@ -150,7 +152,7 @@ El concejal se inclinó hacia ella.
 
 El concejal se rio otra vez. Gema sonrió. David vio que se agarraba la servilleta con la mano izquierda.
 
-—Los fijos son los que tienen hipoteca, concejal —dijo David.
+—Un contrato fijo le permite a una persona pedir una hipoteca o hacer planes —dijo David—. Uno temporal no siempre.
 
 La mesa se quedó un segundo en silencio. La mujer del fondo no sonrió; miró primero a David y después a Gema, sin decir nada.
 
@@ -176,11 +178,11 @@ Salas se quedó un segundo pensativo. Luego asintió despacio.
 
 —Seguro —dijo ella, y volvió a coger el tenedor.
 
-Salas acababa de aceptar que el problema no era apretar a la plantilla, y parecía convencido de que la idea había salido de la mesa. David no habría sabido explicar en qué momento había ocurrido.
+Salas acababa de hacer suya la propuesta de Gema. David no habría sabido explicar en qué momento había ocurrido.
 
 Gema siguió hablando con el concejal. David se quedó mirándola: sus ojos, sus labios al hablar. Durante un momento no hubo nada más en el mundo que ella.
 
-Cuando levantó la vista, la mujer de los sesenta lo estaba mirando. Ella se señaló discretamente la comisura de los labios con la servilleta. David cogió la suya y se limpió la boca. Al apartarla, comprobó que no había ninguna mancha.
+Entonces se dio cuenta de que la mujer de los sesenta lo estaba mirando. Ella se señaló discretamente la comisura de los labios con la servilleta. David cogió la suya y se limpió la boca. Al apartarla, comprobó que no había ninguna mancha.
 
 La mujer sonrió y volvió a su plato.
 
@@ -260,13 +262,13 @@ David la miró.
 
 —Yo no te tenía miedo.
 
-—Lo sé, genio —dijo Gema, mirándolo de reojo.
+—Lo sé —dijo Gema, mirándolo de reojo.
 
 —Un poco cruel sí eres.
 
 —Lo justito.
 
-Siguieron andando. David se metió las manos en los bolsillos. El traje era bueno; no le apretaba.
+Siguieron andando. Un grupo de gente salió de una tienda con bolsas y tuvieron que hacerse a un lado. Gema esperó a que pasaran y retomó el paso junto a él. David se metió las manos en los bolsillos. El traje era bueno; no le apretaba.
 
 —¿No debería pedirte un aumento? —dijo.
 
@@ -290,7 +292,7 @@ Siguieron andando. David se metió las manos en los bolsillos. El traje era buen
 
 —Pero ¿cómo las sabe?
 
-—Pregúntaselo. Pero no creo que pueda explicártelo, no todo tiene una explicación lógica.
+—Pregúntaselo. Aunque no sé si sabrá explicártelo.
 
 David miró las luces de la calle. Luego miró a Gema.
 
@@ -302,7 +304,7 @@ David miró las luces de la calle. Luego miró a Gema.
 
 —Nunca me había pasado que alguien me manipulara así.
 
-—Eso crees, genio.
+—Seguro, genio.
 
 Gema se detuvo en la esquina. Había un taxi parado.
 
