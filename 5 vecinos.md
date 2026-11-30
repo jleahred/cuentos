@@ -456,7 +456,7 @@ El lunes, Elena lo recibió en la oficina.
 
 —Vine por un amigo, Enrique. Él me habló del trabajo.
 
-—¿Enrique? ¿No me digas que te ha contado lo del ciclista profesional?
+—¿No me digas que te ha contado lo del ciclista profesional?
 
 Elena se rio.
 

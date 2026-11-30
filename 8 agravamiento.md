@@ -438,7 +438,7 @@ David abrió la boca y volvió a cerrarla.
 
 —No necesariamente.
 
-—Y podrías entender cada nota de una canción sin saber explicar por qué te gusta. Estudiar sirve, claro que sirve. Pero hay cosas que no se agotan en la explicación.
+—Y podrías escuchar cada nota de una canción sin saber explicar por qué te gusta. Estudiar sirve, claro que sirve. Pero hay cosas que no se agotan en la explicación.
 
 —Sin intuición no habría médicos que supieran cuándo parar. Ni aviones que aterrizaran con niebla. Hay cosas que se pueden enseñar y otras que no caben en un libro. Los buenos médicos saben cosas que no siempre saben explicar. Los buenos jefes también. Y las personas que saben querer.
 
