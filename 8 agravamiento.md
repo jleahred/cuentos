@@ -20,10 +20,6 @@ Elena se detuvo.
 
 —Porque era importante para ella y le había fallado. Tenía que defender esos números en una reunión y yo los había mezclado. No quería que quedara en evidencia por mi culpa.
 
-—Pero se lo contaste.
-
-—Claro. Tenía que saberlo.
-
 Elena regresó a su sitio para atender una llamada. David abrió el primer archivo del día y comprobó una factura pendiente de Getafe. Acababa de anotar el importe cuando la puerta del despacho se abrió.
 
 Gema salió con unos papeles y preguntó algo a Rafa al pasar. Él le contestó sin levantar la vista y ella se rio. Después se acercó a la mesa de David.
