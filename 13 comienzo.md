@@ -1,4 +1,4 @@
-### 13. Comienzo
+### 13. Inicio
 
 Elena llevaba un rato mirando la pantalla cuando David se acercó a su mesa.
 
@@ -20,25 +20,19 @@ Elena abrió otro archivo. Allí estaban los tres, registrados dos veces.
 
 —Sí.
 
-—Pues yo llevo veinte minutos buscando.
-
-—Yo no tenía que abrir los archivos.
-
-—Ya. Y yo no tenía que sumarlos de cabeza.
-
 Elena corrigió las entradas y comprobó el total. Esta vez cuadraba. David se quedó mirando la pantalla un momento. Hacía meses que no podía retener una columna entera de cifras mientras buscaba combinaciones en ella. No había tenido que esforzarse: los números habían encajado solos.
 
 —Gracias —dijo Elena.
 
 —De nada.
 
-—Puedes quedarte ahí mientras termino. Por si acaso.
+—Puedes quedarte ahí mientras termino. Sólo por si acaso.
 
 David arrastró una silla y se sentó a su lado.
 
 ***
 
-Aquel sábado salió con la grupeta. Enrique seguía fuera; uno de los compañeros dijo que estaba de viaje y que volvería pronto. Pararon a desayunar en la cafetería de las tostadas pequeñas.
+Aquel sábado salió con la grupeta. Enrique no había venido; uno de los compañeros dijo que estaba de viaje y que volvería pronto. Pararon a desayunar en la cafetería de las tostadas pequeñas.
 
 —Falta Enrique —dijo uno—. ¿Quién va a contar el chiste?
 
@@ -119,7 +113,7 @@ Luego cogió el móvil, buscó el número antiguo de Marta entre sus notas y le 
 
 ***
 
-Aquella noche, Gema seguía pensando en la visita de Beatriz.
+Un par de noches después, Gema seguía pensando en la visita de Beatriz.
 
 —Nadie me había preguntado nunca qué quería yo —dijo—. Al menos, no de esa manera.
 
@@ -147,11 +141,9 @@ David apartó los platos y Gema le ayudó a recoger. Al dejar la tabla en la coc
 
 —¿Dónde había ido?
 
-—Unos días fuera. De vez en cuando le sale algún viaje.
+—Unos días fuera. De vez en cuando lo llaman para alguna charla, aunque dice que ya está jubilado.
 
-—Debe de ser muy bueno en lo suyo.
-
-—Lo es. Y no solo en eso. Es una de las personas más sabias que conozco.
+—Tiene más vida social que yo.
 
 Gema cogió la tabla y pasó el cuchillo por encima para reunir las migas.
 
@@ -185,7 +177,7 @@ David llegó diez minutos antes. Al entrar vio a Enrique sentado a una mesa para
 
 Enrique levantó la cabeza.
 
-—Hombre, David. Qué puntual.
+—Hombre, David. Tremenda casualidad.
 
 —He quedado a cenar aquí, pero he llegado pronto —dijo David—. ¿Ya has vuelto del viaje?
 
@@ -193,13 +185,13 @@ Enrique levantó la cabeza.
 
 David dejó la chaqueta en el respaldo y se sentó frente a él.
 
-—Me han dicho que has estado de viaje.
+—¿Y qué tal el viaje?
 
-—Sí. He tenido que escuchar a unos cuantos señores hablar durante horas. Algunos incluso sabían de lo que hablaban.
+—Bien. Me pidieron que dijera cuatro cosas en una charla y luego escuché a unos cuantos señores hablar durante horas. Algunos incluso sabían de lo que hablaban.
 
-—¿Y tú?
+—¿Solo cuatro cosas?
 
-—Yo los escuchaba. Alguien tenía que hacerlo.
+—A mi edad, si hablas más de veinte minutos la gente empieza a mirar el móvil por educación.
 
 El camarero se acercó. Saludó a Enrique y preguntó a David si quería algo. Él pidió agua.
 
@@ -215,15 +207,11 @@ Enrique levantó la copa.
 
 —Un gran avance.
 
-—Sí. He vuelto a leer cosas que hace unos meses no podía seguir. Y en la oficina estoy trabajando en el programa de rutas. Ahora veo algunas soluciones enseguida. Otras me las tiene que explicar Pilar.
+—Sí. He vuelto a leer cosas que hace unos meses no podía seguir. Y el programa de rutas de la oficina ya funciona solo: ahorra dos horas diarias en cada nave y me llevó una tarde dejarlo fino.
 
-—¿La de Getafe?
+—Eso vale bastante dinero.
 
-—La misma. La primera versión tenía un error y me lo señaló. Corregí otra cosa y se lo devolví.
-
-—¿Y qué hizo ella?
-
-—Señalarme el mismo error otra vez.
+—Supongo. —David se encogió de hombros—. Antes habría buscado a quién vendérselo. Ahora me sirve para que Carlos salga a su hora y para irme a cenar con Gema sin mirar el reloj.
 
 El camarero dejó el agua sobre la mesa. David esperó a que se alejara.
 
@@ -295,15 +283,15 @@ David sonrió. Enrique dejó la copa y miró el teléfono.
 
 —A lo mejor es buena persona.
 
-—Es lo más probable, eso es lo peor.
+—Eso es lo peor.
 
 David miró el reloj.
 
 —Yo he quedado aquí con Gema. Me va a presentar a su tío. Y después de oírte, me hace bastante menos gracia que hace cinco minutos.
 
-—¿Con Gema?
+—¿Ya salís juntos?
 
-—Sí. Empezamos a salir hace poco.
+—Desde hace poco.
 
 —Ya era hora.
 
@@ -339,4 +327,4 @@ David se levantó. Gema se inclinó y besó a Enrique en la mejilla.
 
 David miró a uno y a otra. Enrique cogió la copa. Gema dejó el bolso en la silla libre.
 
-—Vaya, ¿ya os habéis presentado? —dijo—. Aquí están mis dos hombres.
+—Vaya, ¿ya os habéis presentado?
