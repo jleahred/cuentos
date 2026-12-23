@@ -62,7 +62,7 @@ David sonrió mientras esperaban el coche.
 
 —Porque quieren al perro, David.
 
-—Por cierto, la cena ha sido extraordinaria. ¿Cuánto ha costado?
+—Por cierto, la cena ha sido espléndida. ¿Cuánto ha costado?
 
 —No tengo ni idea.
 
@@ -154,19 +154,15 @@ Marta se rio.
 
 —Marta...
 
-—Vale, vale. Pero ¿nunca has pensado en casarte? ¿Tener hijos?
+—Vale, vale. Pero a los treinta y dos años ¿ni siquiera se te pasa por la cabeza algo más estable?
 
 —No. Estoy muy bien como estoy.
 
-—Claro. Eres rico y tienes treinta y dos años. Puedes salir con las mujeres más bonitas del mundo. ¿Para qué complicarte la vida?
-
-—Veo que lo comprendes.
-
-—Perfectamente. Aunque hay algo que no entiendo.
+—Claro. Aunque hay algo que sigo sin entender.
 
 —Sorpréndeme.
 
-—¿Para qué quieres tanto dinero si nunca tienes tiempo para disfrutarlo?
+—¿Para qué quieres ganar tanto dinero si nunca tienes tiempo de gastarlo?
 
 —Disfruto de muchas cosas.
 
@@ -294,9 +290,9 @@ Llegó el coche. El chófer les abrió la puerta y ambos se acomodaron en el asi
 
 —Desde pequeño he sido diferente. En el colegio...
 
-—Ya conozco la historia, David. Ibas varios cursos por delante de tus compañeros y entraste en la universidad con quince años. ¿Me he dejado algo?
+—Ya me sé el discurso, David. La universidad a los quince años y todo lo demás. ¿Me dejo algo?
 
-—Mi extraordinaria memoria.
+—Mi memoria prodigiosa.
 
 —Por supuesto. Imperdonable olvido.
 
@@ -382,27 +378,7 @@ Marta lo miró.
 
 —Por eso prefiero trabajar solo siempre que puedo.
 
-—Y salir en bicicleta solo. Y vivir solo.
-
-—La soledad tiene sus ventajas. Schopenhauer lo comprendió perfectamente.
-
-—¿Quién?
-
-—Un filósofo alemán.
-
-—Ah. No me interesa.
-
-—Escribió cosas muy lúcidas sobre la gente.
-
-—David.
-
-—¿Qué?
-
-—Acabamos de cenar estupendamente. No me estropees la noche con otro filósofo.
-
-—Era un gran pensador.
-
-—No lo dudo. Pero yo prefiero tener amigos.
+—Y salir en bicicleta solo. Y vivir solo. Yo, en cambio, prefiero tener amigos.
 
 —Yo también tengo amigos.
 
@@ -472,7 +448,7 @@ Marta miró por la ventanilla.
 
 —Alguien tiene que cuidarte.
 
-—Reconozco que eres una asistente extraordinaria.
+—Reconozco que haces muy bien tu trabajo.
 
 —Gracias. Viniendo de ti, eso es casi una declaración de amor.
 
@@ -522,7 +498,7 @@ Marta se puso seria.
 
 —Ya lo hemos hablado. Quiero empezar una nueva vida.
 
-—Aquí tienes un trabajo extraordinario.
+—Aquí tienes un puesto inmejorable.
 
 —Lo sé.
 

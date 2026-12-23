@@ -42,7 +42,7 @@ Es divertida y afectuosa, pero también tiene inseguridades y derecho a enfadars
 
 Médico jubilado de gran prestigio y aficionado al ciclismo, de humor irónico, que se presenta como «ciclista profesional» porque cobra una pensión y monta en bicicleta. Es observador, escucha a David y lo hace pensar sin dejar de bromear. Su experiencia médica le permite sospechar una posible causa del soplo y los demás síntomas; lo remite a Ferrer en lugar de presentar su sospecha como un diagnóstico definitivo.
 
-Habla con David sobre los límites de la lógica, la intuición, la experiencia y el conocimiento que no siempre cabe en un modelo. No plantea que los números no sirvan: insiste en que también hay que escuchar y preguntarse qué falta en ellos. Es el padrino de Gema y la crió; el relato oculta hasta el final que el tío de Gema y el amigo ciclista de David son la misma persona, aunque deja pistas.
+Cuestiona con ironía que David intente reducirlo todo a una pizarra y confunda la lógica —la herramienta— con la cabeza entera. Es el padrino de Gema y la crió; el relato oculta hasta el final que el tío de Gema y el amigo ciclista de David son la misma persona, apoyándose en una pista falsa honesta (David da por hecho desde el primer día que la ahijada de Enrique en la oficina es Elena).
 
 ### Marta y Clara
 
@@ -86,15 +86,15 @@ Las primeras pruebas no ofrecen una explicación clara. Al volver al trabajo, Da
 
 ### 4. Fondo
 
-David se aísla y abandona sus rutinas. Una demostración matemática de su juventud, cuyo paso «evidente» ahora le cuesta entender, y la dificultad para recordar el nombre de un profesor hacen tangible su pérdida. Se descubre riendo ante un concurso que antes habría despreciado y experimenta en el banco la paciencia condescendiente que él mismo utilizaba. No logra pedir ayuda a Marta.
+David se aísla y abandona sus rutinas. Una demostración matemática de su juventud, cuyo paso «evidente» ahora le cuesta toda la tarde entender, y la dificultad para recordar el nombre del profesor Gutiérrez hacen tangible su pérdida. Deja la televisión encendida a todas horas para tapar el soplo y experimenta en el banco la paciencia condescendiente que él mismo utilizaba. No logra pedir ayuda a Marta.
 
-En una escena especialmente oscura se queda bajo el agua de la piscina más tiempo del que debería, antes de salir a respirar. Al día siguiente la vacía. Transcurrido alrededor de un año y medio desde el desmayo, las cuentas lo obligan a abandonar la casa. Vende o deja atrás casi todo, pero se lleva la bicicleta y el cuaderno del seminario.
+Transcurrido alrededor de un año y medio desde el desmayo, el alquiler y los gastos lo obligan a rescindir el contrato de la casa. Malvende o deja atrás casi todo y alquila un piso pequeño en otro barrio, llevándose la bicicleta y el cuaderno del seminario.
 
 ### 5. Vecinos
 
 David llega a un piso pequeño y rompe sus vínculos digitales con el pasado. Conoce a Luis y a sus hijos, Dani y Lucía; al principio rechaza la ayuda y se irrita por el ruido. Luis acaba arreglándole la puerta del trastero. Al volver a salir en bicicleta, David conoce a Enrique y a su grupeta. Enrique escucha lo del soplo y le habla de una vacante en la empresa donde trabaja su ahijada.
 
-David acude a una entrevista improvisada en plena actividad de la nave. Gema lo contrata para ayudar con envíos y documentación. El primer día, Elena le enseña el trabajo y le presenta a Rafa; David ya tiene dificultades con una tarea sencilla.
+David acude a una entrevista improvisada en plena actividad de la nave. Gema lo contrata para ayudar con envíos y documentación. El primer día, Elena le enseña el trabajo, reconoce entre risas el chiste del «ciclista profesional» de Enrique —por lo que David asume que ella es la ahijada— y le presenta a Rafa; David ya tiene dificultades con una tarea sencilla.
 
 ### 6. Calma
 
@@ -110,13 +110,13 @@ Después pasean y hablan de la presentación, de cómo Gema contrató a David y 
 
 ### 8. Agravamiento
 
-David no deja de pensar en Gema y confunde sus nuevas distracciones con otro empeoramiento. Elena le sugiere que la invite a salir. En una taberna se encuentra con Enrique y termina contándole su historia, sus síntomas y lo que siente por Gema.
+David se queda en blanco ante Gema con una factura abierta delante y mezcla albaranes de Móstoles y Getafe; mientras Elena ve con humor su despiste, él cree asustado que su deterioro neurológico está empeorando otra vez. En una taberna se encuentra con Enrique y termina contándole su historia, sus síntomas y lo que le ocurre cuando Gema se acerca.
 
-Enrique distingue entre la enfermedad previa y el enamoramiento. Por el soplo pulsátil y otros síntomas sospecha una posible fístula y le da el contacto de Ferrer. También conversan sobre su infancia y adolescencia, la incertidumbre, la intuición y los límites de los modelos. David reconoce al final que está enamorado y no sabe qué hacer.
+Enrique distingue entre la enfermedad previa y lo que le pasa con Gema. Descubre que David nunca mencionó el soplo pulsátil a los cinco neurólogos que consultó, comprueba que el ruido disminuye al comprimir en el cuello, sospecha una fístula y le anota el teléfono directo de la doctora Ferrer. Después le diagnostica su segunda «patología»: está enamorado por primera vez tras haberse saltado la adolescencia, y usa su miedo como acicate para que no huya.
 
 ### 9. Pánico
 
-Ferrer examina a David y, tras una angiografía, confirma la fístula arteriovenosa dural. Le recomienda una intervención para cerrarla y le explica que puede haber recuperación total o parcial, secuelas graves o muerte. David intenta asimilar el diagnóstico: teme morir o sufrir secuelas graves y no quiere poner a Gema en esa situación. También teme perder lo que acaba de descubrir con ella.
+Ferrer examina a David y solicita una angiografía. Mientras espera la prueba en la oficina, Elena lo pilla embobado mirando a Gema, se burla de que está como un adolescente y lo empuja a invitarla a un café; él no se atreve a enviar el mensaje. Días después, Ferrer confirma la fístula arteriovenosa dural, recomienda intervenir y le explica los riesgos (recuperación total o parcial, secuelas graves o muerte). David intenta asimilar el diagnóstico: teme morir o sufrir secuelas graves y no quiere poner a Gema en esa situación. También teme perder lo que acaba de descubrir con ella.
 
 David y Gema vuelven a compartir tiempo y se acercan. Cuando ella intenta besarlo, él se aparta: teme morir o quedar con secuelas graves y no quiere que Gema tenga que pasar por ello; también lo inquieta quién será si recupera su capacidad. Gema interpreta su reacción como falta de interés. Él no consigue explicarse y la distancia entre ambos crece.
 
@@ -136,10 +136,10 @@ Durante la espera, Gema busca información sobre el pasado de David y reconoce s
 
 Durante la recuperación, David y Gema retoman la conversación sobre su pasado y sobre lo que él ocultó. Ella comparte la historia de sus padres y de quienes la criaron. En una salida juntos se besan y comienzan su relación. David regresa al trabajo, aunque todavía se cansa y su recuperación es gradual.
 
-La empresa ha sido vendida a Valnera. Beatriz Montes visita la oficina, explica que investiga las cuentas y revela que Salas y Vidal habían recomendado despedir a Gema y David; ella ha despedido a ambos directivos. Ha observado la cena de Navidad y escuchado la llamada de Salas a David. Valora los resultados y la colaboración del equipo, y pide a Gema que piense qué quiere para su futuro. David sigue trabajando en el programa de rutas y Pilar continúa señalándole errores.
+La venta de la empresa a Valnera, que llevaba semanas paralizando decisiones de la matriz, se hace oficial. Beatriz Montes visita la oficina, explica que auditan las cuentas y revela que Salas y Vidal habían pedido despedir a Gema y David; ella ha despedido a ambos directivos. Estaba en la cena de Navidad y también en el despacho de Salas cuando este puso el manos libres y David lo mandó al infierno. Valora los resultados y la cohesión del equipo, deja la zona bajo su dependencia directa y pide a Gema que piense qué quiere para su futuro. David sigue puliendo el programa de rutas y Pilar continúa señalándole errores.
 
 ### 13. Comienzo
 
 David advierte que ha recuperado capacidades: ayuda a Elena con unas cifras, recuerda datos sin esfuerzo y comprende enseguida el paso del viejo cuaderno. Sigue disfrutando de la grupeta, los cómics y sus compañeros. Escribe a Marta para decirle que tenía razón y que está bien.
 
-Gema le anuncia que su tío quiere conocerlo. David llega al restaurante y encuentra allí a Enrique. Hablan de su recuperación, de la vida que ha elegido y de las personas a las que antes habría llamado tontas. Enrique menciona al novio de su ahijada y bromea con que no le gusta. Cuando llega Gema y saluda a Enrique como su tío, David comprende que los dos son la misma persona.
+Gema anuncia a David que su tío ha vuelto de viaje y quedan los tres directamente en un restaurante del barrio. David llega diez minutos antes y encuentra a Enrique sentado a una mesa para tres. Hablan de su recuperación completa, de la vida que ha elegido y del cariño con que ahora se incluye entre aquellos a quienes antes llamaba tontos. Enrique comenta que su ahijada tiene novio y bromea con que no le gusta sin que se lo hayan presentado. Cuando llega Gema y besa a Enrique llamándolo «tío», David ata todos los cabos.

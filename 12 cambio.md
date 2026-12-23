@@ -72,7 +72,7 @@ David miró la azul. Rafa había dejado dentro un bocadillo envuelto en papel de
 
 David dejó el bocadillo en la mesa de Rafa. Todavía se cansaba antes de lo que quería admitir. A veces encontraba una palabra al primer intento y otras tenía que esperarla. Nadie le había pedido que resolviera un problema difícil y él tampoco lo había buscado.
 
-El miércoles llegó la noticia de que habían vendido la empresa. A media mañana, la oficina entera sabía que los compradores estaban revisando las cuentas y nadie sabía qué pensaban hacer después.
+El miércoles se hizo oficial lo que llevaba semanas paralizando cualquier movimiento en la matriz: habían vendido la empresa. A media mañana, la oficina entera sabía que los compradores llevaban días revisando las cuentas y nadie tenía claro qué pensaban hacer después.
 
 —Mi primo estuvo en una empresa que compraron —dijo Rafa.
 
@@ -236,25 +236,23 @@ Gema levantó la vista de golpe.
 
 —¿Qué?
 
-—Salas nos mandó un informe para justificar el recorte aquí. Y un correo quejándose de un administrativo tuyo «indisciplinado» que le colgó el teléfono cuando le ofreció un puesto por encima de ti. Parece que tu chico le dijo que se fuera al infierno.
+—Salas nos entregó un informe para justificar el recorte aquí —explicó Beatriz—. Aquel viernes yo estaba en su despacho cerrando datos de la compra cuando le avisaron de que habíais salvado las entregas de Getafe. Quiso presumir delante de mí de cómo fichaba talento, puso el manos libres y llamó a tu administrativo para ofrecerle tu puesto. El chico le dijo que se fuera al infierno y le colgó.
 
-—¿Lo puso por escrito?
+Gema abrió los ojos.
 
-—Con bastante indignación. Y sin darse cuenta de lo que estaba contando. —Beatriz esbozó una sonrisa breve—. Además, estuve en la cena de Navidad, un par de sillas más allá de Vidal. Vi quién defendió a su gente y quién se miró el reloj.
+—¿Delante de ti?
+
+—Delante de mí. El lunes pidió su cabeza por indisciplinado. —Beatriz esbozó una sonrisa breve—. Además, ya os había visto en la cena de Navidad, un par de sillas más allá de Vidal. Vi quién defendió a su gente y quién se miró el reloj.
 
 Gema soltó el aire de golpe y se le escapó una risa.
 
-—A David apenas lo conocía entonces.
-
-—Pues ya apuntaba maneras. Me cae bien ese muchacho.
-
-—David fue a Getafe a ayudar cuando no teníamos tiempo ni gente. Hizo un programa para organizar las rutas, pero preguntó a Carlos y a Pilar antes de dar nada por bueno. Y Elena y Rafa se pasaron días buscando soluciones desde aquí. Carlos conoce aquella nave mejor que nadie. Pilar sabe lo que falta antes de que los demás lo echen en falta.
+—Aquel viernes lo sacaron adelante entre todos, los de aquí y los de Getafe. David se dejó la piel allí con Carlos y Pilar.
 
 —¿Y tú?
 
 —¿Yo qué?
 
-—Me has hablado de todos ellos.
+—Acabo de salvarte el puesto y solo me hablas de ellos.
 
 —Yo intenté que tuvieran lo que necesitaban.
 
@@ -316,21 +314,13 @@ Gema esperó a que doblara la esquina.
 
 Beatriz sonrió y cogió el segundo café.
 
-—En tu presentación las previsiones estaban redondeadas. La mayoría de los informes que he visto traen decimales hasta para las estimaciones de dentro de tres años.
+—En tu presentación las previsiones estaban redondeadas. La mayoría de los informes que me pasan traen decimales hasta para adivinar qué pasará dentro de tres años.
 
-—Mi tío me enseñó que el exceso de precisión no es honesto.
+—Manías de mi tío. Dice que poner tantos decimales solo sirve para disimular que no sabemos tanto.
 
-Beatriz probó el café. Gema esperó a que continuara.
+Beatriz probó el café y asintió.
 
-—Mis compañeros han encontrado que tu equipo ha trabajado por un objetivo común incluso cuando podía salir perdiendo. No sé si tú lo llamarías mérito, pero yo quería ver por qué pasaba eso.
-
-—Ellos decidieron hacerlo.
-
-—Sí. Y me gustaría que siguieran pudiendo decidir cosas aquí.
-
-Gema sujetó el vaso por el borde. Estaba demasiado caliente.
-
-—Quería conocer de cerca a mi nuevo talento. Como te he comentado, durante un tiempo habrá un vacío arriba y dependerás directamente de mí.
+—Tiene buen criterio tu tío. —Sujetó el vaso un momento—. Durante un tiempo habrá un vacío arriba y quiero que esta zona dependa directamente de mí, sin nadie que os cambie la manera de trabajar.
 
 —Entonces eres mi nueva jefa.
 

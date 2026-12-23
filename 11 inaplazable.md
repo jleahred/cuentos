@@ -88,7 +88,7 @@ Gema esperó.
 
 —¿Y viniste a nuestra oficina?
 
-—Después de pasar bastante tiempo encerrado en casa. Un amigo ciclista me habló del puesto. Fue él quien me habló de Ferrer.
+—Después de pasar bastante tiempo encerrado en casa. Me mudé al barrio y me enteré de que buscabais a alguien.
 
 Gema asintió despacio. Él siguió mirando sus manos.
 
@@ -158,61 +158,37 @@ Gema volvió a su silla. Sacó el teléfono y escribió a Elena: «Aún no ha sa
 
 Elena le preguntaba si quería que fuera. Esta vez Gema escribió que sí. Después llamó a su tío. Él le dijo que iba para allá.
 
-Empezó a repasar la última conversación. David había dicho que tenía miedo de volver a ser el de antes. Ella había pensado en las fotos, en las mujeres, en la forma en que él había mirado a la cámara. Ahora le parecía una estupidez. Podía no volver a verlo despierto y ella había estado preocupada por si dejaba de gustarle, no era una supermodelo.
+Empezó a repasar la última conversación. David había dicho que tenía miedo de volver a ser el de antes. Ella había pensado en las fotos, en las mujeres, en la forma en que él miraba a la cámara. Ahora le parecía una estupidez. Podía no volver a verlo despierto y ella había estado preocupada por si dejaba de gustarle: ella no era una supermodelo.
 
-Se levantó para ir a buscar agua. Frente a la máquina tardó en encontrar una moneda. Mientras esperaba a que cayera la botella, pensó que, si salía adelante, no iba a pedirle nada. Le daría igual que se marchara, que recuperara su antigua vida, que no quisiera volver a verla. Solo quería que saliera.
+Se levantó para ir a buscar agua. Frente a la máquina tardó en encontrar una moneda. La botella quedó atrapada a mitad de caída. Gema golpeó el cristal con la palma. Un hombre se volvió a mirarla; ella pidió perdón, aunque el hombre no había dicho nada, y golpeó otra vez, más fuerte. La botella cayó.
 
-La botella quedó atrapada. Gema golpeó la máquina con la palma. Un hombre se volvió a mirarla. Ella pidió perdón, aunque el hombre no había dicho nada, y golpeó otra vez, más fuerte. La botella cayó.
-
-En la sala encontró a Elena junto a las sillas, con el abrigo puesto y el bolso colgado del hombro. Gema fue hacia ella. No llegó a decirle nada: Elena la abrazó y Gema se agarró a su abrigo.
+Al volver a la sala encontró a Elena junto a las sillas, con el abrigo puesto y el bolso colgado del hombro. Gema fue hacia ella. No llegó a decirle nada: Elena la abrazó y Gema se agarró a su abrigo.
 
 —Tarda mucho —dijo.
 
 —Ya lo sé.
 
-Se sentaron juntas. Elena se quedó a su lado, mirando la puerta con ella.
+Se sentaron juntas. Gema desenroscó el tapón de la botella y volvió a cerrarlo sin beber. Elena le cogió la mano y ninguna de las dos habló; Gema había dejado de contar los minutos, pero miraba el reloj de la pared cada vez que se abría la puerta del fondo.
 
-—Me ha dicho que tenía miedo de que volviera a ser como antes —dijo Gema.
-
-Elena no contestó enseguida.
-
-—¿Y él qué ha dicho?
-
-—Que también tenía miedo.
-
-Gema desenroscó el tapón de la botella y lo volvió a cerrar sin beber.
-
-—He pensado que me daba igual si se iba. Con tal de que estuviera bien. Pero no me da igual. Quiero que esté bien y quiero que se quede.
-
-—Claro que quieres que se quede.
-
-—Y hace un rato he pensado que, si no recuperaba todo, a lo mejor... —Gema dejó la botella en el suelo—. No quiero que le pase nada. No quiero que pierda nada más.
-
-Elena le cogió la mano. Gema miró la puerta otra vez. Había dejado de contar los minutos; ahora miraba la hora cada vez que se abría.
-
-Su tío llegó poco después. Llevaba el abrigo abierto y las gafas torcidas. Gema se levantó y él la abrazó sin preguntar. Después saludó a Elena, que dijo que iría a buscar café.
+Su tío llegó poco después. Llevaba el abrigo abierto y las gafas un poco torcidas. Gema se levantó y él la abrazó sin hacer preguntas. Después saludó a Elena, que se excusó para ir a buscar unos cafés.
 
 —No sé nada más —dijo Gema cuando se quedaron solos—. Me han dicho que sigue dentro.
 
 Su tío se sentó junto a ella. Tenía las manos frías. Gema se las cogió entre las suyas y las frotó, como hacía de pequeña. Él la dejó hacer.
 
-—Me ha contado cómo era antes —dijo ella—. Se creía mejor que los demás. Mucho mejor. Dice que cuando llegó a la oficina nos miraba por encima del hombro.
+—Me ha contado cómo era antes —dijo ella—. Dice que cuando llegó a la oficina pensaba que éramos todos tontos, incluida yo.
 
 —¿Y tú qué piensas?
 
-—Que a veces sigue siendo un pesado. Que pregunta demasiado cuando algo le interesa y no escucha nada cuando no. —Gema sonrió un instante—. Y que se quedó conmigo hasta tarde el día que no sabía cómo sacar adelante una presentación. No tenía por qué hacerlo.
+—Que a veces sigue siendo un pesado. Que pregunta demasiado cuando algo le interesa y no escucha nada cuando no. —Gema sonrió un instante—. Y que una mañana arregló con Elena toda mi presentación antes de que yo llegara y ni siquiera quiso llevarse el mérito. O que esta semana se ha dejado la espalda por todos en Getafe.
 
 —¿Se lo has dicho?
 
-—Le he dicho que yo conozco al de ahora. Pero luego he visto unas fotos suyas. Sale en galas, con mujeres guapísimas. Una era actriz; a las otras no las conozco. —Se alisó el pantalón sobre las rodillas—. No sé si eran parejas suyas o no. Me he puesto a mirarlas como una idiota, intentando averiguarlo.
+—Le he dicho que yo conozco al de ahora. Pero luego he buscado su nombre en el móvil. Sale en galas, de esmoquin, con mujeres guapísimas. Una era actriz. —Se alisó el pantalón sobre las rodillas—. Yo no sabría ni qué ponerme en un sitio así. No paro de pensar que, si recupera su vida de antes, me mirará como nos miraba el primer día.
 
-—¿Y qué has averiguado?
+Su tío miró hacia el pasillo. Al otro lado de la puerta batiente sonaron unas ruedas y los dos levantaron la cabeza. Pasó una camilla con una mujer mayor. Gema esperó a que se alejara.
 
-—Nada. Que son guapísimas y que yo no me parezco a ellas. Y además me dijo que cuando llegó a la oficina pensaba que éramos todos tontos, incluida yo. No paro de pensar que, si vuelve a ser como antes, me mirará así otra vez.
-
-Su tío miró la puerta. Al otro lado se oyeron unas ruedas y los dos levantaron la cabeza. Pasó una camilla con una mujer mayor. Gema esperó a que se alejara.
-
-—Hace un rato he pensado que ojalá no cambiara —dijo—. Que se quedara como está, conmigo. Y está ahí dentro intentando salir adelante. ¿Qué clase de persona piensa eso?
+—Hace un rato he pensado que ojalá no cambiara —dijo en voz muy baja—. Que se quedara como está, conmigo. Y está ahí dentro jugándose la vida. ¿Qué clase de persona piensa eso?
 
 —Una que tiene miedo.
 
@@ -226,47 +202,29 @@ Gema lo miró. Había esperado que le dijera que no.
 
 —No he dicho que seas solo eso. ¿Qué quieres que pase?
 
-—Que salga. Que esté bien. Todo lo bien que pueda estar.
+—Que salga. Que esté todo lo bien que pueda estar.
 
 —¿Aunque no se quede contigo?
 
-Gema miró sus manos. Una uña tenía un borde de tinta azul que no había conseguido quitarse.
+Gema se miró las manos. En una uña todavía le quedaba un borde fino de tinta azul.
 
-—Sí. Aunque no se quede conmigo. —Tragó saliva—. Pero me dolería mucho.
+—Sí. Aunque no se quede conmigo. —Tragó saliva—. Pero me dolería muchísimo.
 
-—Claro.
+—Claro. —Su tío hizo una pausa—. A veces parece que él mismo cree que todo lo bueno que ha hecho estos meses solo ha ocurrido porque estaba enfermo. La cabeza que tenía antes no va a borrar lo que ha vivido aquí. Si sale bien, tendrás que conocer al que ya no necesita tanta ayuda. Y él tendrá que aprender a no esconderte las cosas.
 
-—No sé si él podría quererme como era antes. Dice que ni siquiera se fijaba en personas como yo. Las mujeres de las fotos parecían pertenecer a su mundo. Yo no sabría ni qué ponerme para ir a una de esas galas.
+Gema guardó silencio. Pensó en David apartándose de ella en aquella esquina y en su mano buscándola en el suelo del despacho.
 
-—Antes no te conocía.
+—Me enfadé con él por callárselo —dijo—. Y luego me dijo que quería estar siempre a mi lado y ya no supe si tenía derecho a seguir enfadada.
 
-—¿Y si conocerme no basta?
-
-Gema miró un momento el suelo.
-
-—Siempre me has dicho que no conseguir algo no es fracasar, que fracasar es no intentarlo. Pero ahora me da miedo hasta eso.
-
-Su tío se tomó un momento.
-
-—No lo sabes. Ni él tampoco. Pero tampoco sabe ahora todo lo que va a aprender después, ni tú lo que vas a aprender de él. La cabeza que tenía antes no puede borrar lo que ha vivido estos meses.
-
-—A veces parece que cree que lo que ha vivido no es suyo. Como si solo hubiera pasado porque estaba enfermo.
-
-—A lo mejor tiene que descubrirlo. Tú has conocido a un hombre que necesita ayuda. Si sale de ahí, conocerás también al que ya no la necesita tanto. Y él tendrá que aprender a conocerte sin esconderte cosas.
-
-Gema se quedó callada. Pensó en David apartándose de ella aquella noche y en la mano que había buscado la suya en el suelo de la oficina. Había querido preguntarle por qué no le había contado nada. Todavía quería hacerlo.
-
-—Me enfadé con él por callárselo —dijo—. Y después me dijo que lo que más desea es estar conmigo y ya no sabía si tenía derecho a estar enfadada.
-
-—Puedes estarlo. Y cuando despierte puedes decírselo.
+—Puedes estarlo. Y cuando despierte se lo dices.
 
 —Si despierta.
 
-Su tío le rodeó los hombros con el brazo. Esta vez no intentó responder.
+Su tío le rodeó los hombros con el brazo y no intentó añadir nada.
 
-Elena volvió con tres cafés. Se los repartió y se sentó al otro lado de Gema. El de ella se enfrió sin que llegara a probarlo. El tío de Gema se levantó un momento para ir al servicio.
+Elena regresó con tres vasos de café. Los repartió y se sentó al otro lado de Gema; el suyo se enfrió sin que llegara a probarlo. Poco después, el tío de Gema se levantó para acercarse al servicio.
 
-Cuando por fin salió Ferrer, las dos se levantaron. La doctora tenía marcas en la cara donde había llevado la mascarilla. Al volver por el pasillo, el tío de Gema se detuvo a unos pasos; Ferrer lo miró un segundo, asintió en silencio y siguió hablando con Gema.
+Cuando por fin se abrió la puerta y salió Ferrer, Gema y Elena se pusieron en pie de golpe. La doctora tenía las marcas de la mascarilla aún hundidas en las mejillas. Al fondo del pasillo, el tío de Gema volvía del servicio y se detuvo a varios metros, a espaldas de su sobrina; Ferrer lo vio un instante por encima del hombro de Gema, asintió apenas y empezó a hablarles.
 
 —Hemos terminado —dijo—. Ha habido una complicación durante el procedimiento y nos ha llevado más tiempo del previsto. Ha sido difícil, pero hemos conseguido cerrar la fístula.
 
@@ -292,7 +250,7 @@ Gema asintió. Quería preguntarle si creía que iba a despertar, pero Elena no 
 
 ***
 
-Cuando David despertó, había una enfermera junto a él. Le preguntó su nombre y le pidió que moviera las manos. Él obedeció. Tenía la boca seca y quería saber dónde estaba Gema, pidió agua.
+Cuando David despertó, había una enfermera junto a él. Le preguntó su nombre y le pidió que moviera las manos. Él obedeció. Tenía la boca seca y quería saber dónde estaba Gema. Pidió agua.
 
 La enfermera le humedeció los labios y le dijo que la intervención había terminado. Más tarde, Ferrer fue a verlo. Le explicó que habían conseguido cerrar la fístula, pero que había surgido una complicación y tendrían que vigilarlo y hacerle más pruebas. David le preguntó si volvería a pensar como antes.
 

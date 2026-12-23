@@ -118,13 +118,9 @@ Se levantaba temprano, hacía ejercicio y dedicaba varias horas al estudio. Comp
 
 Algunos días conseguía trabajar con bastante normalidad. Otros apenas podía concentrarse.
 
-Una mañana resolvió un problema que llevaba varios días intentando comprender. Se sintió extraordinariamente satisfecho.
+Una mañana consiguió cerrar una demostración que se le había resistido durante tres días. Soltó el lápiz y respiró hondo: seguía siendo capaz.
 
-Había encontrado la solución.
-
-Seguía siendo capaz.
-
-Pero al día siguiente fue incapaz de recordar parte del razonamiento.
+A la mañana siguiente intentó reconstruirla y no recordó la mitad de los pasos.
 
 ***
 
@@ -166,7 +162,7 @@ David las examinó.
 
 —En absoluto. Son resultados bastante buenos.
 
-—Hace unos años habría obtenido puntuaciones extraordinariamente superiores.
+—Hace dos años habría estado en el techo de cada escala.
 
 —No tenemos pruebas anteriores con las que comparar.
 
@@ -300,7 +296,7 @@ David examinó las cifras.
 
 El asesor esperó a que levantara la vista.
 
-—Sin tu sueldo y con lo que has perdido, tendrás que reducir algunos gastos. Y buscar una casa cuando dejes la de la empresa.
+—Sin tu sueldo y con lo que has perdido, tendrás que recortar gastos. Empezando por el alquiler de esa casa.
 
 —Puedo volver a trabajar.
 

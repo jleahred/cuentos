@@ -452,21 +452,17 @@ Se alejó con la carpeta y David regresó a recepción con la hoja en la mano. A
 
 El lunes, Elena lo recibió en la oficina.
 
-—Tú eres David, ¿no? Soy Elena. Ven, te enseño esto antes de que empiecen a llegar los transportistas. ¿Cómo acabaste aquí?
+—Tú eres David, ¿no? Soy Elena. Ven, te enseño esto antes de que empiecen a llegar los transportistas. ¿Cómo diste con nosotros?
 
-—Vine por un amigo, Enrique. Él me habló del trabajo.
+—Por Enrique, saliendo en bici. Me dijo que buscabais a alguien.
 
-—¿No me digas que te ha contado lo del ciclista profesional?
-
-Elena se rio.
-
-—¿Todavía va contando ese chiste?
+—¿No me digas que te ha soltado lo del ciclista profesional? —Elena se echó a reír—. ¿Todavía va contando ese chiste?
 
 —Me temo que sí.
 
-—Cualquier día de estos le daré un tirón de orejas y le diré que busque un chiste nuevo.
+—Cualquier día de estos le doy un tirón de orejas y le digo que busque uno nuevo.
 
-Elena le enseñó las mesas de la oficina, la zona de recepción de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
+Así que ella era la ahijada, pensó David. Antes de que pudiera preguntar nada más, un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
 
 —Rafa, no le asustes el primer día —dijo Elena.
 

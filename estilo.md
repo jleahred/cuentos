@@ -33,4 +33,5 @@ Referencia breve para mantener la voz de la novela al escribir o revisar capítu
 
 - El miedo de David ante la operación (cap. 9 y 11) incluye morir o quedar con secuelas graves y, sobre todo, no querer arrastrar a Gema a eso ni volver a tratarla como habría hecho antes.
 - El soplo pulsátil se oye solo antes de la intervención y desaparece al despertar (cap. 11).
-- Enrique es el padrino de Gema («tío» para ella, «ahijada» para él). Las pistas deben ser honestas y sutiles.
+- David nunca mencionó el soplo a los cinco neurólogos que visitó (cap. 3 y 8) porque dio por hecho que un ruido en el oído no tenía relación con pensar.
+- Enrique es el padrino de Gema («tío» para ella, «ahijada» para él). Las pistas deben ser honestas y sutiles: David asume el primer día que la ahijada de Enrique en la empresa es Elena (cap. 5), y Gema no sabe que el amigo ciclista de David es su tío hasta la cena final (cap. 13).

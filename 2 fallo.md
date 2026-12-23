@@ -52,17 +52,11 @@ Durante una reunión olvidó el nombre de uno de los principales clientes de la 
 
 —Sí, Schneider. Como decía...
 
-Continuó sin dificultad. Era la primera vez que le ocurría algo semejante.
-
-Siempre había tenido una memoria extraordinaria. Recordaba nombres, fechas, cifras y conversaciones de hacía años. Nunca necesitaba tomar notas.
-
-No era preocupante. Tenía demasiados asuntos en la cabeza.
+Continuó sin dificultad, aunque era la primera vez que le ocurría algo así. Siempre había recordado nombres, fechas, cifras y conversaciones de años atrás sin necesidad de tomar una sola nota. Decidió no darle importancia: tenía demasiados asuntos abiertos.
 
 ***
 
-Los días siguientes transcurrieron sin incidentes.
-
-David dirigió una negociación especialmente difícil con una empresa alemana. Durante más de cuatro horas discutieron cláusulas, cifras y condiciones. Recordaba cada detalle del contrato y detectó varias contradicciones que habían pasado inadvertidas a los abogados.
+Los días siguientes transcurrieron sin incidentes. David dirigió una negociación dura con un proveedor de Múnich: durante más de cuatro horas discutieron cláusulas, penalizaciones y plazos, y él detectó de memoria tres contradicciones en los anexos que habían pasado inadvertidas a los abogados.
 
 Al terminar, el director financiero se acercó a felicitarlo.
 
@@ -116,15 +110,11 @@ Llevaba media hora leyendo la misma página.
 
 ***
 
-El primer fracaso importante llegó durante una presentación ante el comité ejecutivo.
+El primer tropiezo serio llegó en el comité ejecutivo.
 
-David había preparado personalmente la propuesta de adquisición de una empresa tecnológica alemana. Era una operación compleja, con importantes implicaciones financieras y estratégicas.
+David llevaba semanas preparando la compra de una firma holandesa de software industrial. Conocía sus balances al detalle y había construido él mismo el modelo de valoración para demostrar que el precio era una ganga.
 
-Conocía el sector mejor que nadie. Había estudiado la empresa durante semanas y estaba convencido de que la adquisición sería extraordinariamente rentable.
-
-La presentación comenzó bien.
-
-Expuso los objetivos, explicó las ventajas competitivas y respondió con seguridad a las primeras preguntas.
+Al principio todo fue como siempre: expuso la operación y respondió sin dudar a las primeras preguntas.
 
 Entonces el director financiero señaló una cifra.
 
@@ -292,7 +282,7 @@ David lo miró fijamente.
 
 —Sobre ti.
 
-David se levantó.
+David dio un paso hacia la puerta.
 
 —No necesito que nadie haga mi trabajo.
 

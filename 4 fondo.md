@@ -164,13 +164,13 @@ David negó con la cabeza. Llevaba la barba crecida y se pasó una mano por el p
 
 Entornó la puerta y buscó el sobre entre las cartas del recibidor. Al volver, lo abrió sin salir y escuchó al asesor indicarle qué página mirar.
 
-—Con los gastos que tienes, el dinero no va a durar tanto como pensabas. Hay que hacer algo con la casa.
+—Con ese alquiler y los gastos que arrastras, el dinero no va a durar tanto como pensabas. Tienes que dejar la casa.
 
 David leyó las cuentas dos veces. Tardó en relacionar los importes. El asesor esperó sin decir nada.
 
 —Tengo que irme —dijo David.
 
-—Sí. Puedo ayudarte a buscar a alguien que se encargue de la venta.
+—Sí. Si quieres, aviso a la propiedad para rescindir el contrato.
 
 David asintió.
 
@@ -178,9 +178,9 @@ Fue casi un alivio.
 
 Había pasado un año y medio desde el desmayo.
 
-Buscó un piso en un barrio donde no hubiera nadie de su vida anterior. Encontró uno pequeño, a diez minutos andando de una estación de metro. No había jardín. No había piscina. Firmó sin preguntar el precio.
+Buscó un piso de alquiler en un barrio donde no hubiera nadie de su vida anterior. Encontró uno pequeño, a diez minutos andando de una estación de metro. No había jardín. No había piscina. Firmó sin discutir el precio.
 
-Dejó casi todo a los de la mudanza. Los muebles, los trajes, el gimnasio, que vendió a un hombre que vino con una furgoneta y no dejó de decir que era una ganga. El deportivo lo vendió por teléfono.
+Se deshizo de casi todo lo suyo. Los trajes, parte de los muebles y las máquinas del gimnasio, que malvendió a un hombre que vino con una furgoneta y no dejó de repetir que era una ganga. El deportivo lo vendió por teléfono.
 
 La caja de los cuadernos la sacó de debajo de la mesa. Pensó en tirarla. Después la abrió, sacó el cuaderno del seminario y lo puso arriba del todo, con los libros que quería llevar él mismo.
 

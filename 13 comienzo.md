@@ -159,7 +159,7 @@ Gema cogió la tabla y pasó el cuchillo por encima para reunir las migas.
 
 —Me gustas a mí. Es lo que cuenta.
 
-—Eso le tendrás que convencer a él.
+—De eso tendrás que convencerlo a él.
 
 —Estoy segura de que le gustarás.
 
@@ -173,27 +173,23 @@ David la miró.
 
 —A las nueve. No llegues tarde.
 
-Le dio el nombre de un restaurante que David no conocía.
+Le dio la dirección de un restaurante del barrio que David no conocía.
 
-—Mi tío vendrá conmigo —dijo Gema—. Si llegas antes, pídenos mesa.
-
-—¿A nombre de quién?
-
-—De Gema. Creo que todavía me acuerdo.
+—Nos vemos allí directamente —añadió Gema—. Mi tío irá desde su casa y yo tengo que pasar antes a recoger unas cosas. Si llegas pronto, la mesa ya está reservada; allí nos conocen de toda la vida.
 
 ***
 
-David llegó diez minutos antes. Al entrar vio a Enrique en una mesa, con el periódico doblado junto a una copa de vino. Se acercó por detrás.
+David llegó diez minutos antes. Al entrar vio a Enrique sentado a una mesa para tres, con el periódico doblado junto a una copa de vino. Se acercó por detrás.
 
 —¿La de las tostadas estaba cerrada?
 
 Enrique levantó la cabeza.
 
-—Hombre, David. ¿Qué haces aquí?
+—Hombre, David. Qué puntual.
 
-—He quedado a cenar. ¿Ya has vuelto?
+—He quedado a cenar aquí, pero he llegado pronto —dijo David—. ¿Ya has vuelto del viaje?
 
-—Ayer. He quedado para cenar, pero todavía falta un rato. Siéntate.
+—Ayer. Yo también estoy esperando para cenar. Siéntate un rato.
 
 David dejó la chaqueta en el respaldo y se sentó frente a él.
 
@@ -243,21 +239,19 @@ El camarero dejó el agua sobre la mesa. David esperó a que se alejara.
 
 Enrique bebió un poco de vino. David miró hacia la puerta. Todavía faltaban unos minutos para las nueve.
 
-—Antes los habría llamado tontos —dijo—. A Rafa, a Elena, a los de la bici. A ti también.
+—Antes os habría llamado tontos a todos —dijo—. A Rafa, a Elena, a los de la bici. A ti el primero.
 
-—Qué alivio. Por un momento pensé que no me incluías.
+—Qué alivio. Por un momento pensé que me dejabas fuera.
 
-—Me gustaba ser el más listo. Si alguien no entendía algo tan deprisa como yo, dejaba de escucharle. —David giró el vaso entre las manos—. El sábado me pasé media mañana con unos tontos discutiendo si una carretera tenía más cuestas a la ida que a la vuelta. Me reí tanto que pedí otra infusión para quedarme un rato más.
+—El sábado me pasé media mañana con cuatro tontos discutiendo si la misma carretera tenía más cuestas a la ida que a la vuelta. —David giró el vaso entre las manos—. Pedí otra infusión solo para no irme todavía.
 
-—Eso también podría significar que eres tonto.
+—Eso también podría significar que te has vuelto tonto del todo.
 
-—Sí. Lo he pensado. Me gusta la idea.
+—Sí. Lo he pensado. Me gusta bastante más que lo de antes.
 
-Enrique sonrió. David miró el periódico doblado.
+Enrique sonrió.
 
-—Estoy bien con ellos. No quiero volver a pasarme el día esperando a que el otro se equivoque para conseguir un ascenso que no cambia nada.
-
-—Algunos pueden esperar sentados.
+—A algunos nos costó menos llegar —dijo.
 
 —Tú llevas meses esperando a que me equivoque.
 
@@ -305,13 +299,13 @@ David sonrió. Enrique dejó la copa y miró el teléfono.
 
 David miró el reloj.
 
-—Yo he quedado con Gema. Me va a presentar a su tío. Y ahora que te he oído, tengo más miedo que antes.
+—Yo he quedado aquí con Gema. Me va a presentar a su tío. Y después de oírte, me hace bastante menos gracia que hace cinco minutos.
 
-—¿Tu jefa?
+—¿Con Gema?
 
-—Sí. Hace poco que... Bueno, hace tiempo que me gusta.
+—Sí. Empezamos a salir hace poco.
 
-—Eso sí lo sabía.
+—Ya era hora.
 
 Enrique dejó el teléfono boca abajo sobre la mesa.
 

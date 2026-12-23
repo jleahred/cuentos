@@ -1,142 +1,84 @@
 ### 8. Agravamiento
 
-David se marchó andando. No supo cuánto tardó en llegar a casa. No supo cómo llegó. Las calles estaban casi vacías, hacía frío y él no lo notó. Pensaba en Gema. En la mano de Gema en la mesa. En el abrazo. Sonreía como un idiota.
+David se marchó andando. No supo cuánto tardó en llegar a casa. Las calles estaban casi vacías, hacía frío y él no lo notó. Pensaba en Gema. En su mano moviéndole la copa hacia la derecha. En el abrazo junto al taxi.
 
-Tardó un rato en meter la llave en la cerradura. Dentro no encendió la luz. Se sentó en el sofá con el abrigo puesto. El soplo seguía en el oído, como un reloj. No le hizo caso.
+Tardó en acertar con la llave en la cerradura. Dentro no encendió la luz. Se sentó en el sofá con el abrigo puesto. El soplo seguía en el oído, como un reloj. No le hizo caso.
 
-Por la mañana se quedó delante de la nevera abierta. No sabía cuánto tiempo. Cuando volvió en sí, tenía un yogur en la mano y no sabía por qué. Lo dejó en la encimera. Puso agua a calentar. Mientras esperaba, miró por la ventana del patio. La vecina estaba tendiendo sábanas y sacudía cada una antes de colgarla. David la miró un rato, con las manos alrededor de la taza vacía. No le pareció que tardara demasiado.
+Por la mañana se encontró delante de la nevera abierta sin saber cuánto tiempo llevaba allí. Cuando reaccionó, tenía un yogur en la mano y no recordaba para qué había entrado en la cocina. Lo dejó sobre la encimera y puso agua a calentar. Mientras esperaba, miró por la ventana del patio. La vecina tendía sábanas y sacudía cada una antes de colgarla. David la observó un rato, con las manos alrededor de la taza vacía. No le pareció que tardara demasiado.
 
 ***
 
-En la oficina, los albaranes se acumulaban en la bandeja azul. David los miraba. Las cifras se movían.
+En la oficina, los albaranes se acumulaban en la bandeja azul. Elena pasó junto a su mesa para dejarle una carpeta y David levantó la vista.
 
-Gema salió del despacho para preguntar algo a Rafa. Él le contestó sin levantar la vista y ella se rio. David no había oído lo que decía, pero también sonrió. Gema volvió a entrar y cerró la puerta.
+—El otro día —dijo él—, cuando te equivocaste con la presentación, pensé que Gema podía despedirte.
 
-David volvió a mirar la pantalla, pero siguió pensando en Gema. Recordó su risa en la calle y el abrazo antes de subir al taxi. Se quedó un rato así, sin hacer nada. Estaba tranquilo. No tenía prisa por pensar en otra cosa.
-
-Al cabo de un rato, el salvapantallas se encendió. Movió el ratón y apareció el mismo albarán que había abierto antes. No recordaba haber leído una sola línea.
-
-Otra vez, pensó. Aquello iba a peor.
-
-—Estás tonto —dijo Elena.
-
-David levantó la cabeza.
-
-—¿Qué?
-
-—Tonto. Como un adolescente.
-
-—No sé de qué hablas.
-
-—Claro que no.
-
-Elena le quitó los papeles de las manos, contestó una llamada y la despachó en dos frases.
-
-—El otro día —dijo David—, cuando te equivocaste con la presentación, pensé que Gema podía despedirte.
-
-Elena lo miró.
+Elena se detuvo.
 
 —Mira que eres tonto. Gema nunca haría eso. Si es un cielo.
 
 —Pues estabas muy agobiada.
 
-—Porque era importante para ella y le había fallado. Tenía que llevar esos números a una reunión y yo los había hecho mal. No quería que quedara en evidencia por mi culpa.
+—Porque era importante para ella y le había fallado. Tenía que defender esos números en una reunión y yo los había mezclado. No quería que quedara en evidencia por mi culpa.
 
 —Pero se lo contaste.
 
-—Claro. Tenía que saberlo. Y también le conté que me ayudaste tú.
+—Claro. Tenía que saberlo.
 
-Elena dejó los albaranes sobre la mesa.
+Elena regresó a su sitio para atender una llamada. David abrió el primer archivo del día y comprobó una factura pendiente de Getafe. Acababa de anotar el importe cuando la puerta del despacho se abrió.
 
-—¿Te sentó mal la cena?
-
-—No.
-
-—Ya.
-
-Ella se sentó en el borde de su mesa. Tenía una carpeta bajo el brazo y una sonrisa que David no entendía.
-
-—Pues haz algo.
-
-—¿El qué?
-
-—Lo que haría cualquiera. Invitarla a un café.
-
-—¿Y si dice que no?
-
-—Entonces sabrás que no. Pero no lo sabes ahora.
-
-David miró la pantalla.
-
-—No es tan sencillo.
-
-—Para ti no. Para el resto, sí.
-
-—Es mi jefa.
-
-—Peor.
-
-—Elena.
-
-—David.
-
-Ella se levantó.
-
-—Eres el tío más listo que conozco y no sabes pedirle un café a una mujer.
-
-—Es que no tomo café.
-
-—Vaya, genio. Pues te tomas un refresco, tonto.
-
-Elena se fue con los albaranes. David se quedó mirando la bandeja vacía.
-
-A media mañana, Gema pasó por su mesa.
+Gema salió con unos papeles y preguntó algo a Rafa al pasar. Él le contestó sin levantar la vista y ella se rio. Después se acercó a la mesa de David.
 
 —Buenos días.
 
 —Buenos días.
 
-—¿Has visto lo de Getafe?
+—¿Has podido mirar la factura de Getafe?
 
-—Sí.
+Se inclinó un poco hacia la mesa. Llevaba el pelo suelto y en la muñeca asomaba una pequeña marca de bolígrafo. David notó que el pulso se le aceleraba; el latido del oído derecho subió de golpe. Intentó recordar qué le acababa de preguntar.
 
-—¿Y...?
+—Todavía no —dijo.
 
-David se dio cuenta de que era la misma pregunta del día de la cena. Aquella noche había contestado con una cifra.
+Gema miró el monitor y después lo miró a él.
 
-—No sé.
+—La tienes abierta delante.
 
-Gema lo miró un segundo.
+David volvió la cabeza hacia la pantalla. Allí estaba la factura, con su propia anotación al margen. Sintió calor en las orejas.
 
-—Vale.
+—Ah. Sí. Está... cuadraba el importe.
 
-Siguió. Elena, desde su mesa, levantó una ceja. David miró la pantalla. Escribió «¿Café?». Lo borró. Escribió «¿Cenas el viernes?». Lo borró. Guardó el teléfono.
+—Vale —dijo Gema, conteniendo apenas una sonrisa—. Gracias.
 
-—¿Y bien? —preguntó Elena.
+Volvió a su despacho y cerró la puerta. David se quedó quieto frente al teclado, intentando recuperar el ritmo de la respiración. Abrió el siguiente albarán y leyó la cabecera dos veces sin retener el nombre del cliente. Cada vez que oía moverse una silla al fondo, los ojos se le iban solos hacia el cristal del despacho.
 
-—No.
+Cuando quiso darse cuenta, había saltado el salvapantallas. Movió el ratón: en media hora apenas había cerrado tres envíos.
 
-—¿No qué?
+Elena se acercó a recoger la bandeja roja, revisó las hojas por encima y le devolvió dos.
 
-—No he hecho nada.
+—¿Te sentó mal la cena? —preguntó.
 
-—Ya se nota.
+—No. ¿Por qué?
+
+—Porque acabas de meterme dos albaranes de Móstoles en la carpeta de Getafe.
+
+Elena escondió una sonrisa detrás de la carpeta y volvió a su mesa.
+
+David no sonrió. Se quedó mirando los dos papeles equivocados sobre el escritorio, igual que aquella mañana en que Clara le había señalado la columna en dólares frente a los resultados en euros. El soplo seguía golpeándole el oído.
+
+Otra vez, pensó. Aquello iba a peor.
 
 ***
 
-Al salir de la oficina, David entró en una taberna del barrio. Se sentó solo, junto a la ventana, y pidió un agua. En la televisión, sin sonido, un hombre hablaba delante de un edificio. David miró el teléfono. Seguía sin haberle escrito a Gema.
-
-Guardó el móvil y volvió a sacarlo. El soplo seguía ahí. Quiso recordar qué había hecho aquella mañana, pero las horas de la oficina se le mezclaban. Dejó el teléfono sobre la mesa y se apretó los ojos con los dedos.
+Al salir del trabajo entró en una taberna del barrio. Se sentó solo, junto a la ventana, y pidió un vaso de agua. En la televisión sin sonido hablaba un hombre delante de un edificio oficial. David intentó repasar en orden lo que había hecho por la tarde, pero las horas de la oficina se le confundían. Apoyó los codos en la mesa y se apretó los ojos con los dedos.
 
 —Vaya cara —dijo alguien.
 
-Era Enrique, con el periódico bajo el brazo. David no lo había visto entrar.
+Era Enrique, con el periódico doblado bajo el brazo. David no lo había visto entrar.
 
-—¿Puedo sentarme o estás esperando a alguien?
+—¿Puedo sentarme o esperas a alguien?
 
 —No espero a nadie.
 
-Enrique se sentó frente a él. El camarero se acercó.
+Enrique ocupó la silla de enfrente. El camarero se acercó a la mesa.
 
 —¿Lo de siempre, doctor?
 
@@ -148,336 +90,226 @@ David levantó la vista.
 
 —Cosas del barrio.
 
-El camarero trajo un café y una copa de vino. Enrique esperó a que se marchara.
+El camarero trajo un café y una copa pequeña de vino. Enrique esperó a que se alejara.
 
 —¿Qué te pasa?
 
-David miró el vaso. Llevaba todo el día intentando pensar en otra cosa. Abrió la boca para decir que nada, pero no le salió.
+—Nada. Cansado.
 
-—Fui un niño prodigio —dijo David—. Acabé la carrera antes que los demás. Monté una empresa, gané mucho dinero. Todo me resultaba fácil.
+—Claro. Y yo salgo en bici para ir a por el pan.
 
-Cogió el vaso, pero no bebió.
+David apretó los labios y volvió a mirar el vaso de agua.
 
-—Luego empecé a equivocarme. Se me olvidaban cosas, tardaba cada vez más en entender lo que leía. Un día me desmayé. Fui a médicos, dejé el trabajo... y seguí empeorando. Llegué a no saber qué hacía delante de la nevera. —Se pasó una mano por la cara—. Me estoy haciendo tonto, Enrique.
+—He dormido mal. Eso es todo.
 
-Enrique no dijo nada. David bebió un poco de agua.
+—En la bici me dijiste que no dormías por un soplo en el oído. —Enrique dio un sorbo al vino y abrió el periódico por la mitad—. Hoy tampoco parece que te haya dejado trabajar mucho.
 
-—Y ahora esto. Esta mañana me he quedado mirando una pantalla hasta que se ha apagado. No sé cuánto tiempo. No había hecho nada.
+—En la oficina todo bien.
 
-—¿En qué pensabas?
+—Estupendo. Entonces quédate ahí mirando el agua, que yo leo un rato.
 
-—No sé. En la cena del otro día. Fui con mi jefa.
+Pasaron unos segundos en silencio. Enrique pasó una página despacio.
 
-—¿Gema?
+—No se lo he contado a nadie —dijo David al fin, sin levantar la vista.
 
-—Sí. Estaban los de dirección. Ella defendió a su equipo delante de todos. Sin levantar la voz ni intentar quedar bien.
+Enrique no apartó el periódico.
 
-—¿Y tú?
+—Pues no me lo cuentes si no quieres.
 
-—Yo hablé demasiado, como siempre. Pero después salimos a la calle y nos fuimos andando. Es divertida. Me gusta verla reír.
+—Esta mañana me he quedado plantado delante de la nevera con un yogur en la mano. No sabía a qué había ido. —Soltó una risa seca, sin gracia—. Y en la oficina me ha saltado el salvapantallas sin haber hecho nada y he metido dos albaranes de Móstoles en la carpeta de Getafe.
 
-Enrique dejó la copa sobre la mesa.
+Enrique dobló el periódico y lo dejó junto a la copa.
 
-—Y el otro día vino a mi mesa con una infusión. No sabía qué decirle, tiré un bolígrafo y me di un golpe al recogerlo. Me atasco hablando con ella. Antes tampoco me pasaba eso.
+—Ya. Eso ya no suena a dormir mal.
 
-—¿De qué hablasteis?
+David giró el vaso entre los dedos sin beber.
 
-—De Elena, de la entrevista... De cualquier cosa. Con ella no tengo que pensar qué decir. Llegó su taxi y yo quería seguir paseando.
+—Con quince años entré en la universidad —dijo en voz baja—. Antes de los treinta cerraba operaciones de millones en una multinacional. Nunca tenía que apuntar nada. Todo me resultaba fácil. Luego empecé a fallar. Olvidaba nombres, tardaba horas en seguir cálculos que había hecho yo mismo. Un día me desmayé delante de mi equipo. Dejé la empresa, perdí buena parte de lo que tenía ahorrado y acabé encerrado en casa. —Se pasó una mano por la cara—. Me estoy volviendo tonto, Enrique.
 
-David se quedó mirando el vaso de agua.
+Enrique escuchaba sin interrumpirlo. David bebió un sorbo de agua.
 
-—El caso es que esta mañana no podía dejar de pensar en ella. Y en la oficina tengo cosas que hacer.
+—Y ahora esto. Mi jefa me ha preguntado por una factura que acababa de revisar, la tenía abierta delante de las narices y me he quedado en blanco.
 
-—¿Y qué hacías mientras pensabas en ella?
+—¿Con Rafa también te has quedado en blanco?
 
-—Nada. Miraba la pantalla.
+—No. Con Rafa no. Pero Rafa no es mi jefa.
 
-—¿Te molestaba?
+David soltó el vaso sobre la mesa.
 
-David tardó un momento en responder.
+—El otro día vino a dejarme una infusión y tiré el bolígrafo al suelo. Al agacharme me di con el borde de la mesa en la cabeza. Hoy con la factura, lo mismo. Ayer salí con ella a la cena de dirección —defendió a todo su equipo sin levantar la voz— y después caminamos un rato. Hasta cuando llegó su taxi me costó despedirme a tiempo. No sé, quizá me estoy volviendo más torpe de lo que pensaba.
 
-—No. Es raro. Llevaba mucho tiempo sin sentirme así de tranquilo. Me acordaba de cómo se reía y... estaba bien. No quería dejar de pensar en ella.
+—¿Y cuando la oyes hablar o reírse con otros en la oficina te encuentras mal?
 
-—¿Aunque tenías cosas que hacer?
+David tardó un momento en contestar.
 
-—Aunque tenía cosas que hacer. Hasta que me di cuenta de que había pasado un buen rato y no sabía cuánto. Antes no me ocurría.
+—No. Al contrario. Eso es lo raro: estoy tranquilo. Hasta que miro la pantalla y veo que llevo media hora sin avanzar.
 
-—¿Y todo eso de antes? Los olvidos, el desmayo. ¿Empezó antes de conocerla?
+—¿Y cuánto hace que empezaste con lo otro? Los olvidos, los cálculos, el desmayo.
 
-—Mucho antes.
+—Casi dos años.
 
-—Entonces no lo metamos todo en el mismo saco.
+—Entonces no lo metamos todo en el mismo saco. Primero háblame del soplo.
 
-David lo miró.
-
-—¿Y lo de la pantalla?
-
-—Ahora llegaremos a eso. Primero quiero preguntarte por el soplo.
-
-Enrique se inclinó hacia delante.
+Enrique apoyó los antebrazos en la mesa.
 
 —¿En los dos oídos o en uno?
 
 —En el derecho.
 
-—¿Late con tu corazón?
+—¿Va con el pulso?
 
 —Sí.
 
-—¿Te has desmayado?
+—¿Cuántas veces has perdido el conocimiento?
 
-—Una vez.
+—Una.
 
-—¿Ves doble?
+—¿Dolores de cabeza?
 
-—A veces.
+—Al principio, bastantes días. Ahora van y vienen.
 
-—¿Pierdes el equilibrio?
+—¿Duermes bien?
 
-—A veces.
+—Mal. De noche se oye más fuerte.
 
-—¿Te duele la cabeza?
-
-—No.
-
-—¿Duermes?
-
-—Mal.
-
-—¿Pierdes palabras?
-
-—Cada vez más.
-
-Enrique se inclinó y le puso dos dedos en el cuello, del lado derecho.
+Enrique se inclinó hacia él y le apoyó dos dedos en el cuello, en el lado derecho.
 
 —¿Cambia el ruido?
 
-—Ahora menos.
+—Se oye menos.
 
-Enrique movió los dedos.
+Enrique desplazó un poco la presión.
 
 —¿Y ahora?
 
-—Casi no lo oigo.
+—Casi desaparece.
 
-Enrique retiró la mano. Le miró los ojos. Le pidió que siguiera un dedo y le apretó la mano.
+Enrique retiró la mano. Le miró los ojos, le pidió que siguiera la punta de su dedo índice de un lado a otro y le indicó que le apretara las manos.
 
 —¿Qué haces? —preguntó David.
 
-—Cosas de viejos.
+—Cosas de viejos. —Enrique volvió a recostarse en la silla—. ¿Quién te ha visto?
 
-Enrique se recostó.
+—Cinco neurólogos. En Madrid, Barcelona, Londres, Zúrich y Nueva York.
 
-—¿Quién te ha visto?
+—¿Y qué te dijeron del soplo?
 
-—Cinco neurólogos. En Madrid, Barcelona, Londres, Zúrich, Nueva York.
+David bajó la mirada un segundo.
 
-—¿Y ninguno te ha preguntado por el soplo?
+—El médico de urgencias dijo que era un acúfeno por estrés. A los neurólogos no se lo mencioné.
 
-—Todos. Dicen que es estrés.
+Enrique arqueó las cejas.
 
-—Claro.
+—¿A ninguno de los cinco?
 
-Enrique sacó un bolígrafo del bolsillo y pidió una servilleta al camarero. Escribió un nombre y una dirección.
+—Era un ruido en el oído. Lo que me fallaba era la cabeza.
 
-—Tienes dos cosas. La primera es la que te está volviendo lento. Por lo del cuello y por lo que cuentas, podría ser una fístula: una conexión anómala entre una arteria y una vena. Podría estar alterando la circulación de la sangre en tu cabeza, pero hay que comprobarlo.
+—Ya —dijo Enrique, sacando un bolígrafo del bolsillo—. Menos mal que eres listo.
+
+Pidió una servilleta de papel al camarero y anotó un nombre y un número de teléfono.
+
+—Tienes dos cosas, David. La primera es la que de verdad te ha vuelto más lento. Por ese soplo, por lo que pasa al comprimir en el cuello y por lo que cuentas, podría tratarse de una fístula: una comunicación anómala entre una arteria y una vena que altera el riego en el cerebro. Hay que comprobarlo bien.
 
 —¿Una fístula?
 
-—Es una posibilidad.
+—Es una sospecha. La doctora Ferrer verá si voy bien encaminado.
 
-—¿Por qué no la ha visto ninguno de los cinco?
+David se tocó el cuello allí donde había notado la presión de los dedos.
 
-—No sé qué buscaron. La doctora podrá mirar si voy bien encaminado.
+—¿Tiene arreglo?
 
-David se tocó el cuello, donde el viejo había apretado.
+—Eso te lo dirá ella cuando vea las pruebas.
 
-—¿Se cura?
-
-—Eso se lo preguntas a ella.
-
-David miró el nombre en la servilleta.
-
-—¿Y qué tipo de fístula es?
+—¿Qué especialidad tiene? ¿Qué tipo de fístula sería?
 
 —Los detalles, a ella.
 
-—No sabes mucho.
+—Tampoco sabes tanto.
 
-—Sé lo que hay que saber. Que estás mal y quién puede arreglarlo. Lo demás son detalles. Dile que vas de parte del ciclista profesional.
+—Sé lo que te hace falta hoy: que alguien te mire lo que nadie te ha mirado. Llámala mañana a este número y dile que vas de parte del ciclista profesional.
 
-—He visto a muchos médicos.
+—Ya he visto a los mejores especialistas.
 
-—Lo sé. Y has ido muy lejos a buscarlos. Esta la tienes aquí, y yo iría a verla antes que a ninguno de ellos.
+—Fuiste muy lejos a buscarlos y te dejaste la mitad de la historia en casa. Esta la tienes en Madrid, y yo me pondría en sus manos antes que en las de cualquiera de los otros cinco. Llévale todos los informes y los discos que guardes. Todos.
 
-—¿Es tan buena?
+David miró la letra menuda de la servilleta.
 
-—Para lo que tú tienes, es la mejor. Lleva todos los informes y las pruebas que tengas. Todos.
+—Has dicho que tenía dos cosas. ¿Cuál es la segunda?
 
-David dejó la servilleta en la mesa.
+Enrique tomó un sorbo de vino.
 
-—¿Y la segunda cosa?
-
-Enrique bebió un poco de vino.
-
-—La segunda patología tiene peor solución.
+—La segunda patología tiene peor pronóstico.
 
 —¿Qué es?
 
 —Estás enamorado.
 
-David se rio. Luego dejó de reírse.
+David soltó una risa corta y negó con la cabeza.
 
-—¿Eso es una patología?
+—No digas tonterías.
 
-—Por lo de la pantalla, diría que está bastante avanzada.
+—Por lo de Móstoles y Getafe, bastante avanzado.
 
-—No.
-
-—Sí.
-
-—Es mi jefa.
+—Es mi jefa. Apenas la conozco desde hace unas semanas.
 
 —Peor.
 
-—No es amor. Es... no sé.
+—He salido con bastantes mujeres, Enrique. Sé perfectamente cuándo me gusta alguien y nunca me había vuelto idiota delante de una pantalla.
 
-—Ahí está.
+—Has tenido mujeres —dijo Enrique—. No es lo mismo. Entraste en la facultad con quince años y pasaste derecho a los despachos. Te saltaste unos cuantos cursos por el camino y ahora te tocan todos juntos: no saber dónde meter las manos, soltar una bobada cuando se acerca, quedarte en blanco con una factura delante.
 
-—Eso no es un diagnóstico.
+—Eso no tiene ningún sentido.
 
-—Es un consejo.
-
-—¿Un consejo de qué?
-
-—De cómo no ser un cobarde.
-
-David se quedó callado.
-
-—Te has saltado los cursos de la infancia y la adolescencia —dijo Enrique—. Y ahora te toca. No sabes lo que es gustarle a alguien y no saber qué hacer. No sabes lo que es tener miedo de decir una tontería. No sabes lo que es esperar un mensaje.
-
-—He tenido novias.
-
-—Has tenido mujeres. No es lo mismo.
-
-—Eso es una tontería.
-
-—Claro. Por eso te lo digo.
-
-David miró la servilleta. La dirección estaba escrita con letra pequeña.
-
-—¿Y si la operación sale mal?
-
-—Entonces no habrá cena.
-
-—No es una cena.
-
-—Es una cena. Y luego otra. Y luego una vida. Pero empieza por la cena.
-
-—No sé si quiero una vida.
-
-—Eso es lo que da miedo, ¿verdad? No que te diga que no. Que te diga que sí.
-
-David no contestó.
-
-—Tienes miedo de intentarlo —dijo Enrique—. De descubrir que hay algo que no sabes hacer. Tú, que lo sabes todo.
-
-—No lo sé todo.
-
-—Ya. Eso es un avance. Pero quédate con esto: no conseguirlo no es fracasar. Fracasar es no intentarlo.
-
-Enrique terminó el café.
-
-—¿Conoces la teoría del caos?
-
-—Hice un programa para pintar atractores de Lorenz en tres dimensiones.
-
-—Entonces ya sabes qué pasa si cambias un pelo los datos de entrada.
-
-David cogió el bolígrafo de Enrique y dibujó dos líneas en el dorso de la servilleta. Al principio iban juntas; después se abrían.
-
-—No hace falta la mariposa —dijo—. Si no conoces el inicio con precisión suficiente, las reglas siguen siendo las mismas y el final se va a paseo.
-
-—Exacto. —Enrique miró la servilleta—. Una vez vi dos carteles de obra en la misma calle. Uno decía un millón de euros. El otro, un millón ciento cuarenta y siete mil trescientos veintiséis con cuarenta y ocho céntimos.
-
-—Era más detallado.
-
-—Estaba el céntimo. La incertidumbre, no. —Señaló el dorso de la servilleta—. La lógica es la mejor herramienta que tenemos, David. Pero tú llevas toda la vida confundiendo la herramienta con la cabeza entera.
-
-—Sin la lógica no habría medicina. Ni aviones.
-
-—Ni música que te guste sin saber por qué. ¿Sabrías explicar por qué te gusta una canción?
+—¿Sabrías demostrarme en una pizarra por qué te gusta una canción?
 
 David abrió la boca y volvió a cerrarla.
 
 —No del todo.
 
-—Pues tampoco sabrías decirme si AlphaZero es sabia.
+—Pues deja la pizarra tranquila un rato. La lógica es una herramienta formidable, David, pero llevas toda la vida confundiendo la herramienta con la cabeza entera.
 
-David lo miró de reojo.
+David dobló una esquina de la servilleta.
 
-—Yo he programado redes así. No son sabias: calculan muy rápido.
+—¿Y qué se supone que hago ahora? Ni siquiera sé qué tengo en el cerebro.
 
-—Y encuentran jugadas sin una lista de instrucciones —dijo Enrique—. Si aceptas eso en una máquina, no entiendo por qué te cuesta aceptarlo en un tipo que lleva veinte años en una nave y oye cuándo una furgoneta no va a arrancar.
+—Dejar ese trabajo mañana mismo —dijo Enrique con calma—. Y mantenerte lejos de ella.
 
-—Es distinto.
+David levantó la cabeza.
 
-—Sí. La máquina no te lleva la contraria en el desayuno.
+—¿Qué? No voy a dejar el trabajo.
 
-David giró la servilleta entre los dedos.
+—Te conviene estar tranquilo hasta que te vean. Búscate otra oficina y corta por lo sano.
 
-—En las empresas, un buen modelo lo ordena todo —dijo.
+—Es absurdo —dijo David—. Necesito el sueldo y apenas acabo de empezar allí.
 
-—Un buen modelo ordena lo que metes dentro. Alguien decidió qué contar y qué dejar fuera. Cuentan lo que cuesta un empleado; casi nunca lo que sabe. —Se encogió de hombros—. Y la intuición también se equivoca, claro. Para eso sirven los números: para comprobarla. Pero primero conviene preguntar a quien conoce la nave.
+—Entonces pide la baja unos días. No vuelvas por la nave ni contestes sus mensajes. Cuanto menos te cruces con ella, mejor.
 
-—Y luego decidir.
+—No es para tanto, Enrique. Es mi jefa, nada más.
 
-—Y luego decidir. Al menos sabrás lo que pierdes.
+—Mejor aún. Entonces no te costará nada no volver a verla.
 
-Enrique apartó la taza vacía.
+David apoyó las palmas sobre la mesa.
 
-—¿Qué hago?
+—No voy a dejar el trabajo —dijo, más alto—. Ni pienso alejarme de ella.
 
-—Tienes que dejar el trabajo. Y alejarte de Gema.
+Enrique dejó la taza vacía sobre el plato con toda la calma del mundo.
 
-—¿Por qué?
+—Ah, vale. Tú mismo.
 
-—Porque tienes miedo.
+David se quedó un segundo en silencio, mirando sus propias manos sobre la mesa.
 
-—No tengo miedo.
+—Eres un manipulador —dijo al fin.
 
-—Entonces no te alejes.
+—Soy un jubilado con tiempo libre. Es distinto.
 
-David abrió la boca. La cerró.
+Enrique se levantó, dejó unos billetes sobre la mesa y se puso el abrigo.
 
-—Eso no es un consejo —dijo.
+—No pierdas ese número. Y no le discutas a la doctora.
 
-David lo miró. Enrique sonrió.
+—No pienso discutirle.
 
-—Eres un manipulador —dijo David.
+—Ya. Seguro.
 
-—Soy un viejo aburrido. Es distinto.
+Salió de la taberna. David guardó la servilleta doblada en el bolsillo interior de la chaqueta y salió poco después.
 
-—No.
-
-—Bueno. Un viejo aburrido que sabe leer.
-
-Enrique se levantó y pagó.
-
-—Bueno. Ve a ver a la doctora. Haz lo que te diga. Ponte en sus manos y no le discutas.
-
-—No le discutiré.
-
-—Ya. Eso has dicho otras veces.
-
-Se puso el abrigo.
-
-—Y me voy, que tengo cosas que hacer.
-
-David se guardó la servilleta en el bolsillo. Salió a la calle. Hacía frío. Se quedó un momento en la puerta, con la mano en el bolsillo, tocando el papel.
-
-Luego echó a andar. No sabía adónde. Lo que más le molestaba no era que Enrique tuviera razón. Era que todo lo que había dicho tenía sentido, y él no lo había pensado nunca. Toda su vida había creído que el mundo era un problema con solución. El viejo le acababa de decir que no. Y lo peor era que no podía discutírselo.
-
-Siguió andando. No supo cuánto tiempo.
-
-Estaba enamorado, por primera vez, y no sabía qué hacer.
+En la acera hacía frío. Se detuvo un momento bajo el toldo, con una mano metida en el bolsillo rozando el papel. Con la otra sacó el móvil y abrió el contacto de Gema. Miró la pantalla vacía unos segundos, bloqueó el teléfono y echó a andar hacia casa.

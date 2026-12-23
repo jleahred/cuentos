@@ -66,7 +66,7 @@ A las cuatro, un mensajero dejó un traje en recepción. David se lo probó en e
 
 Antes de marcharse, Gema le dio su dirección y quedaron en compartir un taxi hasta el hotel.
 
-Gema se había ido a casa a cambiarse. David la recogió en un taxi. Cuando ella salió del portal, él abrió la puerta y se quedó mirándola. Llevaba un vestido negro y sonreía mientras se abrochaba el abrigo. A él le pareció una princesa de cuento de hadas. Se le ocurrió decírselo, pero no encontró las palabras.
+Gema salió del portal abrochándose el abrigo sobre un vestido negro sencillo y sonrió al ver el taxi. David abrió la puerta desde dentro y se quedó inmóvil mirándola. Nunca la había visto así: elegante, guapísima. Cuando ella llegó junto al coche, él seguía allí, sin apartar la vista.
 
 —¿Me haces sitio? —preguntó ella.
 
@@ -140,11 +140,11 @@ David notó que Gema dejaba la copa en la mesa. No la había bebido.
 
 El concejal se inclinó hacia ella.
 
-—Y usted, ¿cuántos empleos ha creado este año?
+—Y en sus dos naves, ¿cuánta gente tienen ahora trabajando en el distrito?
 
-—Trescientos veinte fijos —dijo Gema—. Y ochenta temporales.
+—Ochenta y dos fijos —dijo Gema—. Y dieciocho temporales de campaña.
 
-—Ochenta —dijo Salas—. Eso hace cuatrocientos.
+—Dieciocho —dijo Salas—. Eso hace cien puestos de trabajo.
 
 —No es lo mismo —dijo Gema.
 
@@ -280,7 +280,7 @@ Siguieron andando. Un grupo de gente salió de una tienda con bolsas y tuvieron 
 
 —Fue circunstancial. Estaba llorando, desesperada.
 
-—¿Cuándo llegaste, estaba sola?
+—Cuando llegaste, ¿estaba sola?
 
 —No, estaban Rafa y dos de la nave. Estaba fatal. La presentación abierta, las manos temblando... —David se calló.
 

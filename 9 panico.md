@@ -1,14 +1,14 @@
 ### 9. Pánico
 
-David llamó al hospital a primera hora y preguntó por la doctora Ferrer. Le pidieron que esperara y, al cabo de un rato, una voz contestó al teléfono.
+David llamó a primera hora al número de la servilleta. Le atendió una secretaria; él dio su nombre y explicó que llamaba de parte de Enrique. Le pidieron que esperara un momento y enseguida escuchó otra voz al aparato.
 
 —Doctora Ferrer.
 
-—Me llamo David. Enrique me ha dicho que la llame.
+—Me llamo David. Enrique me dio este teléfono.
 
 —Ah, el ciclista profesional —dijo ella.
 
-Ella le preguntó si podía ir esa misma mañana.
+Le preguntó si podía acercarse al hospital esa misma mañana con todas las pruebas que tuviera.
 
 Avisó a Gema de que tenía una consulta médica y no iría hasta después de comer. Ella le contestó enseguida: «No te preocupes por aquí. Que vaya bien». Sacó las carpetas de informes que había guardado y las metió en una bolsa, junto con los discos de las pruebas.
 
@@ -31,6 +31,70 @@ La doctora examinó los informes y abrió las imágenes de una de las pruebas. V
 Le señaló unos vasos en la imagen. Sospechaba que había una conexión anómala, pero necesitaba una angiografía para verla con claridad y planear el tratamiento: introducirían un catéter en una arteria y usarían contraste para estudiar los vasos de la cabeza. David quiso saber cuándo podrían hacerla.
 
 —Vamos a pedirla cuanto antes —dijo la doctora.
+
+***
+
+De vuelta en la oficina, mientras esperaba la cita para la angiografía, David trabajó más tranquilo que en los últimos meses. Al menos alguien sabía ya dónde mirar.
+
+A media tarde, Gema salió del despacho para preguntar algo a Rafa. Él le contestó sin levantar la vista y ella se rio. David no oyó lo que decían, pero se quedó mirándola hasta que cerró otra vez la puerta.
+
+—Estás tonto —dijo Elena.
+
+David levantó la cabeza.
+
+—¿Qué?
+
+—Tonto. Como un adolescente.
+
+—No sé de qué hablas.
+
+—Claro que no.
+
+Elena se sentó en el borde de su mesa, con una carpeta bajo el brazo y una sonrisa que David no terminaba de entender.
+
+—Pues haz algo.
+
+—¿El qué?
+
+—Lo que haría cualquiera. Invitarla a un café.
+
+—¿Y si dice que no?
+
+—Entonces sabrás que no. Pero ahora mismo no lo sabes.
+
+David miró la pantalla.
+
+—No es tan sencillo.
+
+—Para ti no. Para el resto, sí.
+
+—Es mi jefa.
+
+—Peor.
+
+—Elena.
+
+—David.
+
+Ella se levantó.
+
+—Eres el tío más listo que conozco y no sabes pedirle un café a una mujer.
+
+—Es que no tomo café.
+
+—Vaya, genio. Pues te tomas un refresco, tonto.
+
+Elena se fue con los albaranes. David se quedó mirando la bandeja vacía. Sacó el teléfono, escribió «¿Café?» y lo borró. Escribió «¿Cenas el viernes?» y volvió a borrarlo. Guardó el móvil.
+
+—¿Y bien? —preguntó Elena desde su mesa.
+
+—No.
+
+—¿No qué?
+
+—No he hecho nada.
+
+—Ya se nota.
 
 ***
 
@@ -226,11 +290,11 @@ David le devolvió la bolsa. Ella no la cogió enseguida.
 
 —A mí también.
 
-Gema lo miró un momento.
+Gema lo miró un momento bajo la farola.
 
-—Tienes los ojos vidriosos.
+—Te has quedado muy callado.
 
-—¿Cómo? Ah... no sé. Me pasa de vez en cuando.
+—Estaba pensando que tendría que haberme quedado con toda la napolitana.
 
 Ella sonrió y dejó la bolsa en el suelo.
 

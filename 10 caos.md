@@ -286,7 +286,7 @@ David pensó en Carlos dormido en la silla. En Pilar revisando etiquetas con las
 
 —Precisamente por eso te necesitamos. Con alguien como tú al mando...
 
-—Iros al infierno.
+—Vete al infierno.
 
 Al otro lado se hizo un silencio. David colgó y entró en la oficina.
 
