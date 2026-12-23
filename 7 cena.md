@@ -66,11 +66,11 @@ A las cuatro, un mensajero dejó un traje en recepción. David se lo probó en e
 
 Antes de marcharse, Gema le dio su dirección y quedaron en compartir un taxi hasta el hotel.
 
-Gema salió del portal abrochándose el abrigo sobre un vestido negro sencillo y sonrió al ver el taxi. David abrió la puerta desde dentro y se quedó inmóvil mirándola. Nunca la había visto así: elegante, guapísima. Cuando ella llegó junto al coche, él seguía allí, sin apartar la vista.
+David abrió la puerta desde dentro en cuanto la vio salir del portal. Se abrochaba el abrigo sobre un vestido negro que realzaba su figura mientras se acercaba. El aire le movía el pelo suelto sobre los hombros. Y otra vez su sonrisa, esa sonrisa.
 
-—¿Me haces sitio? —preguntó ella.
+—¿Puedo pasar?
 
-David se apartó de golpe.
+David aún tenía la mano en la manilla y se apartó de golpe.
 
 —Sí. Perdona. Claro.
 
