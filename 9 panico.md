@@ -36,7 +36,7 @@ Le señaló unos vasos en la imagen. Sospechaba que había una conexión anómal
 
 De vuelta en la oficina, mientras esperaba la cita para la angiografía, David trabajó más tranquilo que en los últimos meses. Al menos alguien sabía ya dónde mirar.
 
-A media tarde, Gema salió del despacho para preguntar algo a Rafa. Él le contestó sin levantar la vista y ella se rio. David no oyó lo que decían, pero se quedó mirándola hasta que cerró otra vez la puerta.
+A media tarde, Gema asomó por la puerta del despacho para pedirle un dato a Rafa y se quedó riéndose de algo que él le soltó por lo bajo. David no oyó lo que decían, pero se quedó mirándola hasta que cerró otra vez la puerta.
 
 —Estás tonto —dijo Elena.
 
@@ -70,7 +70,7 @@ David miró la pantalla.
 
 —Es mi jefa.
 
-—Peor.
+—Con más motivo.
 
 —Elena.
 
@@ -98,7 +98,7 @@ Elena se fue con los albaranes. David se quedó mirando la bandeja vacía. Sacó
 
 ***
 
-Unos días después, David avisó otra vez en la oficina y volvió a la consulta. La doctora tenía las imágenes de la angiografía abiertas en la pantalla.
+Unos días después de la angiografía, David avisó otra vez en la oficina y volvió a la consulta. La doctora tenía las imágenes abiertas en la pantalla.
 
 —Esto es una fístula arteriovenosa dural —dijo—. Una conexión anómala entre una arteria y una vena. Está alterando la circulación de la sangre en el cerebro.
 
@@ -144,9 +144,7 @@ David se miró las manos. Tenía una marca azul de bolígrafo en el dedo índice
 
 —¿Tengo que decidirlo hoy?
 
-—No. Pero no tarde.
-
-—Mientras tanto, procure llevar una vida tranquila —añadió la doctora—. Evite esfuerzos intensos y, si nota algo nuevo o empeora, acuda a urgencias.
+—No. Pero no tarde. Mientras tanto, procure llevar una vida tranquila —añadió la doctora—. Evite esfuerzos intensos y, si nota algo nuevo o empeora, acuda a urgencias.
 
 La doctora le dio unos papeles. David los dobló y los guardó en el bolsillo interior de la chaqueta.
 
@@ -156,7 +154,7 @@ La doctora le dio unos papeles. David los dobló y los guardó en el bolsillo in
 
 —Después de una intervención así, quizá no.
 
-David pensó en Gema. En el taxi, en cómo se había vuelto para saludarlo desde la ventanilla. Luego pensó en la servilleta de Enrique, guardada en el bolsillo de otro abrigo.
+David pensó en Gema. En el taxi, en cómo se había vuelto para saludarlo desde la ventanilla. Luego pensó en la servilleta de Enrique, guardada en el bolsillo de la chaqueta que llevaba el otro día.
 
 —Ya se lo diré a alguien.
 
@@ -310,11 +308,7 @@ Cuando se separaron, Gema tenía la mano todavía levantada. La bajó y dio un p
 
 Gema sonrió sin mirarlo y se apartó un mechón de la cara. Los dos se agacharon a recoger la bolsa y se golpearon las manos.
 
-—Perdón —dijo él, retirando la mano.
-
-Quiso decirle algo más, pero no encontró las palabras.
-
-—Bueno —dijo—. Nos vemos mañana.
+—Perdón —dijo él, retirando la mano—. Bueno... nos vemos mañana.
 
 —Hasta mañana.
 
@@ -333,5 +327,3 @@ Recordó a Gema en la entrevista, entre las carretillas. Lo poco que había tard
 Sacó el teléfono y abrió la conversación con Gema. Escribió: «Tenemos que hablar». Se quedó mirando las palabras. Se imaginó de nuevo con la cabeza de antes, explicándole por qué había hecho bien en apartarla, sin dejarla contestar. Borró el mensaje y guardó el teléfono.
 
 Gema había doblado ya la esquina. David sacó los papeles, comprobó que seguían allí y los guardó otra vez.
-
-Había hecho bien. Al menos podrían seguir siendo amigos.

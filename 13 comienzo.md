@@ -26,13 +26,13 @@ Elena corrigió las entradas y comprobó el total. Esta vez cuadraba. David se q
 
 —De nada.
 
-—Puedes quedarte ahí mientras termino. Sólo por si acaso.
+—Puedes quedarte ahí mientras termino. Solo por si acaso.
 
 David arrastró una silla y se sentó a su lado.
 
 ***
 
-Aquel sábado salió con la grupeta. Enrique no había venido; uno de los compañeros dijo que estaba de viaje y que volvería pronto. Pararon a desayunar en la cafetería de las tostadas pequeñas.
+Aquel sábado salió con la grupeta por primera vez desde el alta. Le había escrito a Enrique al salir del hospital para contarle que Ferrer lo había operado de urgencia y que todo iba bien, pero aquella mañana Enrique no había venido; uno de los compañeros dijo que estaba de viaje y que volvería pronto. Pararon a desayunar en la cafetería de las tostadas pequeñas.
 
 —Falta Enrique —dijo uno—. ¿Quién va a contar el chiste?
 
@@ -60,7 +60,7 @@ El lunes, Rafa le dejó un cómic en la bandeja azul.
 
 David miró la portada.
 
-—Ese ya me lo dejaste.
+—Ese ya lo tengo.
 
 —No puede ser. Lo compré la semana pasada.
 
@@ -102,7 +102,6 @@ Elena levantó la vista de su pantalla.
 
 Él lo dijo sin consultar la agenda. Elena lo apuntó y llamó. David volvió a mirar la portada del cómic. Recordaba el número completo, la conversación que había tenido con el transportista y la matrícula de la furgoneta que había venido aquella mañana. También recordaba cuánto tiempo había deseado volver a poder hacerlo.
 
-
 ***
 
 Aquella noche, en casa, David abrió el cuaderno del seminario que había salvado en la mudanza. Pasó las hojas hasta la cuarta página, donde había escrito «evidente» al lado de una flecha.
@@ -141,7 +140,7 @@ David apartó los platos y Gema le ayudó a recoger. Al dejar la tabla en la coc
 
 —¿Dónde había ido?
 
-—Unos días fuera. De vez en cuando lo llaman para alguna charla, aunque dice que ya está jubilado.
+—Unos días fuera. De vez en cuando lo llaman para algún congreso, aunque dice que ya está jubilado.
 
 —Tiene más vida social que yo.
 
@@ -171,7 +170,7 @@ Le dio la dirección de un restaurante del barrio que David no conocía.
 
 ***
 
-David llegó diez minutos antes. Al entrar vio a Enrique sentado a una mesa para tres, con el periódico doblado junto a una copa de vino. Se acercó por detrás.
+David llegó diez minutos antes. Al entrar vio a Enrique sentado a una mesa, con el periódico doblado junto a una copa de vino. Se acercó por detrás.
 
 —¿La de las tostadas estaba cerrada?
 

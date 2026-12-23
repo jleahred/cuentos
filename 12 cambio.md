@@ -52,7 +52,7 @@ Gema guardó el teléfono. David acercó la taza de ella, que se había quedado 
 
 Otro día salieron a dar un paseo corto y acabaron cenando en una taberna pequeña del barrio, sin mantel y con servilletas de papel. David pidió agua y Gema una copa de vino; hablaron de nada hasta que cerraron la cocina. Al volver al portal, discutieron sobre si él estaba ya para subir las escaleras sin parar en el segundo, y él la besó antes de que pudiera decirle que subiera a descansar. Ella le devolvió el beso.
 
-—La segunda cena me la debes tú —dijo él.
+—La primera queda pagada —dijo él—. La segunda me la debes tú.
 
 —Ahora sube a descansar.
 
@@ -140,7 +140,7 @@ Gema salió del despacho y saludó al hombre.
 
 —Perdona la espera. He tenido una mañana complicada.
 
-—No quería robarte tiempo. Solo venía a darte esto y a darte las gracias por lo del jueves.
+—No quería robarte tiempo. Solo venía a traerte esto y a darte las gracias por lo del jueves.
 
 Le entregó el sobre. Gema miró dentro y sacó una caja de pastas.
 
@@ -218,13 +218,13 @@ Gema se quedó quieta. Notó un frío rápido en el estómago. Pensó en David, 
 
 —Decían que eras muy blandita con la gente. Que no apretabas lo suficiente. Y de David dijeron que era indisciplinado.
 
-Gema miró la carpeta cerrada sobre la mesa. Empezó a pensar cómo se lo diría a su equipo.
+Gema miró la carpeta abierta sobre la mesa. Empezó a pensar cómo se lo diría a su equipo.
 
 Hubo un silencio largo.
 
 —¿Cuándo? —preguntó Gema—. Si hay que recortar, empieza por mí. Sin ellos esto no funciona.
 
-Beatriz dejó pasar unos segundos antes de cerrar la libreta de anotaciones.
+Beatriz dejó pasar unos segundos antes de cerrar la carpeta.
 
 —Ah, no te lo he dicho. Los despidos ya se han hecho. Esta mañana.
 
@@ -256,7 +256,7 @@ Gema soltó el aire de golpe y se le escapó una risa.
 
 —Yo intenté que tuvieran lo que necesitaban.
 
-Beatriz cerró la carpeta.
+Beatriz recogió la carpeta.
 
 —He visto una máquina de café al entrar. ¿Te importa si vamos? El médico dice que me levante de vez en cuando, y estas sillas deben de haberse diseñado para que uno le haga caso.
 
@@ -276,7 +276,7 @@ Gema recogió el primer vaso antes de que la máquina terminara de zumbar.
 
 —¿Lo sabías?
 
-—Claro que lo sabía. Sabían que no iban a cobrar más y que podía perjudicarlos al año siguiente. Aun así, quisieron terminarlo.
+—Claro que lo sabía. Aun así, quisieron terminarlo.
 
 Gema sonrió.
 
@@ -356,7 +356,7 @@ David salió del pasillo con una carpeta en la mano. Al verlas, se acercó a Gem
 
 Beatriz los miró. David se volvió hacia ella y se detuvo un segundo.
 
-—Te vi en la cena de Navidad —dijo—. Estabas al lado de Vidal.
+—Te vi en la cena de Navidad —dijo—. Estabas cerca de Vidal.
 
 —Alguien tenía que escuchar —dijo Beatriz—. Soy Beatriz Montes.
 

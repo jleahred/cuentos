@@ -32,7 +32,7 @@ Arrancaron cuando el semáforo se puso verde. David rodó un rato al final del g
 
 Pararon en la de las tostadas pequeñas. David pidió una infusión y una tostada con tomate.
 
-—¿Qué tal en la empresa de mi ahijada? —le preguntó Enrique.
+—¿Qué tal en la oficina donde trabaja mi ahijada? —le preguntó Enrique.
 
 —He empezado esta semana.
 
@@ -44,9 +44,7 @@ Pararon en la de las tostadas pequeñas. David pidió una infusión y una tostad
 
 —Igual.
 
-—Ya.
-
-—¿Qué tal la entrevista?
+—Ya. ¿Y qué tal la entrevista?
 
 —Andando.
 

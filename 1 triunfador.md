@@ -114,9 +114,7 @@ Marta se rio.
 
 —Pobrecita. Y has tenido que conformarte conmigo para la cena con parejas.
 
-—Era importante ir acompañado. Schneider venía con su mujer.
-
-—No me quejo. Sorprendentemente, casi has estado encantadora.
+—Era importante ir acompañado. Schneider venía con su mujer. Además, no me quejo: sorprendentemente, casi has estado encantadora.
 
 —Gracias. Tú has sido un idiota, como siempre. Y la próxima vez avísame con algo más de dos horas.
 
@@ -182,7 +180,7 @@ Marta se rio.
 
 —También tengo un gimnasio que utilizo casi todos los días.
 
-—Lo sé. No bebes, no fumas, comes sano, haces ejercicio... ¿Hay algo que hagas por puro placer?
+—Ya. ¿Y hay algo que hagas por puro placer?
 
 —Leo, estudio idiomas, resuelvo problemas matemáticos...
 
@@ -356,27 +354,7 @@ Marta lo miró.
 
 —No todo el mundo puede seguirte el ritmo.
 
-—Lo sé. ¿Has visto últimamente la televisión?
-
-—¿Qué tiene que ver?
-
-—Es un espectáculo lamentable. Programas estúpidos, personajes mediocres, conversaciones absurdas...
-
-—Pues no la veas.
-
-—Se basa en estudios de mercado, ahí tienes un dato objetivo de que los tontos abundan.
-
-—Genio.
-
-—¿Por qué?
-
-—A veces la gente solo quiere entretenerse, David.
-
-—Eso es lo que me preocupa.
-
-—Eres un caso perdido.
-
-—Por eso prefiero trabajar solo siempre que puedo.
+—Lo sé. Por eso prefiero trabajar solo siempre que puedo.
 
 —Y salir en bicicleta solo. Y vivir solo. Yo, en cambio, prefiero tener amigos.
 

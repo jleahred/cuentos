@@ -126,13 +126,13 @@ Enrique escuchaba sin interrumpirlo. David bebió un sorbo de agua.
 
 —Y ahora esto. Mi jefa me ha preguntado por una factura que acababa de revisar, la tenía abierta delante de las narices y me he quedado en blanco.
 
-—¿Con Rafa también te has quedado en blanco?
+—¿Con tus otros compañeros también te has quedado en blanco?
 
-—No. Con Rafa no. Pero Rafa no es mi jefa.
+—No. Con Rafa o con Elena no. Pero ellos no son mis jefes.
 
 David soltó el vaso sobre la mesa.
 
-—El otro día vino a dejarme una infusión y tiré el bolígrafo al suelo. Al agacharme me di con el borde de la mesa en la cabeza. Hoy con la factura, lo mismo. Ayer salí con ella a la cena de dirección —defendió a todo su equipo sin levantar la voz— y después caminamos un rato. Hasta cuando llegó su taxi me costó despedirme a tiempo. No sé, quizá me estoy volviendo más torpe de lo que pensaba.
+—El otro día vino a dejarme una infusión y tiré el bolígrafo al suelo. Al agacharme me di con el borde de la mesa en la cabeza. Hoy con la factura, lo mismo. Ayer salí con ella a la cena de dirección (defendió a todo su equipo sin levantar la voz) y después caminamos un rato. Hasta cuando llegó su taxi me costó despedirme a tiempo. No sé, quizá me estoy volviendo más torpe de lo que pensaba.
 
 —¿Y cuando la oyes hablar o reírse con otros en la oficina te encuentras mal?
 
@@ -202,7 +202,7 @@ Enrique arqueó las cejas.
 
 —Ya —dijo Enrique, sacando un bolígrafo del bolsillo—. Menos mal que eres listo.
 
-Pidió una servilleta de papel al camarero y anotó un nombre y un número de teléfono.
+Pidió una servilleta de papel al camarero y anotó un nombre y un número de teléfono con una letra apretada y casi ilegible.
 
 —Tienes dos cosas, David. La primera es la que de verdad te ha vuelto más lento. Por ese soplo, por lo que pasa al comprimir en el cuello y por lo que cuentas, podría tratarse de una fístula: una comunicación anómala entre una arteria y una vena que altera el riego en el cerebro. Hay que comprobarlo bien.
 
@@ -278,7 +278,7 @@ David levantó la cabeza.
 
 —Es absurdo —dijo David—. Necesito el sueldo y apenas acabo de empezar allí.
 
-—Entonces pide la baja unos días. No vuelvas por la nave ni contestes sus mensajes. Cuanto menos te cruces con ella, mejor.
+—Entonces pide la baja unos días. No vuelvas por la oficina ni contestes sus mensajes. Cuanto menos te cruces con ella, mejor.
 
 —No es para tanto, Enrique. Es mi jefa, nada más.
 

@@ -142,7 +142,7 @@ Unos días después se encontró a Luis en el portal. Estaba sujetando la puerta
 
 —Un poco más a la izquierda —dijo Luis.
 
-—A mi izquierda o a la tuya —preguntó la mujer.
+—¿A mi izquierda o a la tuya? —preguntó la mujer.
 
 —A la tuya.
 
@@ -170,7 +170,7 @@ David salió detrás de él. El sol le dio en la cara. Cerró los ojos un instan
 
 El sábado por la mañana alguien llamó a su puerta. Era Luis, con un destornillador en la mano.
 
-—Estoy arreglando una bisagra en casa y me he acordado de tu trastero. ¿Te importa que le eche un vistazo?
+—Estoy arreglando una bisagra en casa y me he acordado de tu trastero; con el inquilino anterior ya se atascaba la puerta. ¿Te importa que le eche un vistazo?
 
 David estuvo a punto de decirle que no. Miró la bicicleta, que seguía ocupando un rincón del salón.
 
@@ -232,7 +232,7 @@ Entró en su casa. David subió al tercer piso y abrió la puerta. Se quedó mir
 
 ***
 
-A la mañana siguiente sacó la bicicleta por primera vez desde la mudanza. Le costó encontrar una salida de la ciudad que le gustara. En un semáforo se detuvo junto a un grupo de ciclistas.
+El martes por la mañana sacó la bicicleta por primera vez desde la mudanza. Le costó encontrar una salida de la ciudad que le gustara. En un semáforo se detuvo junto a un grupo de ciclistas.
 
 Uno de ellos miró su bicicleta.
 
@@ -372,13 +372,11 @@ David esperó junto al mostrador. Al fondo había una puerta de cristal que daba
 
 La puerta se abrió. Una mujer salió hablando por teléfono, con una carpeta bajo el brazo. Escuchó unos segundos, miró el reloj y cruzó la oficina.
 
-—Es Gema —le dijo la mujer de recepción.
-
-—¡Gema! El de la entrevista.
+—Es Gema —le dijo la mujer de recepción, levantando un poco la voz—. ¡Gema! El de la entrevista.
 
 Gema se volvió, miró a David un instante y le hizo una señal para que la siguiera. Él caminó detrás de ella hasta la puerta de la nave.
 
-—¿El conductor está bien? ... Menos mal. Dile a Carlos que me llame en cuanto llegue.
+—¿El conductor está bien?... Menos mal. Dile a Carlos que me llame en cuanto llegue.
 
 Colgó y sacó una hoja de la carpeta sin dejar de andar.
 
@@ -438,7 +436,7 @@ Gema lo miró un segundo.
 
 —Pasa por Recursos Humanos para los papeles y diles que empiezas el lunes. El lunes pregunta por Elena, ella te enseñará todo.
 
-—¿Así? ¿Sin más? ¿Y por qué en RRHH van a creerme?
+—¿Así? ¿Sin más? ¿Y por qué en Recursos Humanos van a creerme?
 
 —Vaya, piensas en todo. Solo haz lo que te he dicho.
 
@@ -496,7 +494,7 @@ David cogió el albarán y empezó a leer. Buscó el número de pedido en el ord
 
 Elena se inclinó sobre la pantalla.
 
-—Ese es el de la semana pasada. El de este mes está en la pestaña de al lado.
+—Ese es del mes pasado. Los de la semana pasada están en la pestaña de al lado.
 
 David parpadeó. No había visto la segunda pestaña.
 

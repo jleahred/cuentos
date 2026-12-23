@@ -362,7 +362,7 @@ Despertó en una cama de hospital.
 
 Una enfermera estaba comprobando un monitor.
 
-—Buenos días. ¿Cómo se encuentra?
+—Hola. ¿Cómo se encuentra?
 
 —¿Qué ha pasado?
 

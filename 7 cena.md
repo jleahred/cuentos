@@ -222,7 +222,7 @@ Caminaron un poco. Gema se subió el cuello del abrigo.
 
 —¿Qué presentación?
 
-—Vamos, genio. Me lo dijo ella nada más enviármela. Y aunque no lo hubiera hecho: Elena es fantástica, pero no hace las presentaciones así.
+—Vamos, genio. Me lo dijo ella nada más enseñármela. Y aunque no lo hubiera hecho: Elena es fantástica, pero no hace las presentaciones así.
 
 David se paró.
 
@@ -238,7 +238,7 @@ Gema lo miró.
 
 David se rio. Luego dejó de reírse.
 
-—Precisamente. La entrevista... si puede llamarse así. Estás un poco loca. En RRHH no dudaron cuando les dije que estaba contratado.
+—Precisamente. La entrevista... si puede llamarse así. Estás un poco loca. En Recursos Humanos no dudaron cuando les dije que estaba contratado.
 
 —Claro, ¿por qué tenían que dudar?
 
@@ -248,11 +248,7 @@ David se rio. Luego dejó de reírse.
 
 David la miró.
 
-—Además, tengo un arma secreta —añadió Gema—
-
-—¿Cuál?
-
-—Mi gente. Ellos son los que realmente te valorarán, sabrán si encajas y sacarán lo mejor de ti.
+—Además, confío en mi gente —añadió Gema—. Si no encajaras, ya me habría enterado.
 
 —No pareces tan ogro.
 
@@ -278,13 +274,13 @@ David abrió la boca, pero no le salió ninguna excusa decente. Se aclaró la ga
 
 —Nada. Que... uno a veces se distrae.
 
-—Claro —dijo Gema, con una sonrisa apenas visible—.
+—Claro —dijo Gema, con una sonrisa apenas visible.
 
 —Un poco cruel sí eres.
 
 —Lo justito.
 
-Siguieron andando. Un grupo de gente salió de una tienda con bolsas y tuvieron que hacerse a un lado. Gema esperó a que pasaran y retomó el paso junto a él. David se metió las manos en los bolsillos. El traje era bueno; no le apretaba.
+Siguieron andando. Un grupo de gente salió de un restaurante y tuvieron que hacerse a un lado. Gema esperó a que pasaran y retomó el paso junto a él. David se metió las manos en los bolsillos. El traje era bueno; no le apretaba.
 
 —¿No debería pedirte un aumento? —dijo.
 
@@ -304,7 +300,7 @@ Siguieron andando. Un grupo de gente salió de una tienda con bolsas y tuvieron 
 
 —¿Porque sabía que podía hacerlo?
 
-—No creo que se parase a pensarlo. Te vio y te pidió ayuda. Elena sabe esas cosas.
+—Mi tío dice siempre que la gente lista se fía demasiado de lo que sabe explicar —dijo Gema—. Elena no pierde el tiempo en eso: te vio y te pidió ayuda.
 
 —Pero ¿cómo las sabe?
 
@@ -330,6 +326,6 @@ Gema se detuvo en la esquina. Había un taxi parado.
 
 —Eso también. Me refería a sonreír. Te sienta bien.
 
-Gema se acercó y lo abrazó. Fue un abrazo corto. David se quedó con los brazos un segundo más de lo necesario. Luego ella se metió en el taxi y el coche se fue.
+Gema se acercó y lo abrazó. Fue un abrazo corto. David se quedó con los brazos un segundo más de lo necesario. Luego ella se metió en el taxi, se volvió para saludarlo desde la ventanilla y el coche se fue.
 
 David se quedó en la acera, con el abrigo puesto, mirando las luces.

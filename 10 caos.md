@@ -118,15 +118,11 @@ A mediodía le dolía la espalda. Había dado dos mordiscos a un bocadillo cuand
 
 —Dos conductores no pueden hacer la última ruta. Se les acaba el tiempo.
 
-David miró la hoja diez segundos.
+David miró la hoja despacio, frunciendo el ceño.
 
-—Estos dos pedidos son para el mismo cliente —dijo señalando dos líneas separadas por media página—. El cuatro mil doscientos doce pone «Polígono Los Olivos» y el cuatro mil doscientos cuarenta y siete, «calle Bronce, nave cuatro». Es el mismo sitio; los he separado esta mañana. Y los tres palés de Pinto caben en la furgoneta tres si pasas las cajas ligeras al fondo, porque lleva doscientos kilos menos que ayer. Si metes lo de Parla a la vuelta del camión pequeño, les sobra casi una hora.
+—Estos dos pedidos son para el mismo cliente —dijo señalando dos líneas separadas por media página—. Uno pone «Polígono Los Olivos» y el otro «calle Bronce, nave cuatro». Los he separado esta mañana; van al mismo sitio. Y los tres palés de Pinto caben en la furgoneta tres si pasas las cajas ligeras al fondo. Si metes lo de Parla a la vuelta del camión pequeño, les sobra casi una hora.
 
-Carlos se quedó mirándolo con la hoja en la mano.
-
-—¿Te sabes los números de albarán de memoria?
-
-—Los he leído a las nueve —dijo David, sin darle importancia.
+Carlos lo miró un segundo antes de comprobar la hoja.
 
 —Esa calle está cortada —dijo Pilar, mirando por encima de su hombro—. Llevan semanas de obras. Si los mandas por ahí, no salen en una hora.
 
@@ -136,7 +132,7 @@ Pilar cogió el bolígrafo y tachó dos calles. Carlos llamó a los conductores.
 
 Entre los cuatro reorganizaron las salidas. Pilar vio un número de pedido mal copiado antes de que cerraran la furgoneta.
 
-—Te debo una —dijo él.
+—Te debo una —dijo David.
 
 —Apúntala. Con la cara que tienes, luego se te olvida.
 
@@ -170,13 +166,9 @@ Carlos miró el reloj.
 
 —Mientras no me borres nada.
 
-David hizo una copia y empezó a montar un modelo. No bastaba con ordenar códigos postales: cruzaba ventanas horarias, volumen de carga, tiempos de muelle y trayectos de vuelta, todo a la vez. Mientras Carlos hojeaba la carpeta verde buscando un pedido de Fuenlabrada que no aparecía en la hoja de cálculo, David ni siquiera levantó la vista de la pantalla.
+David hizo una copia y empezó a montar un modelo. No bastaba con ordenar códigos postales: había que cruzar ventanas horarias, volumen de carga, tiempos de muelle y trayectos de vuelta. Al repasar los tres archivos detectó lo que nadie había visto: media docena de pedidos de Fuenlabrada estaban metidos con el código postal de Leganés, y dos de ellos eran del cliente que cerraba a las dos.
 
-—Está en la pestaña tres del archivo de ayer, fila ciento cuarenta —dijo—. Lo metieron con el código postal de Leganés. Hay otros cuatro igual; dos de ellos son del cliente que el conductor del muelle uno mencionó esta mañana tomando café, el que cierra a las dos.
-
-Carlos dejó de pasar páginas y se le quedó mirando.
-
-La cabeza de David volvía a funcionar como antes, enlazando en segundos datos que había leído seis horas atrás con cifras de la hoja de Gema y papeles sueltos de la nave. Pero ahora cada cruce le costaba el doble. Tenía que apretar los dientes para no perder el hilo cuando el soplo le retumbaba en el oído.
+Tenía momentos de lucidez en los que su cabeza volvía a enlazar decenas de variables a la vez, como antes. Pero ahora no le salía solo: tenía que forzarlo a base de disciplina y esfuerzo, apretando los dientes para no perder el hilo cada vez que el soplo le retumbaba en el oído.
 
 La primera propuesta parecía impecable hasta que Carlos la vio.
 
@@ -212,13 +204,13 @@ Al rato lo miró de arriba abajo y le dejó un plátano y una botella de agua so
 
 —Y tómate eso, que pareces un fantasma.
 
-El plátano acabó aplastado junto a unos albaranes. David comía mal y a deshoras, cuando se acordaba; apenas bebía agua y pasaba tardes enteras sin levantarse al baño para no cortar el hilo de un cálculo. De noche, en casa o en la oficina vacía de la nave, dormía tres o cuatro horas a ratos y volvía a la pantalla. Cuando el cansancio le pesaba demasiado, se acordaba de Gema quieta frente a la lista de nombres, con la caja de pañuelos junto al teclado, y seguía.
+El plátano acabó aplastado junto a unos albaranes. David comía mal y a deshoras, cuando se acordaba, dormía tres o cuatro horas a ratos y volvía a la pantalla. Cuando el cansancio le pesaba demasiado, se acordaba de Gema quieta frente a la lista de nombres, con la caja de pañuelos junto al teclado, y seguía.
 
 En la oficina, Gema consiguió retrasar dos recogidas que no eran urgentes y habló con clientes para cambiar ventanas de entrega. Elena revisó los pedidos que podían salir juntos. Rafa llamó a cada conductor que conocía y encontró uno dispuesto a hacer una ruta extra. Un transportista les dijo que no; otro pidió unas condiciones que Gema no podía aceptar.
 
 Cada noche David rehacía el programa con lo que había ocurrido durante el día, exprimiendo cada minuto muerto de las rutas y cada metro libre de las furgonetas. Después enviaba las propuestas a Gema y a Carlos. A la mañana siguiente, ellos las revisaban con los conductores y cambiaban lo que hiciera falta.
 
-El miércoles a las diez se averió una furgoneta. Mientras Carlos buscaba los listados, David repartió sus diecisiete entregas de cabeza en menos de un minuto, citando de memoria el orden de parada de tres conductores distintos y el hueco libre de un camión que había visto salir el día anterior.
+El miércoles a las diez se averió una furgoneta. Mientras Carlos buscaba los listados, David se encerró cinco minutos con las hojas del día y repartió las diecisiete entregas entre tres rutas en marcha aprovechando los huecos de vuelta. Al levantar la vista le latía la sien, pero ningún pedido se quedó en tierra.
 
 Esa tarde lo llamó Gema. Tenía la voz más ligera que al principio de la semana.
 
@@ -232,7 +224,7 @@ Esa tarde lo llamó Gema. Tenía la voz más ligera que al principio de la seman
 
 —¿Cómo te encuentras? Dime la verdad.
 
-David se frotó la nuca. El soplo le latía detrás de la oreja derecha, constante, y llevaba desde mediodía posponiendo ir al baño.
+David se frotó la nuca. El soplo le latía detrás de la oreja derecha, constante.
 
 —Mejor que el lunes —dijo—. En serio, estoy perfecto.
 
@@ -306,7 +298,7 @@ Cuando llegó, las luces de la oficina seguían encendidas. Antes de entrar, le 
 
 —Buen trabajo —dijo Salas. La voz sonaba un poco lejana, como en manos libres—. Nos han contado lo de Getafe.
 
-Tenía ganas de sentarse, pero también de terminar cuanto antes.
+David tenía ganas de sentarse, pero también de terminar cuanto antes.
 
 —Lo ha hecho todo el equipo.
 

@@ -70,11 +70,11 @@ El presidente había reorganizado temporalmente la división y Andrés se ocupab
 
 David guardó silencio.
 
-—Necesitamos garantizar la continuidad de los proyectos —continuó el presidente—. Andrés está haciendo un trabajo excelente.
+—Necesitamos garantizar la continuidad de los proyectos —continuó el presidente—. Andrés ya está al frente de la división.
 
-—Andrés es un ingeniero mediocre.
+—Sabes perfectamente que no da la talla.
 
-—Es un buen profesional y conoce perfectamente la división.
+—Conoce perfectamente la división.
 
 —Porque yo la he diseñado.
 
@@ -196,9 +196,7 @@ El médico guardó silencio.
 
 Las nuevas pruebas tampoco ofrecieron respuestas concluyentes.
 
-David consultó a otros especialistas en Madrid y después viajó a Barcelona. Unos insistían en el estrés y la falta de sueño; otros solicitaban nuevas pruebas.
-
-Ninguno encontró una explicación que lo convenciera. Siguió buscando: viajó a Londres, después a Zúrich y finalmente a Estados Unidos. Pidió cita con neurólogos de prestigio y especialistas en trastornos cognitivos poco frecuentes.
+David consultó a otros dos neurólogos en Madrid y después viajó a Barcelona y a Londres; cinco especialistas en total, todos de prestigio. Unos insistían en el estrés y la falta de sueño; otros solicitaban nuevas pruebas. Ninguno encontró una explicación que lo convenciera.
 
 Pagó consultas privadas, vuelos y hoteles. Se sometió a resonancias, análisis y nuevas evaluaciones. En cada consulta habló de memoria, de atención, de razonamiento. En ninguna habló del soplo. Cada viaje terminaba con otra carpeta de informes.
 

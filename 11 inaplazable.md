@@ -94,9 +94,7 @@ Gema asintió despacio. Él siguió mirando sus manos.
 
 —Cuando entré en vuestra oficina, me pareció un sitio pequeño, gris, lleno de gente corriente haciendo un trabajo cualquiera. Muy lejos de mi nivel. Ni me molesté en miraros de verdad.
 
-Gema se quedó callada un segundo.
-
-Gema le acarició los dedos con el pulgar. David quiso decirle que ahora era distinto, pero no estaba seguro de qué parte de él había cambiado y cuál había dejado de funcionar.
+Gema se quedó callada un segundo y le acarició los dedos con el pulgar. David quiso decirle que ahora era distinto, pero no estaba seguro de qué parte de él había cambiado y cuál había dejado de funcionar.
 
 —Es extraño. No quiero morir ni quedarme mal, pero lo que más me asusta es arrastrarte a eso. O volver a ser el de antes y perderte.
 
@@ -154,7 +152,7 @@ Empezó a repasar la última conversación. David había dicho que tenía miedo 
 
 Se levantó para ir a buscar agua. Frente a la máquina tardó en encontrar una moneda. La botella quedó atrapada a mitad de caída. Gema golpeó el cristal con la palma. Un hombre se volvió a mirarla; ella pidió perdón, aunque el hombre no había dicho nada, y golpeó otra vez, más fuerte. La botella cayó.
 
-Al volver a la sala encontró a Elena junto a las sillas, con el abrigo puesto y el bolso colgado del hombro. Aunque le había dicho que no hiciera falta, allí estaba. Gema fue hacia ella. No llegó a decirle nada: Elena la abrazó y Gema se agarró a su abrigo.
+Al volver a la sala encontró a Elena junto a las sillas, con el abrigo puesto y el bolso colgado del hombro. Aunque le había dicho que no hacía falta, allí estaba. Gema fue hacia ella. No llegó a decirle nada: Elena la abrazó y Gema se agarró a su abrigo.
 
 —Tarda mucho —dijo.
 
@@ -204,7 +202,7 @@ Gema se miró las manos. En una uña todavía le quedaba un borde fino de tinta 
 
 —Sí. Aunque no se quede conmigo. —Tragó saliva—. Pero me dolería muchísimo.
 
-—Claro. —Su tío hizo una pausa—. A veces parece que él mismo cree que todo lo bueno que ha hecho estos meses solo ha ocurrido porque estaba enfermo. La cabeza que tenía antes no va a borrar lo que ha vivido aquí. Si sale bien, tendrás que conocer al que ya no necesita tanta ayuda. Y él tendrá que aprender a no esconderte las cosas.
+—Claro —dijo su tío tras una pausa—. Si sale bien, tendrás que conocer al que ya no necesita tanta ayuda. Y él tendrá que aprender a no esconderte las cosas.
 
 Gema guardó silencio. Pensó en David apartándose de ella en aquella esquina y en su mano buscándola en el suelo del despacho.
 
