@@ -180,7 +180,7 @@ Gema entró un minuto después con el portátil y una memoria USB.
 
 —Perdone. Estaba preparando la presentación de los resultados.
 
-—No se preocupe. Ya he visto los informes. Tengo un equipo de ingenieros que disfruta revisando números y después me los explica con palabras pequeñas.
+—No se preocupe. Ya he visto los informes. Tengo un equipo de ingenieros al que le encanta masticar números y buscar patrones; son buenísimos. Yo solo les marco hacia dónde mirar y procuro cuidarlos bien. Son tan listos para las cifras... y tan tontos para otras cosas.
 
 —Por si necesita consultar algún detalle.
 
