@@ -120,7 +120,7 @@ Marta se rio.
 
 —Sabía que no me fallarías.
 
-—Ese es tu problema, David. Estás demasiado acostumbrado a que todo el mundo haga lo que quieres.
+—Estás demasiado acostumbrado a que todo el mundo haga lo que quieres.
 
 —Tú no lo haces.
 
@@ -346,7 +346,7 @@ Marta suspiró.
 
 —Me hace sentir solo.
 
-Marta lo miró.
+El coche se detuvo en un semáforo. Marta lo miró bajo la luz naranja de las farolas.
 
 —Eres un arrogante.
 
@@ -496,7 +496,7 @@ David guardó silencio.
 
 —Ya me lo has dicho.
 
-Durante unos momentos ninguno dijo nada.
+El coche redujo la marcha y se detuvo frente al portal de Marta. Durante unos momentos ninguno dijo nada.
 
 —No te preocupes —dijo Marta—. Clara es más organizada, más capaz y bastante más inteligente que yo. No vas a tener ningún problema.
 
