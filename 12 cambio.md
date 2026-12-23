@@ -88,7 +88,7 @@ Gema llevaba toda la mañana atendiendo llamadas. La última había sido de Carl
 
 A las doce llegó un cliente que preguntó por ella. La recepcionista le dijo que tendría que esperar unos minutos.
 
-Poco después entró una mujer de unos sesenta años, con un abrigo claro y una carpeta bajo el brazo.
+Poco después entró una mujer menuda y ágil, de pelo blanco algo ahuecado, con un abrigo claro y una carpeta bajo el brazo. No tenía un solo retoque en la cara: cada arruga le acompañaba el gesto y le daba una seguridad que imponía sin esfuerzo.
 
 —Buenos días. ¿Podría ver a Gema?
 

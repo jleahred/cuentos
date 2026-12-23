@@ -16,7 +16,7 @@ Todo cuadraba.
 
 —Lo sé.
 
-Clara se acercó.
+Clara se acercó. Tenía la melena rubia corta, la cara redonda y un gesto siempre aplicado.
 
 —¿Quieres que les eche un vistazo?
 

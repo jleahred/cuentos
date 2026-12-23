@@ -62,7 +62,7 @@ Rafa se giró hacia la pantalla. Le temblaban los hombros.
 
 ***
 
-A las cuatro, un mensajero dejó un traje en recepción. David se lo probó en el baño. Le quedaba bien. Se miró en el espejo: azul oscuro, como los de antes. Se ajustó los puños. Se dijo que iba por compromiso. Se lo repitió despacio.
+A las cuatro, un mensajero dejó un traje en recepción. David se lo probó en el baño. Le quedaba bien. Se miró en el espejo y se apartó un mechón del pelo castaño ondulado: el traje, azul oscuro como los de antes, le caía bien sobre los hombros delgados. Se ajustó los puños. Se dijo que iba por compromiso. Se lo repitió despacio.
 
 Antes de marcharse, Gema le dio su dirección y quedaron en compartir un taxi hasta el hotel.
 
@@ -96,7 +96,7 @@ La cena era en un hotel del centro, en un salón con lámparas de araña, un ár
 
 ***
 
-Al otro lado de la mesa estaban Salas, el director general, y su mujer. Vidal, el de finanzas, había venido con la suya, y el concejal Romero estaba sentado junto a su esposa. Un par de sitios más allá había una mujer de unos sesenta años que escuchaba con el vaso de agua delante.
+Al otro lado de la mesa estaban Salas, el director general, y su mujer. Vidal, el de finanzas, había venido con la suya, y el concejal Romero estaba sentado junto a su esposa. Un par de sitios más allá había una mujer menuda de unos sesenta años, de pelo blanco, que escuchaba con el vaso de agua delante.
 
 Gema presentó a David y le fue diciendo los nombres. Él procuró quedarse con alguno.
 

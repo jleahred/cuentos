@@ -350,7 +350,7 @@ La mujer cogió el teléfono y, después de colgar, miró a David.
 
 —Perdona. Un camión ha tenido un accidente y estamos intentando sacar adelante la entrega. Hoy tenemos un día de locos.
 
-En la oficina había gente de pie junto a las mesas, mirando pantallas o hablando a la vez. Un hombre cruzó con una carpeta bajo el brazo.
+Era una planta amplia y sencilla, sin tabiques, salvo las paredes de cristal del despacho del fondo y de la sala de reuniones. Había gente de pie junto a las mesas, mirando pantallas o hablando a la vez. Un hombre cruzó con una carpeta bajo el brazo.
 
 —¡El de Getafe no contesta! —gritó hacia el fondo.
 
@@ -370,7 +370,7 @@ Una mujer cruzó la oficina con una carpeta abierta.
 
 David esperó junto al mostrador. Al fondo había una puerta de cristal que daba a un despacho.
 
-La puerta se abrió. Una mujer salió hablando por teléfono, con una carpeta bajo el brazo. Escuchó unos segundos, miró el reloj y cruzó la oficina.
+La puerta se abrió. Una mujer alta y morena, con el pelo largo y espeso recogido en una coleta y sin apenas maquillaje, salió hablando por teléfono con una carpeta bajo el brazo. Escuchó unos segundos, miró el reloj y cruzó la oficina.
 
 —Es Gema —le dijo la mujer de recepción, levantando un poco la voz—. ¡Gema! El de la entrevista.
 
@@ -448,7 +448,7 @@ Se alejó con la carpeta y David regresó a recepción con la hoja en la mano. A
 
 ***
 
-El lunes, Elena lo recibió en la oficina.
+El lunes, Elena lo recibió en la oficina. Era menuda, de pelo castaño largo y liso.
 
 —Tú eres David, ¿no? Soy Elena. Ven, te enseño esto antes de que empiecen a llegar los transportistas. ¿Cómo diste con nosotros?
 
@@ -460,7 +460,7 @@ El lunes, Elena lo recibió en la oficina.
 
 —Cualquier día de estos le doy un tirón de orejas y le digo que busque uno nuevo.
 
-Así que ella era la ahijada, pensó David. Antes de que pudiera preguntar nada más, un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
+Así que ella era la ahijada, pensó David. Antes de que pudiera preguntar nada más, un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, de pelo claro y algo despeinado, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
 
 —Rafa, no le asustes el primer día —dijo Elena.
 

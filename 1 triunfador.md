@@ -4,7 +4,7 @@
 
 —Éxito rotundo —dijo Marta.
 
-David sonrió mientras esperaban el coche.
+David sonrió mientras esperaban el coche bajo la marquesina del hotel, entre los mármoles iluminados y el silencio discreto del vestíbulo.
 
 —¿Tenías alguna duda?
 
