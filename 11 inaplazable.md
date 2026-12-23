@@ -50,13 +50,13 @@ Gema le cogió la mano.
 
 ***
 
-Ferrer llegó con una carpeta y les explicó que las pruebas no mostraban una hemorragia. Los síntomas habían mejorado, pero el episodio hacía más urgente tratar la fístula. El equipo estaba preparando la intervención para ese mismo día.
+Ferrer llegó con una carpeta y preguntó a David si prefería hablar a solas. Él dijo que no. La doctora les explicó que las pruebas no mostraban una hemorragia. Los síntomas habían mejorado, pero el episodio hacía más urgente tratar la fístula. El equipo estaba preparando la intervención para ese mismo día.
 
 —Entraremos con un catéter por una arteria y trataremos de cerrar la conexión —dijo—. Como ya hablamos, hay riesgos. Y no podemos prometer cuánto mejorará después.
 
 David preguntó por el brazo. La doctora le pidió que levantara las dos manos y apretara las suyas. Después le explicó lo que sabían y lo que todavía tendrían que vigilar.
 
-Gema escuchaba en silencio. David le había dicho que podía quedarse cuando Ferrer se lo preguntó. Ahora le costaba mirarla.
+Gema escuchaba en silencio. David había querido que se quedara, y ahora le costaba mirarla.
 
 —¿Cuánto tiempo tengo para pensarlo? —preguntó.
 
@@ -92,17 +92,9 @@ Gema esperó.
 
 Gema asintió despacio. Él siguió mirando sus manos.
 
-—Cuando llegué, pensaba que estaba rodeado de gente que no daba para más.
+—Cuando entré en vuestra oficina, me pareció un sitio pequeño, gris, lleno de gente corriente haciendo un trabajo cualquiera. Muy lejos de mi nivel. Ni me molesté en miraros de verdad.
 
-—¿Yo también?
-
-—Tú también.
-
-—No os conocía —dijo él.
-
-—No parece que quisieras conocernos.
-
-—No. No quería.
+Gema se quedó callada un segundo.
 
 Gema le acarició los dedos con el pulgar. David quiso decirle que ahora era distinto, pero no estaba seguro de qué parte de él había cambiado y cuál había dejado de funcionar.
 
@@ -114,11 +106,9 @@ Ella le apretó la mano.
 
 —No sé si lo habría hecho antes.
 
-—Yo no estaba antes. Estoy ahora.
-
 Gema miró las manos de los dos.
 
-Alguien llamó a la puerta. Era una enfermera. David soltó la mano de Gema para coger el bolígrafo. Leyó los papeles despacio y preguntó a la enfermera por algo que no entendía. Ella llamó a Ferrer, que volvió y se lo explicó. Después firmó.
+Alguien llamó a la puerta. Era una enfermera. David soltó la mano de Gema para coger el bolígrafo, repasó los papeles despacio y firmó.
 
 ***
 
@@ -130,7 +120,7 @@ Gema caminó junto a la camilla hasta donde la dejaron pasar. David llevaba una 
 
 —Entonces serán dos.
 
-Gema se inclinó y le besó la frente. David cerró los ojos. Quiso pedirle que esperara, aunque no sabía si se refería a aquel pasillo o a después.
+Gema se inclinó y le besó la frente. David cerró los ojos.
 
 —Estaré aquí —dijo ella.
 
@@ -154,15 +144,17 @@ Al cabo de un rato miró la hora. Había pasado el tiempo que les habían dicho 
 
 —Todavía sigue en quirófano. En cuanto sepamos algo, vendrán a hablar con usted.
 
-Gema volvió a su silla. Sacó el teléfono y escribió a Elena: «Aún no ha salido». Lo dejó boca abajo sobre el asiento de al lado. Cuando vibró, no lo cogió enseguida.
+Gema volvió a su silla. Sacó el teléfono y escribió a Elena: «Aún no ha salido». Lo dejó boca abajo sobre el asiento de al lado. Cuando vibró, ni lo miró.
 
-Elena le preguntaba si quería que fuera. Esta vez Gema escribió que sí. Después llamó a su tío. Él le dijo que iba para allá.
+Después llamó a su tío. No había querido alarmarlo antes, pero ya no aguantaba más tiempo sola. Cuando le dijo en qué hospital estaba y que operaban de urgencia a David, un compañero de la oficina, al otro lado hubo un segundo de silencio.
+
+—Voy para allá —dijo él, sin hacer preguntas.
 
 Empezó a repasar la última conversación. David había dicho que tenía miedo de volver a ser el de antes. Ella había pensado en las fotos, en las mujeres, en la forma en que él miraba a la cámara. Ahora le parecía una estupidez. Podía no volver a verlo despierto y ella había estado preocupada por si dejaba de gustarle: ella no era una supermodelo.
 
 Se levantó para ir a buscar agua. Frente a la máquina tardó en encontrar una moneda. La botella quedó atrapada a mitad de caída. Gema golpeó el cristal con la palma. Un hombre se volvió a mirarla; ella pidió perdón, aunque el hombre no había dicho nada, y golpeó otra vez, más fuerte. La botella cayó.
 
-Al volver a la sala encontró a Elena junto a las sillas, con el abrigo puesto y el bolso colgado del hombro. Gema fue hacia ella. No llegó a decirle nada: Elena la abrazó y Gema se agarró a su abrigo.
+Al volver a la sala encontró a Elena junto a las sillas, con el abrigo puesto y el bolso colgado del hombro. Aunque le había dicho que no hiciera falta, allí estaba. Gema fue hacia ella. No llegó a decirle nada: Elena la abrazó y Gema se agarró a su abrigo.
 
 —Tarda mucho —dijo.
 
@@ -172,11 +164,13 @@ Se sentaron juntas. Gema desenroscó el tapón de la botella y volvió a cerrarl
 
 Su tío llegó poco después. Llevaba el abrigo abierto y las gafas un poco torcidas. Gema se levantó y él la abrazó sin hacer preguntas. Después saludó a Elena, que se excusó para ir a buscar unos cafés.
 
-—No sé nada más —dijo Gema cuando se quedaron solos—. Me han dicho que sigue dentro.
+—No sé nada más —dijo Gema cuando se quedaron solos—. Me han dicho que sigue dentro. Lo está operando la doctora Ferrer.
 
-Su tío se sentó junto a ella. Tenía las manos frías. Gema se las cogió entre las suyas y las frotó, como hacía de pequeña. Él la dejó hacer.
+—Está en buenas manos —dijo su tío, sentándose junto a ella—. La doctora Ferrer es la mejor.
 
-—Me ha contado cómo era antes —dijo ella—. Dice que cuando llegó a la oficina pensaba que éramos todos tontos, incluida yo.
+Tenía las manos frías. Gema se las cogió entre las suyas y las frotó, como hacía de pequeña. Él la dejó hacer.
+
+—Me ha contado cómo era antes —dijo ella—. Dice que cuando llegó a la oficina todo le pareció gris y poca cosa.
 
 —¿Y tú qué piensas?
 
@@ -184,7 +178,7 @@ Su tío se sentó junto a ella. Tenía las manos frías. Gema se las cogió entr
 
 —¿Se lo has dicho?
 
-—Le he dicho que yo conozco al de ahora. Pero luego he buscado su nombre en el móvil. Sale en galas, de esmoquin, con mujeres guapísimas. Una era actriz. —Se alisó el pantalón sobre las rodillas—. Yo no sabría ni qué ponerme en un sitio así. No paro de pensar que, si recupera su vida de antes, me mirará como nos miraba el primer día.
+—Le he dicho que yo conozco al de ahora. Pero luego he buscado su nombre en el móvil. Sale en galas, de esmoquin, con mujeres guapísimas. Una era actriz. —Se alisó el pantalón sobre las rodillas—. Yo no sabría ni qué ponerme en un sitio así. No paro de pensar que, si recupera su vida de antes, nos mirará de otra forma, me mirará de otra forma.
 
 Su tío miró hacia el pasillo. Al otro lado de la puerta batiente sonaron unas ruedas y los dos levantaron la cabeza. Pasó una camilla con una mujer mayor. Gema esperó a que se alejara.
 
@@ -252,9 +246,9 @@ Gema asintió. Quería preguntarle si creía que iba a despertar, pero Elena no 
 
 Cuando David despertó, había una enfermera junto a él. Le preguntó su nombre y le pidió que moviera las manos. Él obedeció. Tenía la boca seca y quería saber dónde estaba Gema. Pidió agua.
 
-La enfermera le humedeció los labios y le dijo que la intervención había terminado. Más tarde, Ferrer fue a verlo. Le explicó que habían conseguido cerrar la fístula, pero que había surgido una complicación y tendrían que vigilarlo y hacerle más pruebas. David le preguntó si volvería a pensar como antes.
+La enfermera le humedeció los labios y le dijo que la intervención había terminado. Más tarde, Ferrer fue a verlo. Le explicó que habían conseguido cerrar la fístula, pero que había surgido una complicación y tendrían que vigilarlo y hacerle más pruebas. David preguntó cuándo podía pasar Gema.
 
-—Hoy bastante tiene con despertarse —dijo ella—. Iremos viendo cómo evoluciona.
+—En cuanto comprobemos que todo sigue estable —dijo ella—. Hoy bastante tiene con descansar.
 
 Cuando se quedó solo, David escuchó. Durante meses había tenido aquel ruido acompañándolo: en la cama, en la calle, sentado frente al ordenador. Ahora no lo oía.
 

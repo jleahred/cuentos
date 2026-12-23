@@ -88,9 +88,13 @@ Los dos miraron la caja de pañuelos que había entre ellos. Gema la apartó.
 
 —Eso no te lo crees ni tú.
 
-—Tú también has dicho que no pasaba nada.
+—Tú también has dicho que no pasaba nada —dijo David—. Tienes hasta el viernes y no puedes sacar a nadie de aquí. Puedo ir ahora mismo, hacer lo que Carlos me mande y ver qué está atascando las salidas. Si estorbo, me vuelvo a mediodía.
 
-Ella cogió el teléfono y llamó a Carlos. David esperó mientras le explicaba la situación. Gema escuchó, apuntó algo en el margen de la carpeta y le pasó el teléfono.
+Durante unos segundos pareció que Gema iba a negarse otra vez. Luego miró la lista de nombres sobre la mesa y cogió el teléfono de mala gana.
+
+—Solo unas horas —advirtió mientras marcaba—. Le voy a decir que vas a echar una mano, pero si te encuentras mal, te vuelves de inmediato.
+
+David esperó mientras hablaba con Carlos. Gema escuchó, apuntó algo en el margen de la carpeta y le pasó el teléfono.
 
 —Quiere hablar contigo.
 
@@ -108,11 +112,21 @@ Carlos señaló una montaña de cajas.
 
 David encontró las etiquetas en una caja pequeña, debajo de un rollo de film. Carlos le dio las gracias y le puso un cúter en la mano.
 
-Pasó la mañana separando pedidos y comprobando albaranes con una mujer de la nave llamada Pilar. A mediodía le dolía la espalda. Había comido medio bocadillo cuando Carlos apareció con una hoja en la mano.
+Pasó la mañana separando pedidos y comprobando albaranes con una mujer de la nave llamada Pilar. Mientras movía cajas, se fue fijando en cosas pequeñas: dos palés distintos destinados al mismo polígono pero asignados a furgonetas diferentes; una dirección escrita de dos maneras —una por el nombre de la calle y otra por el de la nave—; el muelle dos bloqueado cuarenta minutos porque la furgoneta más grande cargaba la primera y esperaba un bulto que siempre llegaba tarde. No dijo nada. Se limitó a recordarlo.
+
+A mediodía le dolía la espalda. Había dado dos mordiscos a un bocadillo cuando Carlos apareció con una hoja en la mano.
 
 —Dos conductores no pueden hacer la última ruta. Se les acaba el tiempo.
 
-David miró la hoja. Las entregas estaban agrupadas por orden de entrada, no por dirección. Propuso reunir algunas que quedaban cerca y dejar las más alejadas para una furgoneta que todavía no había salido.
+David miró la hoja diez segundos.
+
+—Estos dos pedidos son para el mismo cliente —dijo señalando dos líneas separadas por media página—. El cuatro mil doscientos doce pone «Polígono Los Olivos» y el cuatro mil doscientos cuarenta y siete, «calle Bronce, nave cuatro». Es el mismo sitio; los he separado esta mañana. Y los tres palés de Pinto caben en la furgoneta tres si pasas las cajas ligeras al fondo, porque lleva doscientos kilos menos que ayer. Si metes lo de Parla a la vuelta del camión pequeño, les sobra casi una hora.
+
+Carlos se quedó mirándolo con la hoja en la mano.
+
+—¿Te sabes los números de albarán de memoria?
+
+—Los he leído a las nueve —dijo David, sin darle importancia.
 
 —Esa calle está cortada —dijo Pilar, mirando por encima de su hombro—. Llevan semanas de obras. Si los mandas por ahí, no salen en una hora.
 
@@ -134,9 +148,11 @@ David miró a Carlos, que discutía con un conductor mientras Pilar le quitaba u
 
 «Creo que les estoy ayudando», escribió.
 
-Gema respondió: «Es una mejora. Esta mañana no estabas seguro».
+Gema respondió: «Bien, pero deberías volver. Esta mañana no parecías encontrarte bien».
 
-David guardó el teléfono y se levantó.
+«Estoy fenomenal», escribió David, todavía sentado en el palé.
+
+Guardó el teléfono y se levantó.
 
 ***
 
@@ -146,7 +162,7 @@ Al terminar las cargas, David se quedó con Carlos en la oficina de la nave. Hab
 
 —Y las de la carpeta verde. Las que no están en ningún sitio son las que más guerra dan.
 
-David reunió los archivos en una sola pantalla. Había direcciones repetidas en rutas distintas, vehículos que volvían casi vacíos y entregas previstas para horas en las que el cliente estaba cerrado.
+David reunió los archivos en una sola pantalla y empezó a cruzarlos con la carpeta verde, la libreta y lo que había visto en los muelles. Había direcciones repetidas bajo nombres distintos, vehículos que volvían vacíos por la misma carretera donde llevaban dos días atascadas tres recogidas y un tapón diario a las ocho y media por el orden en que cargaban las furgonetas.
 
 —¿Puedo probar una cosa?
 
@@ -154,9 +170,15 @@ Carlos miró el reloj.
 
 —Mientras no me borres nada.
 
-David hizo una copia y empezó a escribir. No era nada sofisticado: una hoja ordenada y un guion sencillo para cruzar códigos postales, horarios y capacidad de los vehículos. Lo difícil no era el cálculo, sino pasar a limpio los cientos de líneas sueltas de la libreta, la carpeta verde y los tres archivos.
+David hizo una copia y empezó a montar un modelo. No bastaba con ordenar códigos postales: cruzaba ventanas horarias, volumen de carga, tiempos de muelle y trayectos de vuelta, todo a la vez. Mientras Carlos hojeaba la carpeta verde buscando un pedido de Fuenlabrada que no aparecía en la hoja de cálculo, David ni siquiera levantó la vista de la pantalla.
 
-La primera propuesta parecía buena hasta que Carlos la vio.
+—Está en la pestaña tres del archivo de ayer, fila ciento cuarenta —dijo—. Lo metieron con el código postal de Leganés. Hay otros cuatro igual; dos de ellos son del cliente que el conductor del muelle uno mencionó esta mañana tomando café, el que cierra a las dos.
+
+Carlos dejó de pasar páginas y se le quedó mirando.
+
+La cabeza de David volvía a funcionar como antes, enlazando en segundos datos que había leído seis horas atrás con cifras de la hoja de Gema y papeles sueltos de la nave. Pero ahora cada cruce le costaba el doble. Tenía que apretar los dientes para no perder el hilo cuando el soplo le retumbaba en el oído.
+
+La primera propuesta parecía impecable hasta que Carlos la vio.
 
 —Ese cliente solo recibe por la puerta de atrás. Una furgoneta grande no pasa. Y este no descarga después de las dos, aunque aquí ponga las cuatro.
 
@@ -166,33 +188,59 @@ Carlos levantó la libreta.
 
 —Aquí. Y algunas cosas las sabe Pilar. O los conductores.
 
-David abrió una hoja nueva. Le pidió a Carlos que se sentara con él y fue anotando cada excepción. Llamaron a Pilar, que ya estaba en casa; ella corrigió dos horarios y les recordó una calle cortada. David incorporó los cambios y volvió a ejecutar el programa.
+David abrió una hoja nueva. Le pidió a Carlos que se sentara con él y fue anotando cada excepción. Llamaron a Pilar, que ya estaba en casa; ella corrigió dos horarios y les recordó una calle cortada. David incorporó las restricciones al cálculo, invirtió el orden de carga del muelle dos para despejar la rampa a primera hora y dividió la nave en tres zonas por hora de salida en vez de por tipo de mercancía, para que ninguna furgoneta tuviera que esperar a otra. Volvió a ejecutar el programa.
 
-Esta vez aparecieron cuatro rutas nuevas. Carlos las revisó una por una, con el dedo sobre la pantalla.
+Esta vez aparecieron cuatro rutas nuevas y dos huecos libres en los viajes de regreso del sur. Carlos las revisó una por una, con el dedo sobre la pantalla, cada vez más despacio.
 
-—Estas dos pueden funcionar. La otra tengo que preguntarla. Y aquí nos falta un conductor.
+—¿De dónde te ha sacado Gema? —murmuró—. Estas dos funcionan seguro. La otra tengo que preguntarla. Y aquí nos falta un conductor.
 
 —Se lo diré a Gema.
 
-Cuando Carlos se fue, David siguió trabajando. Fuera, la nave quedó en silencio y las luces de los muelles se apagaron. Pasó el resto de la noche metiendo a mano los pedidos del día siguiente, uno por uno, comprobando direcciones duplicadas y tachando errores en el papel. Le escocían los ojos y el soplo no dejaba de golpearle el oído, pero no se levantó de la silla.
+Cuando Carlos se fue, David siguió trabajando. Fuera, la nave quedó en silencio y las luces de los muelles se apagaron. Pasó el resto de la noche metiendo a mano los pedidos del día siguiente, uno por uno, unificando direcciones duplicadas y rehaciendo los cruces cada vez que una restricción rompía otra. El medio bocadillo de la mañana seguía seco junto al monitor; la botella de agua continuaba casi entera. Llevaba horas aguantando las ganas de ir al baño porque sabía que, si se levantaba, perdería la secuencia de seis rutas que tenía abiertas en la cabeza.
 
-De madrugada, entre dos tandas de pedidos, vio de golpe algo que había tenido delante toda la tarde: dos furgonetas que volvían vacías del sur pasaban a diez minutos de una recogida que estaba atascada desde el lunes. La idea le duró un instante, limpia y entera, antes de que volviera el peso en la cabeza. La apuntó deprisa, comprobó los horarios dos veces para asegurarse de que no se engañaba y la incorporó a la hoja. No era brillante todo el tiempo; le bastaba con atrapar esos momentos cuando aparecían.
+Le escocían los ojos y el soplo no dejaba de golpearle el oído. Dos veces tuvo que apoyarse los dedos en los párpados hasta que los números dejaron de bailar en la pantalla, pero no se levantó de la silla. Al cruzar los retornos de las cuatro de la tarde con los avisos de la carpeta verde encontró la última pieza: dos furgonetas que volvían vacías del sur pasaban a diez minutos de una recogida atascada desde el lunes, y si cargaban por el orden inverso al de descarga ganaban cuarenta minutos por vehículo. Comprobó los tiempos dos veces para asegurarse de que no se engañaba y los incorporó a la hoja.
 
-Cuando levantó la vista, era de madrugada. En la pantalla había seis rutas provisionales; en su cuaderno, una lista de preguntas para Carlos y los conductores. Se acordó de lo que había dicho la doctora. Cerró los ojos un momento. Después dejó el programa preparado y llamó a un taxi.
+Cuando levantó la vista, era de madrugada. En la pantalla había seis rutas completas; en su cuaderno, una lista precisa de preguntas para Carlos y los conductores. Al ponerse en pie se le doblaron ligeramente las rodillas y tuvo que apoyarse en la mesa un segundo. Se acordó de lo que había dicho la doctora. Luego fue al baño por fin, dejó el programa preparado y llamó a un taxi.
 
 ***
 
-Durante los días siguientes llegó temprano a Getafe y se quedó por las noches en la oficina. De día ayudaba donde hacía falta, preguntaba y tomaba notas. Aprendió a envolver palés, a buscar paquetes que figuraban en un sitio y estaban en otro, y a no mover nada que Pilar hubiera dejado junto a su mesa.
+Durante los días siguientes el ritmo no bajó. David llegaba a Getafe antes de que abrieran los muelles y salía cuando ya no quedaba nadie en el polígono. De día ayudaba donde hacía falta, preguntaba, memorizaba caras, horarios y atajos, y tomaba notas. Aprendió a envolver palés, a localizar paquetes perdidos por el número de lote y a no mover las cajas que Pilar dejaba apiladas junto a su mesa.
 
-—Aunque parezca que estorba —le dijo ella.
+—Aunque parezca que estorban —le avisó ella—. Yo sé lo que hay en cada una.
 
-—Estorba.
+Al rato lo miró de arriba abajo y le dejó un plátano y una botella de agua sobre un palé.
 
-—Pues aunque estorbe.
+—Y tómate eso, que pareces un fantasma.
+
+El plátano acabó aplastado junto a unos albaranes. David comía mal y a deshoras, cuando se acordaba; apenas bebía agua y pasaba tardes enteras sin levantarse al baño para no cortar el hilo de un cálculo. De noche, en casa o en la oficina vacía de la nave, dormía tres o cuatro horas a ratos y volvía a la pantalla. Cuando el cansancio le pesaba demasiado, se acordaba de Gema quieta frente a la lista de nombres, con la caja de pañuelos junto al teclado, y seguía.
 
 En la oficina, Gema consiguió retrasar dos recogidas que no eran urgentes y habló con clientes para cambiar ventanas de entrega. Elena revisó los pedidos que podían salir juntos. Rafa llamó a cada conductor que conocía y encontró uno dispuesto a hacer una ruta extra. Un transportista les dijo que no; otro pidió unas condiciones que Gema no podía aceptar.
 
-Cada noche David actualizaba el programa con lo que había ocurrido durante el día. Si una entrega no se había hecho o aparecía un vehículo nuevo, recalculaba. Después enviaba las propuestas a Gema y a Carlos. A la mañana siguiente, ellos las revisaban con los conductores y cambiaban lo que hiciera falta.
+Cada noche David rehacía el programa con lo que había ocurrido durante el día, exprimiendo cada minuto muerto de las rutas y cada metro libre de las furgonetas. Después enviaba las propuestas a Gema y a Carlos. A la mañana siguiente, ellos las revisaban con los conductores y cambiaban lo que hiciera falta.
+
+El miércoles a las diez se averió una furgoneta. Mientras Carlos buscaba los listados, David repartió sus diecisiete entregas de cabeza en menos de un minuto, citando de memoria el orden de parada de tres conductores distintos y el hueco libre de un camión que había visto salir el día anterior.
+
+Esa tarde lo llamó Gema. Tenía la voz más ligera que al principio de la semana.
+
+—Acabo de cerrar el recuento de hoy —dijo—. Nos estamos acercando. Si seguimos así, el viernes llegamos. Gracias, David. De verdad.
+
+—Todavía queda lo más feo de la zona sur —contestó él, mirando la pantalla. Tenía la boca seca; la botella de agua que había comprado por la mañana seguía sin abrir junto al teclado.
+
+—Ya, pero ahora tiene forma. —Hizo una pausa breve—. Oye, eran unas horas y llevas tres días metido ahí. Deberías volver y dejar que sigan ellos. Carlos ya controla el programa.
+
+—Todavía hay que ajustarlo cada noche. Cuando terminemos el viernes, paro.
+
+—¿Cómo te encuentras? Dime la verdad.
+
+David se frotó la nuca. El soplo le latía detrás de la oreja derecha, constante, y llevaba desde mediodía posponiendo ir al baño.
+
+—Mejor que el lunes —dijo—. En serio, estoy perfecto.
+
+Gema no pareció creerle del todo.
+
+—Descansa esta noche, por favor.
+
+—Lo haré.
 
 El jueves, el programa asignó la última ruta larga a Carlos, que era el único con permiso para ese camión. David se la envió a Gema. Ella lo llamó cinco minutos después.
 
@@ -210,13 +258,13 @@ David miró la pantalla. No tenía sentido. Tardó una hora en partir la carga e
 
 —¿Cómo lo sabías? —le preguntó David por teléfono.
 
-—No sé. Llevaba dos días mirando el móvil cada diez minutos. —Gema hizo una pausa—. Por cierto, Carlos dice que llevas dos noches sin dormir en condiciones.
+—No sé. Llevaba dos días mirando el móvil cada diez minutos. —Gema bajó un poco el tono—. Por cierto, Carlos dice que sigues sin dormir en condiciones y que ni siquiera paras a comer. Me dijiste que estabas perfecto.
 
 David miró el vaso de agua que tenía junto al teclado. No recordaba cuándo lo había llenado.
 
-—Un poco sí he dormido.
+—Me encuentro bien. De verdad. Solo queda mañana.
 
-—Vete a dormir.
+—Vete a descansar ya, David.
 
 —Quedan cosas.
 
