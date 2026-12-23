@@ -198,7 +198,7 @@ Las nuevas pruebas tampoco ofrecieron respuestas concluyentes.
 
 David consultó a otros dos neurólogos en Madrid y después viajó a Barcelona y a Londres; cinco especialistas en total, todos de prestigio. Unos insistían en el estrés y la falta de sueño; otros solicitaban nuevas pruebas. Ninguno encontró una explicación que lo convenciera.
 
-Pagó consultas privadas, vuelos y hoteles. Se sometió a resonancias, análisis y nuevas evaluaciones. En cada consulta habló de memoria, de atención, de razonamiento. En ninguna habló del soplo. Cada viaje terminaba con otra carpeta de informes.
+Pagó consultas privadas, vuelos y hoteles. Se sometió a resonancias, análisis y nuevas evaluaciones. En cada consulta habló de memoria, de atención, de razonamiento. Cada viaje terminaba con otra carpeta de informes.
 
 Los resultados eran similares. No aparecía ninguna lesión evidente ni una causa concluyente que explicara sus síntomas.
 

@@ -6,7 +6,7 @@ Se dijo que había elegido aquella ruta porque le gustaba. El semáforo estaba e
 
 A las nueve y diez no había aparecido nadie. Antes se habría marchado a los tres minutos; ahora se quedó apoyado en el bordillo, mirando los coches. Estaba a punto de dar la vuelta cuando vio llegar a Enrique con otros cuatro ciclistas.
 
-—¡Hombre, David! —dijo Enrique—. Pensábamos que te habías escapado. Te hemos echado en falta entre semana.
+—¡Hombre, David! —dijo Enrique—. Te hemos echado en falta entre semana. Pensábamos que te habías escapado.
 
 —He estado a punto.
 
@@ -120,7 +120,9 @@ Rafa lo cogió antes de que Elena pudiera alargar la mano.
 
 ***
 
-Una tarde, Gema se detuvo junto a la mesa de David con dos tazas en la mano.
+Una tarde, Gema cruzó la oficina hacia la cocina. Al pasar junto a la mesa de David, él levantó la vista y se encontró con sus ojos; quiso volver a la pantalla, pero no supo cómo. Ella tampoco apartó la mirada mientras seguía andando, hasta que giró en el umbral con una media sonrisa y desapareció tras la puerta.
+
+Un par de minutos después se detuvo junto a su mesa con dos tazas en la mano.
 
 —He puesto agua para una infusión y me he pasado. ¿Quieres?
 

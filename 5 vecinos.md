@@ -46,7 +46,7 @@ El piso era pequeño, luminoso y estaba recién reformado. La mesa de la cocina 
 
 No se parecía en nada a la casa que acababa de dejar. Eso era lo bueno.
 
-Los de la mudanza subieron los muebles y las cajas. Cuando se marcharon, David se quedó de pie en medio del salón.
+Los de la mudanza subieron las cajas. Cuando se marcharon, David se quedó de pie en medio del salón.
 
 Sacó el ordenador de una caja y lo puso sobre la mesa. Borró las fotografías, publicaciones y datos de sus redes sociales y cerró todas sus cuentas. Eliminó sus mensajes y canceló sus direcciones de correo.
 
@@ -64,7 +64,7 @@ Abrió. Dos niños lo miraban desde el rellano.
 
 —Sí.
 
-El niño miró por encima de su hombro.
+El niño estiró el cuello para mirar dentro.
 
 —¿Esa bici es tuya?
 
@@ -232,7 +232,7 @@ Entró en su casa. David subió al tercer piso y abrió la puerta. Se quedó mir
 
 ***
 
-El martes por la mañana sacó la bicicleta por primera vez desde la mudanza. Le costó encontrar una salida de la ciudad que le gustara. En un semáforo se detuvo junto a un grupo de ciclistas.
+El martes por la mañana salió con la bicicleta por primera vez desde la mudanza. Le costó encontrar una salida de la ciudad que le gustara. En un semáforo se detuvo junto a un grupo de ciclistas.
 
 Uno de ellos miró su bicicleta.
 
@@ -240,7 +240,7 @@ Uno de ellos miró su bicicleta.
 
 —No está mal —dijo David.
 
-—Y no parece que la uses para ir a comprar el pan.
+—Y tampoco parece que vayas a comprar el pan.
 
 David se miró. Llevaba el maillot y el culote de siempre.
 
@@ -460,7 +460,7 @@ El lunes, Elena lo recibió en la oficina. Era menuda, de pelo castaño largo y 
 
 —Cualquier día de estos le doy un tirón de orejas y le digo que busque uno nuevo.
 
-Así que ella era la ahijada, pensó David. Antes de que pudiera preguntar nada más, un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, de pelo claro y algo despeinado, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
+Antes de que pudiera preguntar nada más, un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, de pelo claro y algo despeinado, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
 
 —Rafa, no le asustes el primer día —dijo Elena.
 

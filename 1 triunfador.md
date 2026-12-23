@@ -4,7 +4,7 @@
 
 —Éxito rotundo —dijo Marta.
 
-David sonrió mientras esperaban el coche bajo la marquesina del hotel, entre los mármoles iluminados y el silencio discreto del vestíbulo.
+David sonrió mientras esperaban el coche bajo la marquesina del hotel, entre los mármoles iluminados y el silencio discreto del vestíbulo. Marta tenía la melena rubia corta, la cara redonda y una sonrisa rápida que parecía siempre a punto de soltar una burla.
 
 —¿Tenías alguna duda?
 
@@ -36,7 +36,9 @@ David sonrió mientras esperaban el coche bajo la marquesina del hotel, entre lo
 
 —Son modelos muy avanzados, Marta. No hacemos cálculos en una servilleta.
 
-—Has estado brillante con Schneider. Hasta que su mujer te ha enseñado la foto del perro.
+Marta se encogió de hombros.
+
+—Será eso. En cualquier caso, has estado brillante con Schneider. Hasta que su mujer te ha enseñado la foto del perro.
 
 —No sabía qué quería que dijera.
 

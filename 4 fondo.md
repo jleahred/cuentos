@@ -178,9 +178,9 @@ Fue casi un alivio.
 
 Había pasado un año y medio desde el desmayo.
 
-Buscó un piso de alquiler en un barrio donde no hubiera nadie de su vida anterior. Encontró uno pequeño, a diez minutos andando de una estación de metro. No había jardín. No había piscina. Firmó sin discutir el precio.
+Buscó un piso de alquiler en un barrio donde no hubiera nadie de su vida anterior. Encontró uno pequeño y amueblado, a diez minutos andando de una estación de metro. No había jardín. No había piscina. Firmó sin discutir el precio.
 
-Se deshizo de casi todo lo suyo. Los trajes, parte de los muebles y las máquinas del gimnasio, que malvendió a un hombre que vino con una furgoneta y no dejó de repetir que era una ganga. El deportivo lo vendió por teléfono y alquiló un utilitario para la mudanza.
+Se deshizo de casi todo lo suyo. Los trajes, los muebles y las máquinas del gimnasio, que malvendió a un hombre que vino con una furgoneta y no dejó de repetir que era una ganga. El deportivo lo vendió por teléfono y alquiló un utilitario para la mudanza.
 
 La caja de los cuadernos la sacó de debajo de la mesa. Pensó en tirarla. Después la abrió, sacó el cuaderno del seminario y lo puso arriba del todo, con los libros que quería llevar él mismo.
 
