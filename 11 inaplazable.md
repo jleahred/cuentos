@@ -106,7 +106,7 @@ Gema asintió despacio. Él siguió mirando sus manos.
 
 Gema le acarició los dedos con el pulgar. David quiso decirle que ahora era distinto, pero no estaba seguro de qué parte de él había cambiado y cuál había dejado de funcionar.
 
-—Es extraño, no tengo miedo de morirme, di de quedarme con secuelas. Tengo miedo de perderte, o de hacerte triste.
+—Es extraño. No quiero morir ni quedarme mal, pero lo que más me asusta es arrastrarte a eso. O volver a ser el de antes y perderte.
 
 Ella le apretó la mano.
 

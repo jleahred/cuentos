@@ -388,133 +388,51 @@ David no contestó.
 
 Enrique terminó el café.
 
-—Te voy a explicar por qué no entiendes nada —dijo—. ¿Conoces la teoría del caos?
+—¿Conoces la teoría del caos?
 
-—Sí. El batir de las alas de una mariposa en el Amazonas puede provocar un huracán en Nueva York. Hice un programa que pintaba los atractores de Lorenz en tres dimensiones. Podía navegar por ellos.
+—Hice un programa para pintar atractores de Lorenz en tres dimensiones.
 
-—Lo del huracán no es cierto, es una tontería y una explicación muy común. ¿Qué pasaba cuando cambiabas un poco los datos de entrada?
+—Entonces ya sabes qué pasa si cambias un pelo los datos de entrada.
 
-—Al principio, casi nada. Las trayectorias iban juntas. Pero después se separaban.
+David cogió el bolígrafo de Enrique y dibujó dos líneas en el dorso de la servilleta. Al principio iban juntas; después se abrían.
 
-—Aunque las dos obedecieran las mismas reglas.
+—No hace falta la mariposa —dijo—. Si no conoces el inicio con precisión suficiente, las reglas siguen siendo las mismas y el final se va a paseo.
 
-David asintió. Cogió el bolígrafo de Enrique y dibujó dos líneas en el dorso de la servilleta, detrás del nombre. Al principio iban juntas; después se alejaban.
+—Exacto. —Enrique miró la servilleta—. Una vez vi dos carteles de obra en la misma calle. Uno decía un millón de euros. El otro, un millón ciento cuarenta y siete mil trescientos veintiséis con cuarenta y ocho céntimos.
 
-—Si no conoces las condiciones iniciales con suficiente precisión, el error crece. No dice que una mariposa cause huracanes; dice que no puedes predecirlos. Puedes conocer las reglas y aun así no saber dónde estarás después de un tiempo. Y en algunos sistemas es imposible conocer con suficiente precisión las condiciones iniciales, lo que los hace impredecibles.
+—Era más detallado.
 
-—Exacto.
+—Estaba el céntimo. La incertidumbre, no. —Señaló el dorso de la servilleta—. La lógica es la mejor herramienta que tenemos, David. Pero tú llevas toda la vida confundiendo la herramienta con la cabeza entera.
 
-David dejó el bolígrafo. Miró las líneas que había dibujado.
+—Sin la lógica no habría medicina. Ni aviones.
 
-—Una vez vi dos carteles de obras en la misma calle —dijo Enrique—. En uno, el presupuesto era de un millón de euros. En el otro, de un millón ciento cuarenta y siete mil trescientos veintiséis euros con cuarenta y ocho céntimos.
-
-—El segundo era más detallado.
-
-—Seguramente. Pero las obras aún no habían empezado. Me pregunté cómo podían saber lo que costarían hasta el último céntimo.
-
-—Era una estimación.
-
-—Eso pensé yo. Los céntimos estaban en el cartel; la incertidumbre, no.
-
-—Y con las personas no conozco ni las condiciones iniciales.
-
-—A veces ni siquiera las preguntas.
-
-—La lógica es una herramienta —dijo Enrique—. Muy buena. La mejor que tenemos. Pero no es la cabeza entera. Y tú llevas toda la vida confundiendo la herramienta con la cabeza.
-
-—Sin la lógica no habría medicina. Ni aviones. Ni nada.
-
-—¿Te gusta alguna canción?
-
-—Sí.
-
-—¿Por qué?
+—Ni música que te guste sin saber por qué. ¿Sabrías explicar por qué te gusta una canción?
 
 David abrió la boca y volvió a cerrarla.
 
-—No sé. Me gusta cómo suena.
+—No del todo.
 
-—Podrías estudiar música durante treinta años, aprender armonía, composición, todo lo que cabe en los libros. ¿Eso te permitiría componer una sinfonía como Beethoven?
+—Pues tampoco sabrías decirme si AlphaZero es sabia.
 
-—No necesariamente.
+David lo miró de reojo.
 
-—Y podrías escuchar cada nota de una canción sin saber explicar por qué te gusta. Estudiar sirve, claro que sirve. Pero hay cosas que no se agotan en la explicación.
+—Yo he programado redes así. No son sabias: calculan muy rápido.
 
-—Sin intuición no habría médicos que supieran cuándo parar. Ni aviones que aterrizaran con niebla. Hay cosas que se pueden enseñar y otras que no caben en un libro. Los buenos médicos saben cosas que no siempre saben explicar. Los buenos jefes también. Y las personas que saben querer.
+—Y encuentran jugadas sin una lista de instrucciones —dijo Enrique—. Si aceptas eso en una máquina, no entiendo por qué te cuesta aceptarlo en un tipo que lleva veinte años en una nave y oye cuándo una furgoneta no va a arrancar.
 
-—¿Las personas que saben querer?
+—Es distinto.
 
-—Sí. Gema, por ejemplo.
-
-David levantó la cabeza.
-
-—¿Qué pasa con Gema?
-
-—Nada. Que sabe querer. Y tú no sabes que te quiere.
-
-—No sabes si me quiere.
-
-—No. Pero sé que tú no lo sabes.
-
-David miró las dos líneas que había dibujado.
-
-—Gema sabe dirigir —dijo Enrique—. En el colegio te enseñan a sumar. En la universidad, a optimizar. En ningún sitio te enseñan a leer a una persona.
-
-—Hay libros de gestión.
-
-—Los escriben los que no saben.
-
-—Eso es muy cómodo. Justifica no estudiar.
-
-—No. Justifica no fingir que lo demás no existe.
-
-—Hay algo que no me cuadra —dijo David.
-
-—Qué raro.
-
-—Lo de la intuición. Yo he programado redes como AlphaZero. Aprenden jugando contra sí mismas, sin que nadie les escriba una regla para cada jugada.
-
-—Ya.
-
-—Y encuentran jugadas que ningún humano había visto. Pero no son sabias: calculan muy rápido.
-
-—Eso lo has dicho tú.
-
-—Es un hecho.
-
-—Entonces ya está —dijo Enrique—. Saben más de lo que pueden explicar. Si aceptas que una máquina llegue a una respuesta sin una lista de instrucciones, ¿por qué no aceptas que lo haga el que lleva veinte años en la nave y sabe cuándo una furgoneta no va a arrancar?
+—Sí. La máquina no te lleva la contraria en el desayuno.
 
 David giró la servilleta entre los dedos.
 
-—Depende de lo que haga.
+—En las empresas, un buen modelo lo ordena todo —dijo.
 
-—Eso está mejor.
-
-—¿Y las empresas?
-
-—En los grandes despachos hay gente muy inteligente. Ingenieros, matemáticos, gente capaz de llenar una pared de números. Les pides que decidan si hay que cerrar un almacén y te hacen un modelo precioso. Costes, rutas, tiempos. Todo calculado.
-
-—Eso está bien, ¿no?
-
-—Claro. Pero alguien ha decidido qué números meter y cuáles dejar fuera. Y cuánto vale cada cosa. A lo mejor cuentan lo que cuesta un trabajador, pero no lo que sabe ese trabajador. Luego miran el resultado y dicen que no es su opinión: lo dicen los números.
-
-—Si falta algo, se añade al modelo.
-
-—Si sabes que falta. ¿Cuánto vale que uno de la nave sepa a qué transportista llamar cuando se estropea una furgoneta? ¿O que Elena sepa a quién pedirle ayuda sin que nadie se enfade? A veces ni ellos saben explicar cómo lo hacen. Y como no está en la tabla, el del despacho decide que no existe.
-
-—No todos somos así.
-
-—No he dicho todos.
-
-David se recostó en la silla.
-
-—Lo que llamas intuición también puede equivocarse —dijo.
-
-—Por supuesto. Los números ayudan a comprobarla. Pero hay que escuchar primero al que lleva veinte años haciendo el trabajo. Aunque no tenga una carrera. Aunque tarde en explicarse. Aunque su respuesta no quepa en una casilla.
+—Un buen modelo ordena lo que metes dentro. Alguien decidió qué contar y qué dejar fuera. Cuentan lo que cuesta un empleado; casi nunca lo que sabe. —Se encogió de hombros—. Y la intuición también se equivoca, claro. Para eso sirven los números: para comprobarla. Pero primero conviene preguntar a quien conoce la nave.
 
 —Y luego decidir.
 
-—Y luego decidir. A veces el almacén habrá que cerrarlo de todas formas. Pero por lo menos sabrás lo que pierdes.
+—Y luego decidir. Al menos sabrás lo que pierdes.
 
 Enrique apartó la taza vacía.
 

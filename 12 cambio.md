@@ -218,41 +218,35 @@ Gema se quedó quieta. Notó un frío rápido en el estómago. Pensó en David, 
 
 —Decían que eras muy blandita con la gente. Que no apretabas lo suficiente. Y de David dijeron que era indisciplinado.
 
-Gema miró la carpeta cerrada sobre la mesa. Empezó pensar cómo se lo diría a su equipo.
+Gema miró la carpeta cerrada sobre la mesa. Empezó a pensar cómo se lo diría a su equipo.
 
 Hubo un silencio largo.
 
-Gema preguntó.
-
-—¿Cuándo ocurrirá? Despidanme a mi, yo soy la responsable, sin ellos esto no funcionaría.
+—¿Cuándo? —preguntó Gema—. Si hay que recortar, empieza por mí. Sin ellos esto no funciona.
 
 Beatriz dejó pasar unos segundos antes de cerrar la libreta de anotaciones.
 
-—Ah, no te lo he dicho, se se han ejecutado los despidos, me encargué personalmente esta mañana.
+—Ah, no te lo he dicho. Los despidos ya se han hecho. Esta mañana.
 
 —¿Cómo? ¿Eso significa que...?
 
-—He despedido a Salva y su financiero. Les dije que se fueran al infierno.
+—A Salas y a Vidal.
 
 Gema levantó la vista de golpe.
 
-—¿Cómo?
+—¿Qué?
 
-—Yo estaba en el despacho de Salas con el altavoz puesto cuando le llamó el viernes. Me estaban enseñando lo bien que funcionaba la empresa. Tenía mucha curiosidad de cómo discurriría el "asunto". La cosa mejoró cuando le ofrecieron un puesto por encima de ti.
+—Salas nos mandó un informe para justificar el recorte aquí. Y un correo quejándose de un administrativo tuyo «indisciplinado» que le colgó el teléfono cuando le ofreció un puesto por encima de ti. Parece que tu chico le dijo que se fuera al infierno.
 
-—¿Estabas en esa llamada?
+—¿Lo puso por escrito?
 
-—En primera fila, sólo me faltaban las palomitas. Que buen rato. Y también estuve en la cena de Navidad, un par de sillas más allá de Vidal. Fue menos animada, pero no estuvo mal. Vi cómo te apretaban con los números, cómo no te defendiste tú sino a tu gente, y cómo salió David a pelear con las cifras por ti.
+—Con bastante indignación. Y sin darse cuenta de lo que estaba contando. —Beatriz esbozó una sonrisa breve—. Además, estuve en la cena de Navidad, un par de sillas más allá de Vidal. Vi quién defendió a su gente y quién se miró el reloj.
 
 Gema soltó el aire de golpe y se le escapó una risa.
 
 —A David apenas lo conocía entonces.
 
-—Pues ya te defendía bien. Cuando el viernes soltó aquello de «Iros al infierno» y colgó, Salas se quedó mirando la mesa como si le hubiera fallado la cobertura.
-
-—Me dijo que había sido claro.
-
-—Mucho. —Beatriz bajó la vista a sus papeles—. Me cae bien ese muchacho.
+—Pues ya apuntaba maneras. Me cae bien ese muchacho.
 
 —David fue a Getafe a ayudar cuando no teníamos tiempo ni gente. Hizo un programa para organizar las rutas, pero preguntó a Carlos y a Pilar antes de dar nada por bueno. Y Elena y Rafa se pasaron días buscando soluciones desde aquí. Carlos conoce aquella nave mejor que nadie. Pilar sabe lo que falta antes de que los demás lo echen en falta.
 
@@ -350,7 +344,7 @@ Gema sonrió, todavía con el pulso rápido.
 
 Gema cogió el vaso otra vez. Esta vez pudo beber.
 
-—Tus empleados te adoran, tus clientes te adoran, los números hablan claro. Quería ver esto personalmente, no tengo muchas oportunidades de conocer a magos. —Beatriz apoyó la carpeta en el brazo—. Tengo un primer encargo para ti. Estúdialo bien y tómate tu tiempo, es importante.
+—El equipo funciona y los clientes también. Quería ver por qué en persona. —Beatriz apoyó la carpeta en el brazo—. Así que tengo un primer encargo para ti. No hace falta que contestes hoy.
 
 —Dime.
 

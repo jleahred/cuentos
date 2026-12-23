@@ -147,7 +147,7 @@ David apartó los platos y Gema le ayudó a recoger. Al dejar la tabla en la coc
 
 —¿Dónde había ido?
 
-—A unas charlas de medicina. Se jubiló, pero todavía lo invitan a dar alguna ponencia.
+—Unos días fuera. De vez en cuando le sale algún viaje.
 
 —Debe de ser muy bueno en lo suyo.
 
@@ -255,7 +255,7 @@ Enrique bebió un poco de vino. David miró hacia la puerta. Todavía faltaban u
 
 Enrique sonrió. David miró el periódico doblado.
 
-—Estoy bien con ellos. No quiero volver a pasarme el día rodeado de gente que solo espera a que el otro se equivoque. Trabajando de forma enfermiza y pisando a todos los compañeros para conseguir un estúpido ascenso que no cambia nada sustancial.
+—Estoy bien con ellos. No quiero volver a pasarme el día esperando a que el otro se equivoque para conseguir un ascenso que no cambia nada.
 
 —Algunos pueden esperar sentados.
 
@@ -335,9 +335,7 @@ David dejó el vaso sobre la mesa.
 
 —¿Cómo? ¿Qué cosa?
 
-Enrique no contestó. David esperó. Miró la cara del viejo, buscando alguna señal de que estaba bromeando, pero Enrique había bajado los ojos al mantel. David pensó en todo lo que acababa de decirle. Quiso preguntarle si había hecho algo mal.
-
-—Vete al infierno -le dijo Enrique
+Enrique no contestó. David esperó, buscando alguna señal de broma, pero el viejo había bajado los ojos a la copa con una sombra de sonrisa.
 
 —Perdonad el retraso —dijo Gema al llegar a la mesa.
 
