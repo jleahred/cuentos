@@ -52,6 +52,12 @@ David escuchó atentamente y formuló varias preguntas.
 
 Regresó al trabajo una semana después.
 
+Clara lo alcanzó en el pasillo antes de que llegara al despacho.
+
+—Andrés subió a ver al presidente esa misma tarde —dijo en voz baja—. Solo te aviso.
+
+David no contestó.
+
 El presidente había reorganizado temporalmente la división y Andrés se ocupaba de los asuntos técnicos más importantes.
 
 —Es una medida provisional —le explicó—. Hasta que estés completamente recuperado.

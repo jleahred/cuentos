@@ -84,7 +84,7 @@ David asintió.
 
 Gema esperó.
 
-—Antes trabajaba en una empresa grande. Tenía un buen puesto, dinero, gente que me escuchaba. Luego empecé a perder cosas. Primero detalles. Después el trabajo. Después casi todo lo demás.
+—Antes trabajaba en una empresa grande. Tenía un buen puesto, dinero, gente que me escuchaba. Allí nadie esperaba a nadie: cuando alguien no seguía el ritmo, yo gestionaba sin dificultad lo que dejaba atrás. Luego empecé a perder cosas. Primero detalles. Después el trabajo. Después casi todo lo demás.
 
 —¿Y viniste a nuestra oficina?
 

@@ -176,7 +176,7 @@ Salió de la sala sin despedirse.
 
 ***
 
-Durante los días siguientes apenas habló con nadie.
+Durante los días siguientes apenas habló con nadie. Nadie le preguntó si estaba bien; simplemente dejaron de llegarle algunas invitaciones de reunión.
 
 Revisó una y otra vez el modelo financiero. Encontró dos errores menores, pero no justificaban lo sucedido.
 
