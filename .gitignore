@@ -1,1 +1,4 @@
 *.pdf
+*.mp3
+audio*/
+.venv-audio/
