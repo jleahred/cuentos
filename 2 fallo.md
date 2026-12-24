@@ -154,6 +154,8 @@ Bebió agua y volvió a mirar la pantalla.
 
 Las cifras parecían no tener sentido. Sabía lo que significaba cada columna, pero no conseguía relacionarlas.
 
+David miró de reojo a Andrés, que tenía el archivo abierto en el portátil. Andrés bajó la vista a la pantalla sin decir nada.
+
 —¿Quieres que lo explique yo? —preguntó el director financiero.
 
 —No hace falta.
