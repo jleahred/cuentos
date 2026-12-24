@@ -154,15 +154,15 @@ Bebió agua y volvió a mirar la pantalla.
 
 Las cifras parecían no tener sentido. Sabía lo que significaba cada columna, pero no conseguía relacionarlas.
 
-David miró de reojo a Andrés, que tenía el archivo abierto en el portátil. Andrés bajó la vista a la pantalla sin decir nada.
+Andrés giró su portátil hacia el presidente.
 
-—¿Quieres que lo explique yo? —preguntó el director financiero.
+—Si me permites, lo tengo aquí desglosado —dijo—. El retorno sale de...
 
-—No hace falta.
+—No hace falta —lo cortó David.
 
 Transcurrieron unos segundos.
 
-—David...
+—David... —intervino el presidente.
 
 —He dicho que no hace falta.
 
