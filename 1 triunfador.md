@@ -356,7 +356,15 @@ El coche se detuvo en un semáforo. Marta lo miró bajo la luz naranja de las fa
 
 —No todo el mundo puede seguirte el ritmo.
 
-—Lo sé. Por eso prefiero trabajar solo siempre que puedo.
+—Lo sé. Solo hace falta poner la televisión cinco minutos. Programas absurdos, y millones de personas viéndolos.
+
+—A veces la gente solo quiere desconectar, David.
+
+—Ahí tienes el dato de mercado.
+
+—Eres un caso perdido.
+
+—Por eso prefiero trabajar solo siempre que puedo.
 
 —Y salir en bicicleta solo. Y vivir solo. Yo, en cambio, prefiero tener amigos.
 

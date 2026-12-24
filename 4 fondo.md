@@ -84,7 +84,7 @@ La ropa limpia se mezclaba con la sucia en una silla y, cuando ya no cabía más
 
 En la cocina había platos sin lavar y bolsas de comida sobre la encimera. Algunas cartas del buzón estaban abiertas encima de la mesa, entre publicidad y un vaso vacío; otras seguían en el suelo del recibidor, donde las había dejado. Una vez tiró una bolsa de basura junto a la puerta para sacarla después. La apartó con el pie cada vez que pasó por allí.
 
-Pasaba de un canal a otro sin fijarse demasiado. Un concurso, una película que ya había empezado, otro concurso. A veces dejaba el mando entre las sábanas y seguía mirando lo que hubiera. Cuando apagaba la televisión, oía el soplo. Volvía a encenderla.
+Pasaba de un canal a otro sin fijarse demasiado. Un concurso, una película que ya había empezado, otro concurso. Una tarde se descubrió esperando la respuesta del concursante y, cuando falló, soltó una risa corta. Se quedó mirándola un rato más. Cuando la apagaba, oía el soplo; al rato volvía a encenderla.
 
 ***
 

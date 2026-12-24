@@ -54,7 +54,7 @@ El último mensaje de Marta seguía sin respuesta. Lo leyó una vez más antes d
 
 Se llamaba David. No pensaba decir nada más.
 
-La bicicleta estaba apoyada contra la pared, junto a la mesa. Había pensado guardarla en el trastero, pero la puerta se atascaba y no había conseguido cerrarla.
+Sobre el aparador había una televisión pequeña. La desenchufó y guardó el mando en un cajón. La bicicleta estaba apoyada contra la pared, junto a la mesa. Había pensado guardarla en el trastero, pero la puerta se atascaba y no había conseguido cerrarla.
 
 Llamaron al timbre.
 
