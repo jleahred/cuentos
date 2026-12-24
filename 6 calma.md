@@ -6,9 +6,9 @@ Se dijo que había elegido aquella ruta porque le gustaba. El semáforo estaba e
 
 A las nueve y diez no había aparecido nadie. Antes se habría marchado a los tres minutos; ahora se quedó apoyado en el bordillo, mirando los coches. Estaba a punto de dar la vuelta cuando vio llegar a Enrique con otros cuatro ciclistas.
 
-—¡Hombre, David! —dijo Enrique—. Te hemos echado en falta entre semana. Pensábamos que te habías escapado.
+—Debes de ser David —dijo Enrique—. Al menos llevas su bici, inconfundible. Era tímido y llevaba la cara escondida detrás de muchos pelos para que no se la viéramos. Te hemos echado en falta entre semana; pensábamos que te habías escapado.
 
-—He estado a punto.
+—Estaba a punto de marcharme.
 
 —Todavía puedes. No hemos arrancado.
 
