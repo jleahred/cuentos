@@ -6,7 +6,7 @@ David se había acostumbrado a la bandeja azul. Los albaranes llegaban por la ma
 
 —¿Has visto lo de Getafe? —preguntó Gema.
 
-Estaba de pie junto a su mesa, con una carpeta bajo el brazo. David tardó un segundo en levantar la vista.
+Estaba de pie junto a su mesa, con una carpeta bajo el brazo. David levantó la vista un instante, la bajó a la pantalla y volvió a subirla; había descubierto que así evitaba quedarse bloqueado.
 
 —Sí. Esta mañana. Ya está entregado.
 
@@ -272,7 +272,7 @@ David la miró.
 
 David abrió la boca, pero no le salió ninguna excusa decente. Se aclaró la garganta y miró al frente.
 
-—Nada. Que... uno a veces se distrae.
+—Nada, que... bueno, uno a veces se distrae y... Yo antes no... ¿Sabes? Tuve un incidente... bueno, unos especialistas me dijeron que... Pero no es que esté tenso, bueno, quizá me pongo un poco nervioso porque... el caso es que... a veces me distraigo.
 
 —Claro —dijo Gema, con una sonrisa apenas visible.
 
@@ -280,9 +280,19 @@ David abrió la boca, pero no le salió ninguna excusa decente. Se aclaró la ga
 
 —Lo justito.
 
-Siguieron andando. Un grupo de gente salió de un restaurante y tuvieron que hacerse a un lado. Gema esperó a que pasaran y retomó el paso junto a él. David se metió las manos en los bolsillos. El traje era bueno; no le apretaba.
+Se apartó un poco para dejar pasar a un grupo de gente que salía de un restaurante y retomó el paso junto a él.
 
-—¿No debería pedirte un aumento? —dijo.
+—A todo esto —dijo—, ¿has visto lo que ha puesto Rafa en lo alto del árbol de recepción?
+
+David soltó el aire sin hacer ruido y se metió las manos en los bolsillos. El traje era bueno; no le apretaba.
+
+—Un albarán.
+
+—De Getafe, además —dijo ella—. Por si alguien tenía dudas de que trabajamos mucho.
+
+Siguieron andando un tramo.
+
+—¿No debería pedirte un aumento? —dijo él.
 
 —Debería dárselo a Elena.
 
@@ -326,6 +336,6 @@ Gema se detuvo en la esquina. Había un taxi parado.
 
 —Eso también. Me refería a sonreír. Te sienta bien.
 
-Gema se acercó y lo abrazó. Fue un abrazo corto. David se quedó con los brazos un segundo más de lo necesario. Luego ella se metió en el taxi, se volvió para saludarlo desde la ventanilla y el coche se fue.
+Al decirlo lo miró a los ojos y David volvió a quedarse bloqueado, mirándola fijamente, sin acertar a decir nada. Ella aguantó un instante su mirada con una media sonrisa, se acercó y lo abrazó. Fue un abrazo corto. David se quedó con los brazos un segundo más de lo necesario. Luego ella se metió en el taxi, se volvió para saludarlo desde la ventanilla y el coche se fue.
 
 David se quedó en la acera, con el abrigo puesto, mirando las luces.

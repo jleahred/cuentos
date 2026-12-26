@@ -120,7 +120,7 @@ Rafa lo cogió antes de que Elena pudiera alargar la mano.
 
 ***
 
-Una tarde, Gema cruzó la oficina hacia la cocina. Al pasar junto a la mesa de David, él levantó la vista y se encontró con sus ojos; quiso volver a la pantalla, pero no supo cómo. Ella tampoco apartó la mirada mientras seguía andando, hasta que giró en el umbral con una media sonrisa y desapareció tras la puerta.
+Una tarde, Gema cruzó la oficina hacia la cocina. Al pasar junto a la mesa de David, él levantó la vista y se encontró con sus ojos; quiso volver a la pantalla, pero no supo cómo. Ella tampoco apartó la mirada mientras seguía andando, hasta que giró en el umbral con una media sonrisa y desapareció tras la puerta. David volvió a los albaranes y se dijo que no había sido nada raro: cualquiera se habría quedado igual ante unos ojos y una mirada como esa.
 
 Un par de minutos después se detuvo junto a su mesa con dos tazas en la mano.
 

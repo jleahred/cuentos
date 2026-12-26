@@ -250,6 +250,12 @@ David soltó una risa corta y negó con la cabeza.
 
 —Peor.
 
+—A veces la miro, sí, pero es una reacción normal —insistió David—. Tiene unos ojos objetivamente llamativos. Y su sonrisa... es... especial. Cualquiera se fijaría.
+
+Enrique lo miró por encima de la copa sin mover un músculo.
+
+—Entiendo.
+
 —He salido con bastantes mujeres, Enrique. Sé perfectamente cuándo me gusta alguien y nunca me había vuelto idiota delante de una pantalla.
 
 —Has tenido mujeres —dijo Enrique—. No es lo mismo. Entraste en la facultad con quince años y pasaste derecho a los despachos. Te saltaste unos cuantos cursos por el camino y ahora te tocan todos juntos: no saber dónde meter las manos, soltar una bobada cuando se acerca, quedarte en blanco con una factura delante.
@@ -286,7 +292,7 @@ David levantó la cabeza.
 
 David apoyó las palmas sobre la mesa.
 
-—No voy a dejar el trabajo —dijo, más alto—. Ni pienso alejarme de ella.
+—No voy a dejar el trabajo —dijo alzando la voz—. Ni pienso alejarme de ella.
 
 Enrique dejó la taza vacía sobre el plato con toda la calma del mundo.
 
