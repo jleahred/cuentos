@@ -184,11 +184,9 @@ Gema se volvió hacia Salas.
 
 —Le aviso en cuanto tengamos fecha.
 
-Gema siguió hablando con el concejal. David se quedó mirándola: sus ojos, sus labios al hablar. Durante un momento no hubo nada más en el mundo que ella.
+Gema siguió hablando con el concejal. David se quedó mirándola: sus ojos, sus labios al hablar. Durante un momento no hubo nada más en el mundo que ella. En una pausa, Gema giró la cabeza y le sonrió. David aguantó un instante y, para no quedarse bloqueado, desvió la vista hacia el otro lado de la mesa.
 
-Entonces se dio cuenta de que la mujer de los sesenta lo estaba mirando. Ella se señaló discretamente la comisura de los labios con la servilleta. David cogió la suya y se limpió la boca. Al apartarla, comprobó que no había ninguna mancha.
-
-La mujer sonrió y volvió a su plato.
+Se topó de frente con la mujer de los sesenta, que lo miraba fijamente. Sin apartar los ojos, se pasó el dedo un par de veces por la comisura de los labios y señaló suavemente hacia él. David cogió la servilleta, se limpió la boca y la miró: no había ninguna mancha. Cuando levantó la vista, la mujer sonrió y volvió a su plato.
 
 Al final de la cena, Salas levantó la copa.
 
