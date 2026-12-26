@@ -66,7 +66,7 @@ A las cuatro, un mensajero dejó un traje en recepción. David se lo probó en e
 
 Antes de marcharse, Gema le dio su dirección y quedaron en compartir un taxi hasta el hotel.
 
-David abrió la puerta desde dentro en cuanto la vio salir del portal. Se abrochaba el abrigo sobre un vestido negro que realzaba su figura mientras se acercaba. El aire le movía el pelo suelto sobre los hombros. Y otra vez su sonrisa, esa sonrisa.
+David abrió la puerta desde dentro en cuanto la vio salir del portal. Llevaba un abrigo oscuro hasta la rodilla y el aire le movía el pelo suelto sobre los hombros. Y otra vez su sonrisa, esa sonrisa.
 
 —¿Puedo pasar?
 
@@ -90,7 +90,9 @@ Gema lo miró. David notó que se le calentaban las orejas.
 
 —Eso espero —dijo ella, sonriendo.
 
-La cena era en un hotel del centro, en un salón con lámparas de araña, un árbol de Navidad demasiado grande y una mesa larga con tarjetas. David se sentó al lado de Gema. Había tres copas delante de cada plato. Cogió la de la izquierda. Gema le movió la mano hacia la derecha.
+La cena era en un hotel del centro. Cuando Gema se quitó el abrigo en el guardarropa y se volvió hacia él, con un vestido negro, sencillo y ceñido, David se quedó mirándola, sin pestañear, hasta que ella le hizo un gesto para entrar.
+
+El salón tenía lámparas de araña, un árbol de Navidad demasiado grande y una mesa larga con tarjetas. David se sentó al lado de Gema. Había tres copas delante de cada plato. Cogió la de la izquierda. Gema le movió la mano.
 
 —El agua está a la derecha —dijo, sin mirarlo.
 
