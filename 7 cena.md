@@ -156,7 +156,7 @@ Vidal abrió la boca, pero no dijo nada. Salas se apresuró a mirar el reloj.
 
 —No hace falta ponerse ahora con eso.
 
-La mujer de los sesenta dejó el vaso despacio y observó a los dos con atención.
+La mujer de pelo blanco dejó el vaso despacio y observó a los dos con atención.
 
 —Ese desvío —preguntó David tras una pausa—, ¿lo usan también las otras empresas del polígono?
 
@@ -186,7 +186,7 @@ Gema se volvió hacia Salas.
 
 Gema siguió hablando con el concejal. David se quedó mirándola: sus ojos, sus labios al hablar. Durante un momento no hubo nada más en el mundo que ella. En una pausa, Gema giró la cabeza y le sonrió. David aguantó un instante y, para no quedarse bloqueado, desvió la vista hacia el otro lado de la mesa.
 
-Se topó de frente con la mujer de los sesenta, que lo miraba fijamente. Sin apartar los ojos, se pasó el dedo un par de veces por la comisura de los labios y señaló suavemente hacia él. David cogió la servilleta, se limpió la boca y la miró: no había ninguna mancha. Cuando levantó la vista, la mujer sonrió y volvió a su plato.
+Se topó de frente con la mujer de pelo blanco, que lo miraba fijamente. Sin apartar los ojos, se pasó el dedo un par de veces por la comisura de los labios y señaló suavemente hacia él. David cogió la servilleta, se limpió la boca y la miró: no había ninguna mancha. Cuando levantó la vista, la mujer sonrió y volvió a su plato.
 
 Al final de la cena, Salas levantó la copa.
 
@@ -284,7 +284,7 @@ Se apartó un poco para dejar pasar a un grupo de gente que salía de un restaur
 
 —A todo esto —dijo—, ¿has visto lo que ha puesto Rafa en lo alto del árbol de recepción?
 
-David soltó el aire sin hacer ruido y se metió las manos en los bolsillos. El traje era bueno; no le apretaba.
+David soltó el aire sin hacer ruido y se metió las manos en los bolsillos del abrigo. El traje era bueno; no le apretaba.
 
 —Un albarán.
 
@@ -312,7 +312,7 @@ Siguieron andando un tramo.
 
 —Mi tío dice siempre que la gente lista se fía demasiado de lo que sabe explicar —dijo Gema—. Elena no pierde el tiempo en eso: te vio y te pidió ayuda.
 
-—Pero ¿cómo las sabe?
+—Pero ¿cómo lo sabe?
 
 —Pregúntaselo. Aunque no sé si sabrá explicártelo.
 
