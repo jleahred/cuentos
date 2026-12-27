@@ -142,7 +142,7 @@ Leer, estudiar idiomas, resolver problemas. Lo había dicho sin pensar, como qui
 
 Al principio había seguido intentándolo. Leía la misma página tres veces, repasaba los caracteres de japonés que olvidaba de un día para otro, llenaba hojas con problemas que lo dejaban agotado y rabioso.
 
-Ya no abría los libros. El manual de japonés seguía en la mesa de la cocina, debajo de unos papeles. No recordaba cuándo había escrito por última vez en el cuaderno.
+Ya no abría los libros ni recordaba cuándo había escrito por última vez en un cuaderno.
 
 Intentó pensar qué le quedaba. Hizo una lista en un papel, por costumbre: lo que le gustaba antes de ser lo que era.
 

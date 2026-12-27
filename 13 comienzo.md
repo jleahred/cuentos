@@ -260,8 +260,6 @@ Enrique bebió un poco de vino. David miró hacia la puerta. Todavía faltaban u
 
 —Una tarde aprovechada.
 
-David sonrió.
-
 —Sé que luego hay que recoger, dormir, que al día siguiente trabajamos. Pero mientras estoy con ella… eso queda lejos. Antes siempre estaba pensando en lo siguiente.
 
 Enrique dejó la copa sobre la mesa.
