@@ -1,6 +1,6 @@
 ### 8. Agravamiento
 
-David se marchó andando. No supo cuánto tardó en llegar a casa. Las calles estaban casi vacías, hacía frío y él no lo notó. Pensaba en Gema. En su mano moviéndole la copa hacia la derecha. En el abrazo junto al taxi.
+David se marchó andando. No supo cuánto tardó en llegar a casa. Las calles estaban casi vacías, hacía frío y él no lo notó. Pensaba en Gema. En su mano apartando la suya de la copa. En el abrazo junto al taxi.
 
 Tardó en acertar con la llave en la cerradura. Dentro no encendió la luz. Se sentó en el sofá con el abrigo puesto. El soplo seguía en el oído, como un reloj. No le hizo caso.
 

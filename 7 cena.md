@@ -92,9 +92,17 @@ Gema lo miró. David notó que se le calentaban las orejas.
 
 La cena era en un hotel del centro. Gema se quitó el abrigo en el guardarropa y se volvió hacia él, un vestido negro, sencillo y ceñido, David la miraba, no pestañeaba, no respiraba, hasta que ella le hizo un gesto para entrar.
 
-El salón tenía lámparas de araña, un árbol de Navidad demasiado grande y una mesa larga con tarjetas. David se sentó al lado de Gema. Había tres copas delante de cada plato. Cogió la de la izquierda. Gema le movió la mano.
+El salón tenía lámparas de araña, un árbol de Navidad demasiado grande y una mesa larga con tarjetas. David se sentó al lado de Gema. Había tres copas delante de cada plato. Cuando el camarero se acercó con el vino, David tapó la copa con la mano.
 
-—El agua está a la derecha —dijo, sin mirarlo.
+—No, gracias. Yo no bebo.
+
+Gema le sujetó la mano y la apartó de la copa.
+
+—Sírvale un poco, por favor.
+
+El camarero sirvió el vino y siguió alrededor de la mesa. Gema se inclinó hacia David.
+
+—No hace falta que bebas. Es para el brindis.
 
 ***
 
@@ -130,7 +138,7 @@ Gema se volvió hacia el concejal.
 
 —Me dijeron que lo habían arreglado en octubre.
 
-—Pues alguien se ha quedado con el cartel en el coche.
+—Pues el cartel de desvío no se ha enterado.
 
 La mujer del concejal soltó una risa breve. Romero dejó el tenedor.
 
@@ -149,6 +157,8 @@ Salas cortó un trozo de carne.
 —Claro. Si buscamos margen, podemos empezar por cambiar el programa de gestión. Tengo medidas las horas perdidas por sus fallos en los últimos doce meses y lo que nos han costado. Si quiere, vemos las cifras el lunes.
 
 —La mejora del sistema no está en presupuesto —zanjó Vidal, y se volvió hacia Salas como quien habla de una alumna—. El problema de Gema es que es demasiado blanda con la plantilla. Cuando uno les coge cariño, le cuesta tomar decisiones difíciles.
+
+Gema bajó la vista hacia su copa. Pasaron dos segundos de silencio.
 
 —Acaba de decir que ha bajado los costes un ocho por ciento y ha absorbido la campaña sin retrasar una sola entrega —dijo David, apoyando el codo en la mesa—. Recortar a la gente que consigue eso sale barato en el Excel de enero y carísimo en abril. Cualquiera que haya tenido que rehacer un equipo desde cero lo sabe.
 
@@ -192,7 +202,7 @@ Al final de la cena, Salas levantó la copa.
 
 —Por la empresa. Y por la gente que la hace posible.
 
-Todos levantaron la copa. Gema también. David la miró. Ella le devolvió la mirada y le sonrió antes de beber.
+Todos levantaron la copa. Gema también. David buscó la suya y la levantó. Miró a Gema. Ella le devolvió la mirada y le sonrió antes de beber.
 
 ***
 
