@@ -72,21 +72,7 @@ Rafa lo abrió. En la primera página estaba escrito el nombre de David, con una
 
 —Bueno. Pues te lo he cuidado muy bien.
 
-Gema pasó por allí con una carpeta y se detuvo junto a la mesa.
-
-—¿Has pensado lo de Berta? —le preguntó David.
-
-—Un poco.
-
-—¿Y?
-
-—Que todavía no sé qué contestarle. Me preguntó qué quería y desde entonces todo el mundo me pregunta lo mismo.
-
-—Yo solo te he preguntado si lo habías pensado.
-
-—Perdona. Se me había escapado el matiz.
-
-David levantó las manos. Gema miró el cómic.
+Gema pasó por allí con una carpeta, se detuvo junto a la mesa y miró el cómic.
 
 —¿Otra vez ese?
 
@@ -114,19 +100,13 @@ Luego cogió el móvil, buscó el número antiguo de Marta entre sus notas y le 
 
 ***
 
-Un par de noches después, Gema seguía pensando en la visita de Berta.
+Un par de noches después estaban cenando en casa de David. Él había preparado una ensalada y había cortado demasiado pan. Gema cogió un trozo de la tabla.
 
-—Nadie me había preguntado nunca qué quería yo —dijo—. Al menos, no de esa manera.
-
-Estaban cenando en casa de David. Él había preparado una ensalada y había cortado demasiado pan. Gema cogió un trozo de la tabla.
-
-—¿Ya sabes qué vas a pedirle? —preguntó él.
+—¿Qué vas a pedirle a Berta? —preguntó él.
 
 —Una mesa más grande para Rafa. Así quizá deje de utilizar la de Elena.
 
 —Eso no va a pasar.
-
-—Ya. Pero me ha dicho que pida lo que quiera.
 
 —¿Y para las dos sedes? —preguntó David.
 
@@ -142,11 +122,7 @@ Estaban cenando en casa de David. Él había preparado una ensalada y había cor
 
 David sonrió.
 
-—¿Y crees que Berta aceptará?
-
-—Ella me ha dicho que pida.
-
-David apartó los platos y Gema le ayudó a recoger. Al dejar la tabla en la cocina, ella se quedó apoyada en la encimera.
+Apartó los platos y Gema le ayudó a recoger. Al dejar la tabla en la cocina, ella se quedó apoyada en la encimera.
 
 —Mi tío ha vuelto del viaje. Quiere cenar con nosotros.
 
