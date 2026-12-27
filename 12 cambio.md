@@ -378,17 +378,21 @@ Gema sonrió, todavía con el pulso rápido.
 
 Gema cogió el vaso otra vez. Esta vez pudo beber.
 
-—El equipo funciona y los clientes también. Quería ver por qué en persona. —Beatriz apoyó la carpeta en el brazo—. Así que tengo un primer encargo para ti. No hace falta que contestes hoy.
+—El equipo funciona y los clientes también. Quería ver por qué en persona. —Beatriz apoyó la carpeta en el brazo—. Pero no todo son buenas noticias, querida. Nos conocemos desde hace poco y todavía no tenemos mucha confianza, pero tengo que pedirte ayuda.
 
-—Dime.
+—Tú dirás.
 
-—¿Qué quieres? ¿Qué necesitas? ¿Un puesto más alto?, ¿más responsabilidad?, ¿más sueldo?, ¿cambiar algo de aquí? Entiéndelo bien, qué quieres para ti. Seguro que ya me darás la tabarra con lo que quieres para tus chicos.
+—Necesito que te hagas cargo de inmediato de las dos sedes. Y que, poco a poco, vayas coordinando el resto de España.
 
-Gema la miró.
+Gema dejó el vaso junto a la máquina.
 
-—¿Así, sin más?
+—¿El resto de España?
 
-—Cuando hagas tus deberes, ya encontraremos la manera de ponerlo por escrito. Me va bien, porque cuando encuentro un talento, no lo dejo escapar fácilmente.
+—Quiero que pongamos orden en cómo trabajamos. Revisar los procedimientos, quitar pasos que no sirven y automatizar lo que ahora os hace perder horas. Y que cada sede tenga gente al frente que pueda resolver las cosas sin llamarte a cada rato. Porque, cuando dejes esto organizado, querría que me ayudaras en otras empresas.
+
+—¿En otras empresas también?
+
+—Ya te he dicho que no todo eran buenas noticias. —Beatriz sonrió—. Por supuesto, tendrás un nuevo cargo, un nuevo sueldo y formarás tu propio equipo. Pero dime qué necesitas. Y qué quieres tú, Gema. No hace falta que me contestes hoy.
 
 David salió del pasillo con una carpeta en la mano. Al verlas, se acercó a Gema, le dio un beso y dejó la carpeta junto a su café.
 

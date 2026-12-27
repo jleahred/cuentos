@@ -128,9 +128,9 @@ Estaban cenando en casa de David. Él había preparado una ensalada y había cor
 
 —Ya. Pero me ha dicho que pida lo que quiera.
 
-—¿Y para ti? —preguntó David.
+—¿Y para las dos sedes? —preguntó David.
 
-—Quiero llevar las dos sedes. Con Carlos al frente de Getafe y presupuesto para jubilar de una vez el programa viejo y levantar un sistema en condiciones, a partir del que montaste tú allí.
+—A Carlos al frente de Getafe y presupuesto para jubilar de una vez el programa viejo y levantar un sistema en condiciones, a partir del que montaste tú allí. Si quiere que después coordine el resto de España, tenemos que empezar por ahí.
 
 —Eso es más trabajo.
 
