@@ -206,7 +206,7 @@ Gema se miró las manos. En una uña todavía le quedaba un borde fino de tinta 
 
 Gema guardó silencio. Pensó en David apartándose de ella en aquella esquina y en su mano buscándola en el suelo del despacho.
 
-—Me enfadé con él por callárselo —dijo—. Y luego me dijo que quería estar siempre a mi lado y ya no supe si tenía derecho a seguir enfadada.
+—Me enfadé con él por callárselo —dijo—. Y luego me dijo que cuando estoy cerca no le importa nada, y ya no supe si tenía derecho a seguir enfadada.
 
 —Puedes estarlo. Y cuando despierte se lo dices.
 

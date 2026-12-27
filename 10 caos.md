@@ -284,17 +284,17 @@ David llamó a Gema. Ella tardó en contestar.
 
 —La última está entregada.
 
-Al otro lado se oyó un grito y después varias voces. Gema volvió al teléfono.
+Al otro lado se oyó un grito y después varias voces. Se distinguía a Elena pidiendo que fuera y a Rafa añadiendo algo sobre traer comida. Gema los apartó un segundo y volvió al teléfono.
 
-—Elena dice que vengas. Rafa dice que él también, pero que traigas algo de comer.
+—No les hagas caso —dijo, todavía riéndose—. Vete a casa y descansa, David. Mañana ya lo celebraremos.
 
 David miró a Carlos. Tenía la cabeza apoyada en el respaldo y los ojos cerrados.
 
-—Voy para allá.
+—Descansa tú también —dijo David, y colgó.
 
 ***
 
-Cuando llegó, las luces de la oficina seguían encendidas. Antes de entrar, le sonó el móvil. Era Salas, desde la matriz; alguien de Recursos Humanos le había dado su número. David se apartó de la puerta para contestar.
+Cuando llegó a la oficina, las luces seguían encendidas. Antes de entrar, le sonó el móvil. Era Salas, desde la matriz; alguien de Recursos Humanos le había dado su número. David se apartó de la puerta para contestar.
 
 —Buen trabajo —dijo Salas. La voz sonaba un poco lejana, como en manos libres—. Nos han contado lo de Getafe.
 
@@ -334,7 +334,7 @@ Al otro lado se hizo un silencio. David colgó y entró en la oficina.
 
 En la oficina quedaban vasos de plástico y una caja de empanadillas abierta. Elena estaba al teléfono, contando a alguien que lo habían conseguido. Rafa buscaba una servilleta entre los papeles de su mesa.
 
-—Has tardado —le dijo a David—. Solo queda una.
+—Mira quién aparece —le dijo a David—. Si vienes por las empanadillas, solo queda una.
 
 —Es tuya.
 
@@ -344,19 +344,19 @@ Rafa cogió la empanadilla. Elena terminó la llamada y abrazó a David. Despué
 
 —Gema está en su despacho —dijo.
 
-David la encontró guardando papeles en una carpeta. Ella levantó la vista y sonrió. Tenía el pelo recogido deprisa y una mancha de tinta en la mano.
+David la encontró guardando papeles en una carpeta. Tenía el pelo recogido deprisa y una mancha de tinta en la mano. Al verlo en la puerta, frunció el ceño.
 
-—Lo hemos conseguido.
+—¿Qué haces aquí? Te he dicho que te fueras a descansar.
 
-—Sí.
+—Ya.
 
-—Carlos me ha contado lo que habéis hecho allí. Y Pilar también. Ha dicho que te dejaría volver.
+—Tienes una cara horrible, David. —Se detuvo un segundo y el gesto se le ablandó.
 
-—¿Eso ha dicho?
+—Yo también me alegro de verte —respondió David.
 
-—Si no tocas sus cosas.
+—No es eso, idiota, claro que me alegro de verte.
 
-David sonrió. Gema rodeó la mesa y lo abrazó.
+Dejó la carpeta sobre la mesa, rodeó el escritorio y lo abrazó.
 
 —Gracias —dijo—. No sé qué habría hecho sin ti.
 
@@ -370,13 +370,19 @@ David la miró.
 
 —Por lo del otro día. No quiero volver a incomodarte.
 
-—Gema, tú no...
+David abrió la boca para contestar y notó el soplo golpeándole con fuerza en el oído. Las palabras salieron juntas, demasiado deprisa.
 
-El suelo se movió. David apoyó la mano en la mesa. La carpeta cayó al suelo y los papeles se abrieron en abanico.
+—No, Gema, tú no... Tenía que verte. Tengo tanto que contarte que no sé por dónde empezar. Te he echado mucho de menos, y todo esto... el caos...
 
-—¿David?
+—Sí, ha sido un caos —lo interrumpió ella con una sonrisa cansada—, pero lo hemos superado. Y gracias a ti.
 
-Intentó decirle que se encontraba bien. No le salió. Gema lo sujetó antes de que cayera y pidió ayuda a gritos.
+—No es eso... bueno, en parte sí —dijo él, parpadeando—. Es complejo, ¿sabes? Lo de la mariposa y el huracán... —Se llevó una mano a la sien—. Es que tenía que verte. En la pizarra... como una canción que te gusta... no sabría explicarlo con fórmulas, pero quería verte.
+
+La sonrisa de Gema desapareció. Dio un paso hacia él.
+
+—¿David? ¿Estás bien?
+
+El suelo se movió. David apoyó la mano en la mesa, pero el brazo no le respondió del todo. La carpeta cayó al suelo y los papeles se abrieron en abanico. Intentó decirle que no era nada. No le salió. Gema lo sujetó antes de que cayera y pidió ayuda a gritos.
 
 Elena entró corriendo. Entre ella y Rafa lo ayudaron a tumbarse. Gema llamó al 112 y siguió las indicaciones que le daban por teléfono. David tenía los ojos abiertos, pero no conseguía mover bien un brazo.
 
@@ -384,30 +390,20 @@ Elena entró corriendo. Entre ella y Rafa lo ayudaron a tumbarse. Gema llamó al
 
 David intentó buscarle la mano. Ella se la cogió.
 
-—Tengo... que decirte algo.
-
-—Tranquilo. Estoy aquí.
-
-—El otro día... no fue porque no quisiera.
+—El otro día... —le costó sacar la voz— no fue porque no quisiera.
 
 Gema apretó sus dedos.
 
 —No tienes que explicarme nada ahora.
 
-—No me conoces. Hay cosas... de antes.
+—Tengo que contarte cosas de mí que no sabes —dijo, despacio—. De antes... y de ahora. No quiero seguir callándome.
 
-Las palabras salían despacio. David tuvo que detenerse para respirar.
+—Ya me lo contarás —dijo ella.
 
-—Ya me las contarás —dijo ella.
+—Tengo miedo —tuvo que detenerse para respirar—. Quizá yo cambie. Quizá no quieras volver a verme... o quizá no debas. Pero cuando estás cerca no me importa nada. Quería estar contigo, no podía esperar.
 
-—Tengo miedo... de que me rechaces cuando lo sepas. Pero quiero contártelo.
+Gema le apartó el pelo de la frente y se quedó mirándolo un segundo. Después se inclinó y apoyó la frente junto a la suya, sin soltarle la mano.
 
-Gema le apartó el pelo de la frente. Él cerró los ojos un momento y volvió a abrirlos.
-
-—Quiero estar siempre a tu lado.
-
-Ella se quedó mirándolo. Después se inclinó y apoyó la frente junto a la suya, sin soltarle la mano.
-
-—Estoy aquí —repitió.
+—Estoy aquí —dijo.
 
 Desde la calle llegó el sonido de una sirena.

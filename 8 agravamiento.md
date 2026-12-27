@@ -262,7 +262,11 @@ Enrique lo miró por encima de la copa sin mover un músculo.
 
 —Eso no tiene ningún sentido.
 
-—¿Sabrías demostrarme en una pizarra por qué te gusta una canción?
+—Ya conoces el efecto mariposa.
+
+—Sí, claro —contestó David, casi por reflejo—. Que el aleteo de una mariposa puede provocar un huracán al otro lado del...
+
+—Vamos, tú eres más inteligente que eso —lo cortó Enrique—. Habla de sistemas complejos, de cosas que no se dejan predecir con cuatro fórmulas. ¿Sabrías demostrarme en una pizarra por qué te gusta una canción?
 
 David abrió la boca y volvió a cerrarla.
 

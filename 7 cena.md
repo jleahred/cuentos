@@ -248,7 +248,7 @@ David se rio. Luego dejó de reírse.
 
 David la miró.
 
-—Además, confío en mi gente —añadió Gema—. Si no encajaras, ya me habría enterado.
+—Además, confío en mis chicos —añadió Gema—. Si no encajaras, ya me habría enterado.
 
 —No pareces tan ogro.
 
@@ -272,7 +272,7 @@ David la miró.
 
 David abrió la boca, pero no le salió ninguna excusa decente. Se aclaró la garganta y miró al frente.
 
-—Nada, que... bueno, uno a veces se distrae y... Yo antes no... ¿Sabes? Tuve un incidente... bueno, unos especialistas me dijeron que... Pero no es que esté tenso, bueno, quizá me pongo un poco nervioso porque... el caso es que... a veces me distraigo.
+—Nada, que... bueno, uno a veces se distrae y... Yo antes no... ¿Sabes? Tuve un incidente... bueno, unos especialistas me dijeron que... Pero no es que esté tenso, bueno, quizá me pongo un poco nervioso porque... el caso es que... a veces me distraigo...
 
 —Claro —dijo Gema, con una sonrisa apenas visible.
 
@@ -330,7 +330,7 @@ David miró las luces de la calle. Luego miró a Gema.
 
 Gema se detuvo en la esquina. Había un taxi parado.
 
-—Y deberías hacerlo más —dijo.
+—Y deberías hacerlo más a menudo —dijo.
 
 —¿Salir a cenar contigo?
 
