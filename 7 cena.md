@@ -146,9 +146,9 @@ Salas cortó un trozo de carne.
 
 —Todo se puede revisar.
 
-—Claro. Tengo las cifras de los últimos doce meses. Si quiere, las vemos el lunes.
+—Claro. Si buscamos margen, podemos empezar por cambiar el programa de gestión. Tengo medidas las horas perdidas por sus fallos en los últimos doce meses y lo que nos han costado. Si quiere, vemos las cifras el lunes.
 
-—El problema de Gema es que es demasiado blanda con la plantilla —dijo Vidal, como quien habla de una alumna—. Cuando uno les coge cariño, le cuesta tomar decisiones difíciles.
+—La mejora del sistema no está en presupuesto —zanjó Vidal, y se volvió hacia Salas como quien habla de una alumna—. El problema de Gema es que es demasiado blanda con la plantilla. Cuando uno les coge cariño, le cuesta tomar decisiones difíciles.
 
 —Acaba de decir que ha bajado los costes un ocho por ciento y ha absorbido la campaña sin retrasar una sola entrega —dijo David, apoyando el codo en la mesa—. Recortar a la gente que consigue eso sale barato en el Excel de enero y carísimo en abril. Cualquiera que haya tenido que rehacer un equipo desde cero lo sabe.
 
