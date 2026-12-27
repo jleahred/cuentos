@@ -180,7 +180,7 @@ Carlos levantó la libreta.
 
 —Aquí. Y algunas cosas las sabe Pilar. O los conductores.
 
-David añadió un archivo de reglas al programa. Le pidió a Carlos que se sentara con él y fue anotando cada excepción. Llamaron a Pilar, que ya estaba en casa; ella corrigió dos horarios y les recordó una calle cortada. David incorporó las restricciones al código, invirtió el orden de carga del muelle dos para despejar la rampa a primera hora y dividió la nave en tres zonas por hora de salida en vez de por tipo de mercancía, para que ninguna furgoneta tuviera que esperar a otra. Volvió a ejecutar el programa.
+David le pidió a Carlos que se sentara con él y fue anotando cada excepción. Llamaron a Pilar, que ya estaba en casa; ella corrigió dos horarios y les recordó una calle cortada. David incorporó las restricciones al programa, invirtió el orden de carga del muelle dos para despejar la rampa a primera hora y dividió la nave en tres zonas por hora de salida en vez de por tipo de mercancía, para que ninguna furgoneta tuviera que esperar a otra. Volvió a ejecutarlo.
 
 Esta vez aparecieron cuatro rutas nuevas y dos huecos libres en los viajes de regreso del sur. Carlos las revisó una por una, con el dedo sobre la pantalla, cada vez más despacio.
 
@@ -208,7 +208,7 @@ El plátano acabó aplastado junto a unos albaranes. David comía mal y a deshor
 
 En la oficina, Gema consiguió retrasar dos recogidas que no eran urgentes y habló con clientes para cambiar ventanas de entrega. Elena revisó los pedidos que podían salir juntos. Rafa llamó a cada conductor que conocía y encontró uno dispuesto a hacer una ruta extra. Un transportista les dijo que no; otro pidió unas condiciones que Gema no podía aceptar.
 
-Cada noche David rehacía el programa con lo que había ocurrido durante el día, exprimiendo cada minuto muerto de las rutas y cada metro libre de las furgonetas. Después enviaba las propuestas a Gema y a Carlos. A la mañana siguiente, ellos las revisaban con los conductores y cambiaban lo que hiciera falta.
+Cada noche David ajustaba el programa con lo que había ocurrido durante el día, exprimiendo cada minuto muerto de las rutas y cada metro libre de las furgonetas. Después enviaba las propuestas a Gema y a Carlos. A la mañana siguiente, ellos las revisaban con los conductores y cambiaban lo que hiciera falta.
 
 El miércoles a las diez se averió una furgoneta. Mientras Carlos buscaba los listados, David se encerró cinco minutos con el programa y repartió las diecisiete entregas entre tres rutas en marcha aprovechando los huecos de vuelta. Al levantar la vista le latía la sien, pero ningún pedido se quedó en tierra.
 

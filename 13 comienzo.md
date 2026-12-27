@@ -134,7 +134,7 @@ Estaban cenando en casa de David. Él había preparado una ensalada y había cor
 
 —Eso es más trabajo.
 
-—Y más sueldo. Además, tengo un arma secreta: un ingeniero brillante al que fiché sin currículum para que nos lo diseñe y lo mantenga. Con un poco de suerte, terminaremos incluso con menos trabajo.
+—Y más sueldo. Además, tengo un arma secreta: un ingeniero brillante al que fiché sin currículum. Con un poco de suerte, terminaremos incluso con menos trabajo.
 
 —¿Cómo lo vas a convencer?
 

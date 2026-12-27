@@ -424,6 +424,6 @@ Gema se rio, algo colorada.
 
 Se despidió de Gema y dio unos pasos hacia la salida. Antes de llegar a la puerta, se volvió.
 
-—Ah, por cierto, David —esperó unos segundos—: «vete al infierno».
+—Ah, por cierto, David… —Hizo una pausa—. Vete al infierno.
 
 David se quedó mirándola. Beatriz salió riéndose.
