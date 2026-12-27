@@ -26,9 +26,11 @@ Elena corrigió las entradas y comprobó el total. Esta vez cuadraba. David se q
 
 —De nada.
 
-—Puedes quedarte ahí mientras termino. Solo por si acaso, no te confundas. -"dijo sonriendo"
+—Puedes quedarte ahí mientras termino. Solo por si acaso, no te confundas —dijo sonriendo.
 
-David arrastró una silla y se sentó a su lado. Me quedo un rato, pero sólo por si acaso.
+David arrastró una silla y se sentó a su lado.
+
+—Me quedo un rato, pero solo por si acaso.
 
 ***
 
@@ -128,11 +130,11 @@ Estaban cenando en casa de David. Él había preparado una ensalada y había cor
 
 —¿Y para ti? —preguntó David.
 
-—Quiero llevar las dos sedes. Con Carlos al frente de Getafe y presupuesto para arreglar lo que llevamos meses remendando.
+—Quiero llevar las dos sedes. Con Carlos al frente de Getafe y presupuesto para jubilar de una vez el programa viejo y levantar un sistema en condiciones, a partir del que montaste tú allí.
 
 —Eso es más trabajo.
 
-—Y más sueldo. Además, tengo un arma secreta: conozco a un genio de los ordenadores que nos ayudará a automatizar la mitad de este jaleo. Seguramente terminemos incluso con menos trabajo.
+—Y más sueldo. Además, tengo un arma secreta: un ingeniero brillante al que fiché sin currículum para que nos lo diseñe y lo mantenga. Con un poco de suerte, terminaremos incluso con menos trabajo.
 
 —¿Cómo lo vas a convencer?
 

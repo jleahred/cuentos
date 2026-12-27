@@ -354,7 +354,7 @@ Al entrar, David encontró a una mujer frente al mostrador, buscando algo en el 
 
 La mujer cogió el teléfono y, después de colgar, miró a David.
 
-—Perdona. Un camión ha tenido un accidente y estamos intentando sacar adelante la entrega. Hoy tenemos un día de locos.
+—Perdona. Se ha caído el sistema y estamos sacando los envíos con lo que tenemos en papel. Hoy tenemos un día de locos.
 
 Era una planta amplia y sencilla, sin tabiques, salvo las paredes de cristal de un despacho al fondo y de la sala de reuniones. Había gente de pie junto a las mesas, mirando pantallas o hablando a la vez. Un hombre cruzó con una carpeta bajo el brazo.
 
@@ -364,15 +364,15 @@ Era una planta amplia y sencilla, sin tabiques, salvo las paredes de cristal de 
 
 Otro teléfono empezó a sonar. Una mujer descolgó mientras llamaba con la mano a un compañero, que pasó de largo sin verla.
 
-—¿Se sabe algo del accidente? —preguntó alguien.
+—¿Os deja entrar ya? —preguntó alguien.
 
-—El conductor está bien. El problema es la mercancía.
+—A mí no. He vuelto a llamar a soporte.
 
 Una mujer cruzó la oficina con una carpeta abierta.
 
-—¡Como no salga ya, no llegamos a la entrega de mañana!
+—¡Me falta la dirección de entrega!
 
-—¡Díselo a Gema! Está buscando otro vehículo.
+—¡Mira en el correo! Nos la mandaron ayer.
 
 David esperó junto al mostrador. Al fondo había una puerta de cristal que daba a un despacho.
 
@@ -382,7 +382,7 @@ La puerta se abrió. Una mujer alta y morena, hombros anchos, con el pelo largo 
 
 Gema se volvió, miró a David un instante y le hizo una señal para que la siguiera. Él caminó detrás de ella hasta la puerta de la nave.
 
-—¿El conductor está bien?... Menos mal. Dile a Carlos que me llame en cuanto llegue.
+—¿Tenéis copia del pedido?... Pues mándamela por correo. Dile a Carlos que me llame en cuanto llegue.
 
 Colgó y sacó una hoja de la carpeta sin dejar de andar.
 
@@ -394,7 +394,7 @@ Una mujer se acercó a ellos.
 
 —Gema, los de la entrega necesitan la confirmación.
 
-—Está en mi bandeja. Si el peso coincide, envíasela. Y que preparen la otra furgoneta.
+—Está en mi bandeja. Si el peso coincide, envíasela. Y guarda una copia para registrarla cuando vuelva el sistema.
 
 La mujer se marchó hacia la oficina. Gema atravesó la nave y David la siguió, apartándose para dejar pasar una carretilla.
 

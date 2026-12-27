@@ -156,7 +156,7 @@ Al terminar las cargas, David se quedó con Carlos en la oficina de la nave. Hab
 
 —¿Todo esto son las entregas pendientes? —preguntó David.
 
-—Y las de la carpeta verde. Las que no están en ningún sitio son las que más guerra dan.
+—Y las de la carpeta verde. El programa de la empresa no sirve para esto, así que tiramos con lo que podemos. Las que no están en ningún sitio son las que más guerra dan.
 
 David reunió los archivos en una sola pantalla y empezó a cruzarlos con la carpeta verde, la libreta y lo que había visto en los muelles. Había direcciones repetidas bajo nombres distintos, vehículos que volvían vacíos por la misma carretera donde llevaban dos días atascadas tres recogidas y un tapón diario a las ocho y media por el orden en que cargaban las furgonetas.
 
@@ -166,7 +166,7 @@ Carlos miró el reloj.
 
 —Mientras no me borres nada.
 
-David hizo una copia y empezó a montar un modelo. No bastaba con ordenar códigos postales: había que cruzar ventanas horarias, volumen de carga, tiempos de muelle y trayectos de vuelta. Al repasar los tres archivos detectó lo que nadie había visto: media docena de pedidos de Fuenlabrada estaban metidos con el código postal de Leganés, y dos de ellos eran del cliente que cerraba a las dos.
+David hizo una copia de los archivos y empezó a escribir un pequeño programa para leerlos todos a la vez. No bastaba con ordenar códigos postales: había que cruzar ventanas horarias, volumen de carga, tiempos de muelle y trayectos de vuelta. Al repasar los tres archivos detectó lo que nadie había visto: media docena de pedidos de Fuenlabrada estaban metidos con el código postal de Leganés, y dos de ellos eran del cliente que cerraba a las dos.
 
 Tenía momentos de lucidez en los que su cabeza volvía a enlazar decenas de variables a la vez, como antes. Pero ahora no le salía solo: tenía que forzarlo a base de disciplina y esfuerzo, apretando los dientes para no perder el hilo cada vez que el soplo le retumbaba en el oído.
 
@@ -180,7 +180,7 @@ Carlos levantó la libreta.
 
 —Aquí. Y algunas cosas las sabe Pilar. O los conductores.
 
-David abrió una hoja nueva. Le pidió a Carlos que se sentara con él y fue anotando cada excepción. Llamaron a Pilar, que ya estaba en casa; ella corrigió dos horarios y les recordó una calle cortada. David incorporó las restricciones al cálculo, invirtió el orden de carga del muelle dos para despejar la rampa a primera hora y dividió la nave en tres zonas por hora de salida en vez de por tipo de mercancía, para que ninguna furgoneta tuviera que esperar a otra. Volvió a ejecutar el programa.
+David añadió un archivo de reglas al programa. Le pidió a Carlos que se sentara con él y fue anotando cada excepción. Llamaron a Pilar, que ya estaba en casa; ella corrigió dos horarios y les recordó una calle cortada. David incorporó las restricciones al código, invirtió el orden de carga del muelle dos para despejar la rampa a primera hora y dividió la nave en tres zonas por hora de salida en vez de por tipo de mercancía, para que ninguna furgoneta tuviera que esperar a otra. Volvió a ejecutar el programa.
 
 Esta vez aparecieron cuatro rutas nuevas y dos huecos libres en los viajes de regreso del sur. Carlos las revisó una por una, con el dedo sobre la pantalla, cada vez más despacio.
 
@@ -190,7 +190,7 @@ Esta vez aparecieron cuatro rutas nuevas y dos huecos libres en los viajes de re
 
 Cuando Carlos se fue, David siguió trabajando. Fuera, la nave quedó en silencio y las luces de los muelles se apagaron. Pasó el resto de la noche metiendo a mano los pedidos del día siguiente, uno por uno, unificando direcciones duplicadas y rehaciendo los cruces cada vez que una restricción rompía otra. El medio bocadillo de la mañana seguía seco junto al monitor; la botella de agua continuaba casi entera. Llevaba horas aguantando las ganas de ir al baño porque sabía que, si se levantaba, perdería la secuencia de seis rutas que tenía abiertas en la cabeza.
 
-Le escocían los ojos y el soplo no dejaba de golpearle el oído. Dos veces tuvo que apoyarse los dedos en los párpados hasta que los números dejaron de bailar en la pantalla, pero no se levantó de la silla. Al cruzar los retornos de las cuatro de la tarde con los avisos de la carpeta verde encontró la última pieza: dos furgonetas que volvían vacías del sur pasaban a diez minutos de una recogida atascada desde el lunes, y si cargaban por el orden inverso al de descarga ganaban cuarenta minutos por vehículo. Comprobó los tiempos dos veces para asegurarse de que no se engañaba y los incorporó a la hoja.
+Le escocían los ojos y el soplo no dejaba de golpearle el oído. Dos veces tuvo que apoyarse los dedos en los párpados hasta que los números dejaron de bailar en la pantalla, pero no se levantó de la silla. Al cruzar los retornos de las cuatro de la tarde con los avisos de la carpeta verde encontró la última pieza: dos furgonetas que volvían vacías del sur pasaban a diez minutos de una recogida atascada desde el lunes, y si cargaban por el orden inverso al de descarga ganaban cuarenta minutos por vehículo. Comprobó los tiempos dos veces para asegurarse de que no se engañaba y los incorporó al programa.
 
 Cuando levantó la vista, era de madrugada. En la pantalla había seis rutas completas; en su cuaderno, una lista precisa de preguntas para Carlos y los conductores. Al ponerse en pie se le doblaron ligeramente las rodillas y tuvo que apoyarse en la mesa un segundo. Se acordó de lo que había dicho la doctora. Luego fue al baño por fin, dejó el programa preparado y llamó a un taxi.
 
@@ -210,7 +210,7 @@ En la oficina, Gema consiguió retrasar dos recogidas que no eran urgentes y hab
 
 Cada noche David rehacía el programa con lo que había ocurrido durante el día, exprimiendo cada minuto muerto de las rutas y cada metro libre de las furgonetas. Después enviaba las propuestas a Gema y a Carlos. A la mañana siguiente, ellos las revisaban con los conductores y cambiaban lo que hiciera falta.
 
-El miércoles a las diez se averió una furgoneta. Mientras Carlos buscaba los listados, David se encerró cinco minutos con las hojas del día y repartió las diecisiete entregas entre tres rutas en marcha aprovechando los huecos de vuelta. Al levantar la vista le latía la sien, pero ningún pedido se quedó en tierra.
+El miércoles a las diez se averió una furgoneta. Mientras Carlos buscaba los listados, David se encerró cinco minutos con el programa y repartió las diecisiete entregas entre tres rutas en marcha aprovechando los huecos de vuelta. Al levantar la vista le latía la sien, pero ningún pedido se quedó en tierra.
 
 Esa tarde lo llamó Gema. Tenía la voz más ligera que al principio de la semana.
 

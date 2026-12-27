@@ -290,7 +290,7 @@ Gema abrió los ojos.
 
 —Delante de mí. El lunes pidió su cabeza por indisciplinado. —Beatriz esbozó una sonrisa breve—. Además, a ese administrativo tuyo, ya lo tenía calado, me crucé con él en una cena de Navidad, un par de sillas más allá de Vidal. Alguien peleaba por su gente mientras otros miraban la hora.
 
-Gema soltó el aire de golpe y se le escapó una risa reviosa.
+Gema soltó el aire de golpe y se le escapó una risa nerviosa.
 
 —Aquel viernes lo sacaron adelante entre todos, los de aquí y los de Getafe. David se dejó la piel allí con Carlos y Pilar.
 
@@ -424,6 +424,6 @@ Gema se rio, algo colorada.
 
 Se despidió de Gema y dio unos pasos hacia la salida. Antes de llegar a la puerta, se volvió.
 
-—Ah, por cierto, David, esperó unos segudos... -"vete al infierno".
+—Ah, por cierto, David —esperó unos segundos—: «vete al infierno».
 
 David se quedó mirándola. Beatriz salió riéndose.
