@@ -50,11 +50,11 @@ Gema amplió la imagen. La niña tenía una rodilla pelada y una sonrisa enorme.
 
 Gema guardó el teléfono. David acercó la taza de ella, que se había quedado al otro lado de la mesa.
 
-Otro día salieron a dar un paseo corto y acabaron cenando en una taberna pequeña del barrio, sin mantel y con servilletas de papel. David pidió agua y Gema una copa de vino; hablaron de nada hasta que cerraron la cocina. Al volver al portal, discutieron sobre si él estaba ya para subir las escaleras sin parar en el segundo, y él la besó antes de que pudiera decirle que subiera a descansar. Ella le devolvió el beso.
+Otro día salió el sol y bajaron a dar un paseo corto. Compraron dos zumos en la esquina, se sentaron en un banco de la plaza y pasaron la tarde charlando sin mirar el reloj, con la calma de quien no tiene adónde ir. Al volver al portal, discutieron sobre si él estaba ya para subir las escaleras sin parar en el segundo, y él la besó antes de que pudiera mandarlo a descansar. Ella le devolvió el beso.
 
-—La primera queda pagada —dijo él—. La segunda me la debes tú.
+—La primera queda pagada —dijo él.
 
-—Ahora sube a descansar.
+—Un zumo en un banco no cuenta como cena. Me sigues debiendo dos. Ahora sube a descansar.
 
 El lunes que volvió a la oficina llevaba una carpeta de informes, la promesa de no cargar cajas y una discusión pendiente con Gema sobre lo que significaba «tomárselo con calma».
 
