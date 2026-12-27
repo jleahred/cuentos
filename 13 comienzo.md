@@ -252,7 +252,27 @@ Enrique bebió un poco de vino. David miró hacia la puerta. Todavía faltaban u
 
 —Eso también podría significar que te has vuelto tonto del todo.
 
-—Puede ser. Pero estoy feliz, Enrique. Me siento en paz.
+—Puede ser. —David sonrió y dejó el vaso—. Con Gema me pasa una cosa rara. Podemos estar toda la tarde sin hacer nada y no quiero estar en otro sitio.
+
+—Algo haréis.
+
+—Hablar. Preparar la cena. El otro día estuvimos buscando una tapa para guardar media tortilla.
+
+—Una tarde aprovechada.
+
+David sonrió.
+
+—Sé que luego hay que recoger, dormir, que al día siguiente trabajamos. Pero mientras estoy con ella… eso queda lejos. Antes siempre estaba pensando en lo siguiente.
+
+Enrique dejó la copa sobre la mesa.
+
+—¿Y ahora?
+
+—Ahora quiero que tarde.
+
+Se quedó un momento mirando el agua de su vaso.
+
+—Estoy feliz, Enrique. Me siento en paz.
 
 Enrique sonrió.
 

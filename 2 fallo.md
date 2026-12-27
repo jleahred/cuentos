@@ -68,6 +68,10 @@ Al terminar, el director financiero se acercó a felicitarlo.
 
 David sonrió.
 
+Al día siguiente recibió el resumen de la negociación, con el presidente en copia. El director financiero dedicaba dos párrafos a las condiciones de pago que había conseguido su departamento. Las tres contradicciones de los anexos quedaban bajo «otros ajustes».
+
+David respondió detallando las cláusulas corregidas y las penalizaciones que habían evitado. Añadió al director europeo de operaciones entre los destinatarios.
+
 Se encontraba perfectamente. Había sido una semana agotadora y nada más.
 
 ***
@@ -154,9 +158,13 @@ Bebió agua y volvió a mirar la pantalla.
 
 Las cifras parecían no tener sentido. Sabía lo que significaba cada columna, pero no conseguía relacionarlas.
 
-Andrés giró su portátil hacia el presidente.
+Andrés giró su portátil hacia el presidente. Tenía abierta una presentación con el mismo título que la de David.
 
-—Si me permites, lo tengo aquí desglosado, conozco bien esta propuesta —dijo—. El retorno sale de...
+—He preparado una versión más breve, por si íbamos mal de tiempo.
+
+David no la había visto antes.
+
+—Si me permites —continuó Andrés—, lo tengo aquí desglosado. El retorno sale de...
 
 —No hace falta —lo cortó David.
 
@@ -178,7 +186,11 @@ Salió de la sala sin despedirse.
 
 ***
 
-Durante los días siguientes apenas habló con nadie. Nadie le preguntó si estaba bien; simplemente dejaron de llegarle algunas invitaciones de reunión.
+Durante los días siguientes apenas habló con nadie. Nadie del comité le preguntó si estaba bien; simplemente dejaron de llegarle algunas invitaciones de reunión.
+
+Una mañana, al pasar junto a la sala de reuniones, vio en la pantalla el nombre de la firma holandesa. Andrés estaba de pie junto al presidente y señalaba una de las proyecciones.
+
+David comprobó la agenda. No tenía ninguna convocatoria. A través del cristal vio que el director financiero decía algo y los demás asentían. Siguió hasta su despacho.
 
 Revisó una y otra vez el modelo financiero. Encontró dos errores menores, pero no justificaban lo sucedido.
 

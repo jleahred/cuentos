@@ -58,7 +58,21 @@ Gema amplió la imagen. La niña tenía una rodilla pelada y una sonrisa enorme.
 
 Gema guardó el teléfono. David acercó la taza de ella, que se había quedado al otro lado de la mesa.
 
-Otro día salió el sol y bajaron a dar un paseo corto. Compraron dos zumos en la esquina, se sentaron en un banco de la plaza y pasaron la tarde charlando sin mirar el reloj, con la calma de quien no tiene adónde ir. Al volver al portal, discutieron sobre si él estaba ya para subir las escaleras sin parar en el segundo, y él la besó antes de que pudiera mandarlo a descansar. Ella le devolvió el beso.
+Otro día salió el sol y bajaron a dar un paseo corto. Compraron dos zumos en la esquina y se sentaron en un banco de la plaza. Gema le contó que de pequeña había intentado enseñar a montar en bicicleta a una amiga, aunque ella todavía llevaba ruedines. David quiso saber cómo había acabado aquello.
+
+—Con mi tío corriendo detrás de las dos.
+
+Siguieron hablando hasta que la sombra de los árboles les llegó a los pies. Gema miró la hora.
+
+—Tendría que irme.
+
+—Ya.
+
+Ninguno se levantó. Un niño pasó por delante arrastrando un patinete y volvió poco después en dirección contraria.
+
+—Ahora sí —dijo ella.
+
+David recogió los vasos. Caminaron hasta el portal y se quedaron hablando junto a la puerta. Cuando Gema le dijo que subiera a descansar, discutieron sobre si él estaba ya para subir las escaleras sin parar en el segundo. David la besó antes de que pudiera mandárselo otra vez. Ella le devolvió el beso.
 
 —La primera queda pagada —dijo él.
 
@@ -79,6 +93,30 @@ David miró la azul. Rafa había dejado dentro un bocadillo envuelto en papel de
 —Eso sí cuenta —dijo Gema—. Pesa mucho.
 
 David dejó el bocadillo en la mesa de Rafa. Todavía se cansaba antes de lo que quería admitir. A veces encontraba una palabra al primer intento y otras tenía que esperarla. Nadie le había pedido que resolviera un problema difícil y él tampoco lo había buscado.
+
+Aquella noche cenaron en casa de David. Gema dejó el teléfono boca abajo sobre la mesa.
+
+—Hoy no quiero decidir nada más.
+
+David abrió la nevera.
+
+—¿Tortilla o…?
+
+Se interrumpió. Sacó los huevos y cerró la puerta. Gema acercó una silla a la encimera.
+
+—Tortilla está bien.
+
+Mientras él batía los huevos, ella empezó a contarle lo que había pasado en Getafe. David iba a proponerle que llamara a Carlos, pero Gema siguió hablando y él se quedó escuchándola. Al cabo de un rato, ella le quitó el tenedor.
+
+—Como sigas, vamos a cenar espuma.
+
+David puso la sartén al fuego. Gema terminó de contarle lo de Getafe y se quedó sentada junto a él, apoyada en la encimera. Después de cenar buscaron una tapa para guardar lo que había sobrado. Probaron tres antes de encontrar una que cerrara.
+
+Se sentaron en el sofá. Gema siguió contándole algo del trabajo, pero poco a poco fue dejando de hablar. Se tumbó de lado, con la cabeza sobre los muslos de David. Él le apartó el pelo de la cara y ella le cogió la mano, dejándosela junto a la mejilla.
+
+Al cabo de un rato, David pensó en preguntarle si quería acostarse. Estaba dormida. Dejó la pregunta para después y siguió acariciándole despacio la espalda.
+
+***
 
 El miércoles se hizo oficial lo que llevaba semanas paralizando cualquier movimiento en la matriz: habían vendido la empresa. A media mañana, la oficina entera sabía que los compradores llevaban días revisando las cuentas y nadie tenía claro qué pensaban hacer después.
 

@@ -58,7 +58,7 @@ Clara lo alcanzó en el pasillo antes de que llegara al despacho.
 
 David no contestó.
 
-El presidente había reorganizado temporalmente la división y Andrés se ocupaba de los asuntos técnicos más importantes.
+El presidente había puesto a Andrés al frente de la división de forma provisional. Los responsables de los proyectos ya le enviaban a él los informes.
 
 —Es una medida provisional —le explicó—. Hasta que estés completamente recuperado.
 
@@ -202,19 +202,15 @@ El médico guardó silencio.
 
 Las nuevas pruebas tampoco ofrecieron respuestas concluyentes.
 
-David consultó a otros dos neurólogos en Madrid y después viajó a Barcelona y a Londres; cinco especialistas en total, todos de prestigio. Unos insistían en el estrés y la falta de sueño; otros solicitaban nuevas pruebas. Ninguno encontró una explicación que lo convenciera.
+Después del neurólogo de Madrid, David consultó a otros en Barcelona, Londres, Zúrich y Nueva York; cinco especialistas en total, todos de prestigio.
 
-Pagó consultas privadas, vuelos y hoteles. Se sometió a resonancias, análisis y nuevas evaluaciones. En cada consulta habló de memoria, de atención, de razonamiento. Cada viaje terminaba con otra carpeta de informes.
+Pagó consultas privadas, vuelos y hoteles. Se sometió a resonancias, análisis y nuevas evaluaciones. En cada consulta habló de memoria, de atención, de razonamiento. Unos insistían en el estrés y la falta de sueño; otros reconocían pequeñas alteraciones, pero ninguno encontraba una causa que explicara lo que le ocurría.
 
-Los resultados eran similares. No aparecía ninguna lesión evidente ni una causa concluyente que explicara sus síntomas.
-
-Algunos especialistas reconocían pequeñas alteraciones en determinadas pruebas. Otros consideraban que sus resultados estaban dentro de los límites normales.
-
-Todos coincidían en algo: seguía teniendo una capacidad intelectual superior a la media.
-
-David guardó los informes en la carpeta sin volver a mirarlos.
+De cada viaje volvía con otra carpeta de informes. Las fue apilando en el despacho. En todos figuraban puntuaciones superiores a la media. Dejó de releerlos.
 
 ***
+
+David dedicó varias tardes a estudiar las cuentas de dos empresas. Llenó un cuaderno con previsiones, corrigió los cálculos y volvió a comprobarlos. Si tenía razón, podía ganar en unos meses lo que antes ganaba trabajando. No tendría que pedirle al presidente que lo readmitiera.
 
 —Tienes demasiado dinero en esas empresas —le dijo su asesor financiero—. Deberías reducir posiciones.
 
