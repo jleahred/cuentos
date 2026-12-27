@@ -14,7 +14,7 @@ En la oficina, los albaranes se acumulaban en la bandeja azul. Elena pasó junto
 
 Elena se detuvo.
 
-—Mira que eres tonto. Gema nunca haría eso. Si es un cielo.
+—Mira que eres tonto. Gema nunca haría eso. Es un cielo.
 
 —Pues estabas muy agobiada.
 

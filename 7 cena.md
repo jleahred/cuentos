@@ -42,7 +42,7 @@ David levantó la vista.
 
 —¿Tú cómo lo ves? —le preguntó Elena—. ¿A que es un error?
 
-—Sí, supongo.
+—Síiii..., supongo...
 
 —Me encanta que estemos de acuerdo —dijo Elena—. El traje llega a las cuatro. Tu talla es la cincuenta, ¿no?
 
@@ -90,7 +90,7 @@ Gema lo miró. David notó que se le calentaban las orejas.
 
 —Eso espero —dijo ella, sonriendo.
 
-La cena era en un hotel del centro. Cuando Gema se quitó el abrigo en el guardarropa y se volvió hacia él, con un vestido negro, sencillo y ceñido, David se quedó mirándola, sin pestañear, hasta que ella le hizo un gesto para entrar.
+La cena era en un hotel del centro. Gema se quitó el abrigo en el guardarropa y se volvió hacia él, un vestido negro, sencillo y ceñido, David la miraba, no pestañeaba, no respiraba, hasta que ella le hizo un gesto para entrar.
 
 El salón tenía lámparas de araña, un árbol de Navidad demasiado grande y una mesa larga con tarjetas. David se sentó al lado de Gema. Había tres copas delante de cada plato. Cogió la de la izquierda. Gema le movió la mano.
 
@@ -186,7 +186,7 @@ Gema se volvió hacia Salas.
 
 Gema siguió hablando con el concejal. David se quedó mirándola: sus ojos, sus labios al hablar. Durante un momento no hubo nada más en el mundo que ella. En una pausa, Gema giró la cabeza y le sonrió. David aguantó un instante y, para no quedarse bloqueado, desvió la vista hacia el otro lado de la mesa.
 
-Se topó de frente con la mujer de pelo blanco, que lo miraba fijamente. Sin apartar los ojos, se pasó el dedo un par de veces por la comisura de los labios y señaló suavemente hacia él. David cogió la servilleta, se limpió la boca y la miró: no había ninguna mancha. Cuando levantó la vista, la mujer sonrió y volvió a su plato.
+Se topó de frente con la mujer de pelo blanco, que lo miraba fijamente. Sin apartar los ojos, se pasó el dedo un par de veces frotando suavemente dos veces debajo del labio y señaló suavemente con los ojos hacia él. David cogió la servilleta, se limpió la boca y la miró: no había ninguna mancha. Cuando levantó la vista, la mujer sonrió y volvió a su plato.
 
 Al final de la cena, Salas levantó la copa.
 
