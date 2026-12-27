@@ -342,7 +342,7 @@ Al otro lado se hizo un silencio. David colgó y entró en la oficina.
 
 ***
 
-En la oficina quedaban vasos de plástico y una caja de empanadillas abierta. Elena estaba al teléfono, contando a alguien que lo habían conseguido. Rafa buscaba una servilleta entre los papeles de su mesa.
+En la oficina quedaban vasos de plástico y una caja de empanadillas abierta. Elena estaba al teléfono, disculpándose porque iba a llegar tarde a cenar y contando que lo habían conseguido. Rafa buscaba una servilleta entre los papeles de su mesa.
 
 —Mira quién aparece —le dijo a David—. Si vienes por las empanadillas, solo queda una.
 

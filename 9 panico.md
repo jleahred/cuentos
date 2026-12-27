@@ -66,7 +66,7 @@ David miró la pantalla.
 
 —No es tan sencillo.
 
-—Para ti no. Para el resto, sí.
+—Para ti no. Para el resto, sí. A mí me funcionó el mes pasado.
 
 —Es mi jefa.
 

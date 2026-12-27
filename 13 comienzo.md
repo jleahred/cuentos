@@ -22,7 +22,7 @@ Elena abrió otro archivo. Allí estaban los tres, registrados dos veces.
 
 Elena corrigió las entradas y comprobó el total. Esta vez cuadraba. David se quedó mirando la pantalla un momento. Hacía meses que no podía retener una columna entera de cifras mientras buscaba combinaciones en ella. No había tenido que esforzarse: los números habían encajado solos.
 
-—Gracias —dijo Elena.
+—Gracias —dijo Elena, mirando el reloj—. Me acabas de salvar la cena con mi chico.
 
 —De nada.
 
