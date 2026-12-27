@@ -118,7 +118,7 @@ A mediodía le dolía la espalda. Había dado dos mordiscos a un bocadillo cuand
 
 —Dos conductores no pueden hacer la última ruta. Se les acaba el tiempo.
 
-David miró la hoja despacio, frunciendo el ceño.
+David miró la hoja despacio, frunciendo el ceño. Extendió la servilleta del bocadillo sobre un palé y apuntó unas cifras y dos flechas con un bolígrafo.
 
 —Estos dos pedidos son para el mismo cliente —dijo señalando dos líneas separadas por media página—. Uno pone «Polígono Los Olivos» y el otro «calle Bronce, nave cuatro». Los he separado esta mañana; van al mismo sitio. Y los tres palés de Pinto caben en la furgoneta tres si pasas las cajas ligeras al fondo. Si metes lo de Parla a la vuelta del camión pequeño, les sobra casi una hora.
 
@@ -128,7 +128,7 @@ Carlos lo miró un segundo antes de comprobar la hoja.
 
 —¿Por dónde irías tú?
 
-Pilar cogió el bolígrafo y tachó dos calles. Carlos llamó a los conductores. Uno propuso otro cambio; el otro dijo que podía llevar parte de la carga si le ayudaban a subirla.
+Pilar cogió el bolígrafo, tachó dos calles y reordenó con él las paradas sobre la servilleta. Carlos llamó a los conductores. Uno propuso otro cambio; el otro dijo que podía llevar parte de la carga si le ayudaban a subirla.
 
 Entre los cuatro reorganizaron las salidas. Pilar vio un número de pedido mal copiado antes de que cerraran la furgoneta.
 

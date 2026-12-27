@@ -4,7 +4,7 @@
 
 —Éxito rotundo —dijo Marta.
 
-David sonrió mientras esperaban el coche bajo la marquesina del hotel, entre los mármoles iluminados y el silencio discreto del vestíbulo. Marta tenía la melena rubia corta, la cara redonda y una sonrisa rápida que parecía siempre a punto de soltar una burla.
+David sonrió mientras esperaban el coche bajo la marquesina del hotel, entre los mármoles iluminados y el silencio discreto del vestíbulo. Marta tenía la melena rubia corta, la cara redonda y una sonrisa rápida.
 
 —¿Tenías alguna duda?
 
@@ -52,19 +52,13 @@ Marta se encogió de hombros.
 
 —Te estaba contando que lo habían operado.
 
-—Por suerte, tú sabías cómo se llamaba y has podido preguntarle por la operación.
-
-—Alguien tenía que hacerlo.
-
-—Me has sacado del apuro. Y has conseguido que todo el mundo se divirtiera.
+—Por suerte, tú sabías cómo seguir esa conversación. Me has sacado del apuro. Y has conseguido que todo el mundo se divirtiera.
 
 —Yo también me he divertido.
 
 —Me alegro. Aunque sigo sin entender por qué hemos dedicado diez minutos a hablar de un perro.
 
-—Porque quieren al perro, David.
-
-—Por cierto, la cena ha sido espléndida. ¿Cuánto ha costado?
+—Porque quieren al perro, David. Por cierto, la cena ha sido espléndida. ¿Cuánto ha costado?
 
 —No tengo ni idea.
 
@@ -84,9 +78,9 @@ Marta se encogió de hombros.
 
 —De nada.
 
-—¿Y lo de Schneider?
+—¿Cuándo firmáis?
 
-—Firmado esta tarde. Tres millones y medio de dólares.
+—Mañana por la mañana. Tres millones y medio de dólares.
 
 —¿En euros?
 
@@ -114,9 +108,13 @@ Marta se rio.
 
 —Le ha surgido un desfile en Milán.
 
-—Pobrecita. Y has tenido que conformarte conmigo para la cena con parejas.
+—Pobrecita. Y has tenido que conformarte conmigo para la cena.
 
-—Era importante ir acompañado. Schneider venía con su mujer. Además, no me quejo: sorprendentemente, casi has estado encantadora.
+—Tú me dijiste que era importante ir acompañado.
+
+—Schneider venía con su mujer.
+
+—No me quejo: sorprendentemente, casi has estado encantadora.
 
 —Gracias. Tú has sido un idiota, como siempre. Y la próxima vez avísame con algo más de dos horas.
 
@@ -250,7 +248,7 @@ Marta sonrió.
 
 —Todavía tenemos que hablar de las condiciones.
 
-—Por supuesto. Nunca te pagan bastante.
+—Por supuesto. Evidentemente no te pagan bastante.
 
 —Depende de los incentivos.
 
@@ -360,7 +358,7 @@ El coche se detuvo en un semáforo. Marta lo miró bajo la luz naranja de las fa
 
 —A veces la gente solo quiere desconectar, David.
 
-—Ahí tienes el dato de mercado.
+—Economía de mercado, es un dato objetivo.
 
 —Eres un caso perdido.
 
@@ -452,7 +450,7 @@ Marta miró por la ventanilla.
 
 Marta se puso seria.
 
-—David, tengo que decirte algo.
+—David, sobre lo que tenía que decirte.
 
 —¿Qué ocurre?
 

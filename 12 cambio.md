@@ -314,7 +314,7 @@ Beatriz sonrió y cogió el segundo café.
 
 —En tu presentación las previsiones estaban redondeadas. La mayoría de los informes que me pasan traen decimales hasta llenar todo el espacio disponible.
 
-—Manías de inculcó mi tío. Dice que poner tantos decimales solo sirve para disimular que no sabemos tanto.
+—Manías de mi tío. Dice que poner tantos decimales solo sirve para disimular que no sabemos tanto.
 
 Beatriz probó el café y asintió.
 
