@@ -254,10 +254,6 @@ Enrique sonrió.
 
 —A algunos nos costó menos llegar —dijo.
 
-—Tú llevas meses esperando a que me equivoque.
-
-—Y nunca me decepcionas.
-
 David bebió agua. Durante unos segundos escuchó el ruido de los cubiertos y las voces de las mesas cercanas.
 
 —Quería darte las gracias —dijo—. Por escucharme cuando estaba mal. Por mandarme a ver a Ferrer. Me has salvado la vida, dos veces.
@@ -330,7 +326,7 @@ David dejó el vaso sobre la mesa.
 
 —¿Todavía no lo sabes?
 
-David lo miró. Enrique había bajado los ojos a la copa con una sombra de sonrisa.
+David lo miró. Enrique le mantuvo la mirada con gesto muy serio.
 
 —Perdonad el retraso —dijo Gema al llegar a la mesa.
 
