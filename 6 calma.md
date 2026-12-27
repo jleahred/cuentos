@@ -302,13 +302,13 @@ Ella extendió una mano delante de los dos.
 
 En ese momento se abrió la puerta de la oficina. Gema entró hablando por teléfono y saludó con la mano. Elena guardó la presentación, cogió su portátil y fue hacia ella.
 
-David las vio entrar en el despacho y cerrar la puerta. Volvió a su mesa y sacó el cómic que Rafa le había prestado, pero antes de abrirlo oyó que la puerta se abría de nuevo.
+David las vio entrar en el despacho y cerrar la puerta. Volvió a su mesa y se puso con los albaranes de la bandeja azul. Al cabo de un buen rato oyó que la puerta se abría de nuevo.
 
 Elena salió con el portátil bajo el brazo, el puño apretado y la cara de haber ganado algo. Se acercó deprisa, apoyó el portátil en la mesa y abrazó a David.
 
 —¡Me has salvado la vida! Muchas gracias.
 
-David se quedó inmóvil un instante. Cuando ella lo soltó, él dejó el cómic sobre la mesa.
+David se quedó inmóvil un instante. Cuando ella lo soltó, volvió a dejar el bolígrafo sobre la mesa.
 
 —Solo eran unos números.
 
