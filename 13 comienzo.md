@@ -318,10 +318,6 @@ Enrique no contestó. David esperó, buscando alguna señal de broma, pero el vi
 
 —Perdonad el retraso —dijo Gema al llegar a la mesa.
 
-David se levantó. Gema se inclinó y besó a Enrique en la mejilla.
-
-—Hola, tío.
-
-David miró a uno y a otra. Enrique cogió la copa. Gema dejó el bolso en la silla libre.
+Se inclinó a besar a Enrique en la mejilla y dejó el bolso en la silla libre.
 
 —Vaya, ¿ya os habéis presentado?
