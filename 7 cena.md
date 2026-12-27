@@ -106,7 +106,7 @@ El camarero sirvió el vino y siguió alrededor de la mesa. Gema se inclinó hac
 
 ***
 
-Al otro lado de la mesa estaban Salas, el director general, y su mujer. Vidal, el de finanzas, había venido con la suya, y el concejal Romero estaba sentado junto a su esposa. Un par de sitios más allá había una mujer menuda de unos sesenta años, de pelo blanco, que escuchaba con el vaso de agua delante.
+Al otro lado de la mesa estaban Salas, el director general, y su mujer. Vidal, el de finanzas, había venido con la suya, y el concejal Romero estaba sentado junto a su esposa. Un par de sitios más allá había una mujer menuda de unos sesenta años, de pelo gris, que escuchaba con el vaso de agua delante.
 
 Gema presentó a David y le fue diciendo los nombres. Él procuró quedarse con alguno.
 
@@ -166,7 +166,7 @@ Vidal abrió la boca, pero no dijo nada. Salas se apresuró a mirar el reloj.
 
 —No hace falta ponerse ahora con eso.
 
-La mujer de pelo blanco dejó el vaso despacio y observó a los dos con atención.
+La mujer de pelo gris dejó el vaso despacio y observó a los dos con atención.
 
 —Ese desvío —preguntó David tras una pausa—, ¿lo usan también las otras empresas del polígono?
 
@@ -196,7 +196,7 @@ Gema se volvió hacia Salas.
 
 Gema siguió hablando con el concejal. David se quedó mirándola: sus ojos, sus labios al hablar. Durante un momento no hubo nada más en el mundo que ella. En una pausa, Gema giró la cabeza y le sonrió. David aguantó un instante y, para no quedarse bloqueado, desvió la vista hacia el otro lado de la mesa.
 
-Se topó de frente con la mujer de pelo blanco, que lo miraba fijamente. Sin apartar los ojos, se frotó suavemente un par de veces debajo del labio y señaló con la mirada hacia él. David cogió la servilleta, se limpió la boca y la miró: no había ninguna mancha. Cuando levantó la vista, la mujer sonrió y volvió a su plato.
+Se topó de frente con la mujer de pelo gris, que lo miraba fijamente. Sin apartar los ojos, se frotó suavemente un par de veces debajo del labio y señaló con la mirada hacia él. David cogió la servilleta, se limpió la boca y la miró: no había ninguna mancha. Cuando levantó la vista, la mujer sonrió y volvió a su plato.
 
 Al final de la cena, Salas levantó la copa.
 
@@ -258,7 +258,7 @@ David se rio. Luego dejó de reírse.
 
 David la miró.
 
-—Además, confío en mis chicos —añadió Gema—. Si no encajaras, ya me habría enterado.
+—Además, confío en mis chicos —añadió Gema—. Si no encajaras, ya me habría enterado. Y están muy agusto contigo.
 
 —No pareces tan ogro.
 

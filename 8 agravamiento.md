@@ -18,7 +18,7 @@ Elena se detuvo.
 
 —Pues estabas muy agobiada.
 
-—Porque era importante para ella y le había fallado. Tenía que defender esos números en una reunión y yo los había mezclado. No quería que quedara en evidencia por mi culpa.
+—Porque era importante para ella y le había fallado. Tenía que defender esos números en una reunión y yo los había mezclado. No quería que quedara en evidencia.
 
 Elena regresó a su sitio para atender una llamada. David abrió el primer archivo del día y comprobó una factura pendiente de Getafe. Acababa de anotar el importe cuando la puerta del despacho se abrió.
 
