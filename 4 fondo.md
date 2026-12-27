@@ -64,6 +64,10 @@ No sintió alivio. Se quedó quieto bajo el agua, pensando en todas las cosas qu
 
 ***
 
+Durante un tiempo siguió dejando un libro y un cuaderno sobre la mesa de la cocina. Por las mañanas intentaba leer unas páginas o resolver algún problema. Cuando se atascaba, cambiaba de libro. A veces volvía por la tarde.
+
+Después empezó a dejarlo para el día siguiente. El manual de japonés quedó abierto por una página que ya había repasado varias veces. Una mañana lo cerró para apoyar el plato encima. El cuaderno acabó debajo.
+
 Dejó de afeitarse. No fue una decisión: un día no lo hizo y al siguiente tampoco. Cuando se miró en el espejo del recibidor, al ir a recoger un pedido, vio a un hombre más delgado, con barba de diez días y una camiseta del revés.
 
 El repartidor le dio la bolsa y le preguntó si estaba bien.
@@ -136,7 +140,9 @@ Dejó el teléfono sobre la mesa. Al cabo de un rato volvió a cogerlo, pero no 
 
 Leer, estudiar idiomas, resolver problemas. Lo había dicho sin pensar, como quien da su dirección.
 
-Ahora leía la misma página tres veces. Había empezado a repasar el japonés y se le olvidaban los caracteres de un día para otro. Los problemas lo dejaban agotado y rabioso.
+Al principio había seguido intentándolo. Leía la misma página tres veces, repasaba los caracteres de japonés que olvidaba de un día para otro, llenaba hojas con problemas que lo dejaban agotado y rabioso.
+
+Ya no abría los libros. El manual de japonés seguía en la mesa de la cocina, debajo de unos papeles. No recordaba cuándo había escrito por última vez en el cuaderno.
 
 Intentó pensar qué le quedaba. Hizo una lista en un papel, por costumbre: lo que le gustaba antes de ser lo que era.
 
@@ -180,7 +186,35 @@ Fue casi un alivio.
 
 Había pasado un año y medio desde el desmayo.
 
-Buscó un piso de alquiler en un barrio donde no hubiera nadie de su vida anterior. Encontró uno pequeño y amueblado, a diez minutos andando de una estación de metro. No había jardín. No había piscina. Firmó sin discutir el precio.
+El asesor le envió unos anuncios de pisos y la fecha acordada para entregar las llaves. David abrió el primer anuncio en el móvil, miró las fotografías y lo dejó sobre la cama. Cuando volvió a cogerlo, la pantalla se había apagado.
+
+Las cajas vacías estuvieron varios días junto a la escalera. Cada vez que bajaba tenía que pasar de lado. No llenó ninguna.
+
+El lunes contestó una llamada del asesor.
+
+—El plazo terminó el viernes, David.
+
+—Ya.
+
+—La propiedad me ha llamado. Si no entregas las llaves, van a iniciar un desahucio.
+
+David miró las cajas junto a la escalera.
+
+—No tengo dónde llevar las cosas.
+
+—¿Has llamado por los pisos?
+
+—No.
+
+—Voy a concertarte una visita. Mañana paso a buscarte.
+
+—En otro barrio —dijo David—. Lejos de aquí.
+
+A la mañana siguiente, el asesor tuvo que llamar dos veces al timbre. David se puso la ropa del día anterior y salió con él.
+
+El piso era pequeño y amueblado, a diez minutos andando de una estación de metro. No había jardín. No había piscina. No conocía a nadie por allí. Firmó sin discutir el precio.
+
+El asesor consiguió que la propiedad esperara hasta el martes siguiente. Esa tarde David llenó la primera caja.
 
 Se deshizo de casi todo lo suyo. Los trajes, los muebles y las máquinas del gimnasio, que malvendió a un hombre que vino con una furgoneta y no dejó de repetir que era una ganga. El deportivo lo vendió por teléfono y alquiló un utilitario para la mudanza.
 
