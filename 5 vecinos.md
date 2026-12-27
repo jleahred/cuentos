@@ -304,15 +304,21 @@ Poco después llegaron a un cruce. David dijo que seguiría por su cuenta. Enriq
 
 —Un soplo en el oído. Como un latido.
 
-—Los acúfenos no laten.
+—¿Va al ritmo del corazón?
 
-—¿Qué?
+—Sí.
 
-—Nada. ¿Y qué te han dicho?
+—¿Te lo han mirado?
 
-—Que es estrés.
+—Ya me han hecho pruebas. Dicen que es estrés.
 
-Enrique no contestó. Miró la carretera un momento.
+—Pues vuelve y cuéntales lo del latido.
+
+—Lo que me preocupa no es el oído.
+
+Enrique lo miró un momento.
+
+—Cuéntaselo de todas formas.
 
 —Antes has dicho que buscabas trabajo.
 
@@ -456,7 +462,7 @@ El lunes, Elena lo recibió en la oficina. Era delgada, menuda, de pelo castaño
 
 —Cualquier día de estos le doy un tirón de orejas y le digo que busque uno nuevo.
 
-Antes de que pudiera preguntar nada más, un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, de pelo claro y algo despeinado, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
+David pensó que tenía confianza con su padrino. Antes de que pudiera preguntarle nada, un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, de pelo claro y algo despeinado, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
 
 —Rafa, no le asustes el primer día —dijo Elena.
 

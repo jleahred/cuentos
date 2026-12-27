@@ -126,6 +126,24 @@ Estaban cenando en casa de David. Él había preparado una ensalada y había cor
 
 —Ya. Pero me ha dicho que pida lo que quiera.
 
+—¿Y para ti? —preguntó David.
+
+—Quiero llevar las dos sedes. Con Carlos al frente de Getafe y presupuesto para arreglar lo que llevamos meses remendando.
+
+—Eso es más trabajo.
+
+—Y más sueldo. Además, tengo un arma secreta: conozco a un genio de los ordenadores que nos ayudará a automatizar y mejorar los procedimientos. Seguramente terminemos incluso con menos trabajo.
+
+—¿Cómo lo vas a convencer?
+
+—Tengo mis recursos.
+
+David sonrió.
+
+—¿Y con Beatriz?
+
+—Con ella ya he hablado.
+
 David apartó los platos y Gema le ayudó a recoger. Al dejar la tabla en la cocina, ella se quedó apoyada en la encimera.
 
 —Mi tío ha vuelto del viaje. Quiere cenar con nosotros.
@@ -234,7 +252,7 @@ Enrique bebió un poco de vino. David miró hacia la puerta. Todavía faltaban u
 
 —Eso también podría significar que te has vuelto tonto del todo.
 
-—Sí. Lo he pensado. Pero me gusta, nunca he sido tan feliz y tenido tanta paz.
+—Puede ser. Pero estoy feliz, Enrique. Me siento en paz.
 
 Enrique sonrió.
 
@@ -312,9 +330,11 @@ Enrique se recostó en la silla y lo miró un momento.
 
 David dejó el vaso sobre la mesa.
 
-—¿Cómo? ¿Qué cosa? ¿Cómo es posible? Yo te aprecio como a nadie.
+—¿Qué ha pasado? ¿Qué he hecho?
 
-Enrique no contestó. David esperó, buscando alguna señal de broma, pero el viejo había bajado los ojos a la copa con una sombra de sonrisa.
+—¿Todavía no lo sabes?
+
+David lo miró. Enrique había bajado los ojos a la copa con una sombra de sonrisa.
 
 —Perdonad el retraso —dijo Gema al llegar a la mesa.
 

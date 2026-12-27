@@ -18,6 +18,12 @@ Gema le dio un sorbo a la infusión.
 
 —Pensando que con eso ya hemos terminado de hablar.
 
+—Un amigo de la bici fue quien me mandó a Ferrer —dijo David.
+
+—Pues habrá que invitarlo también a cenar.
+
+—Le gustará. Sobre todo si elige él el restaurante.
+
 Unos días después, Gema le enseñó una fotografía que llevaba en el móvil. Era antigua: en ella aparecía una niña con dos personas delante de una casa.
 
 —Son mis padres —dijo—. Murieron cuando yo era pequeña.

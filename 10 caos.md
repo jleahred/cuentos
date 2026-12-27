@@ -216,7 +216,7 @@ Esa tarde lo llamó Gema. Tenía la voz más ligera que al principio de la seman
 
 —Acabo de cerrar el recuento de hoy —dijo—. Nos estamos acercando. Si seguimos así, el viernes llegamos. Gracias, David. De verdad.
 
-—Todavía queda lo más feo de la zona sur —contestó él, mirando la pantalla. Tenía la boca seca; la botella de agua que había comprado por la mañana seguía sin abrir junto al teclado.
+—Todavía queda lo más feo de la zona sur —contestó él, mirando la pantalla.
 
 —Ya, pero ahora tiene forma. —Hizo una pausa breve—. Oye, eran unas horas y llevas tres días metido ahí. Deberías volver y dejar que sigan ellos. Carlos ya controla el programa.
 
@@ -250,7 +250,17 @@ David miró la pantalla. No tenía sentido. Tardó una hora en partir la carga e
 
 —¿Cómo lo sabías? —le preguntó David por teléfono.
 
-—No sé. Llevaba dos días mirando el móvil cada diez minutos. —Gema bajó un poco el tono—. Por cierto, Carlos dice que sigues sin dormir en condiciones y que ni siquiera paras a comer. Me dijiste que estabas perfecto.
+—Llevaba dos días mirando el móvil cada diez minutos. Le pregunté.
+
+—A mí no me dijo nada.
+
+—Te preguntó tres veces si ibas a terminar antes de las cinco.
+
+David miró el horario que tenía abierto. Las tres veces había contestado que dependía de las rutas.
+
+Gema bajó un poco el tono.
+
+—Por cierto, Carlos dice que sigues sin dormir en condiciones y que ni siquiera paras a comer. Me dijiste que estabas perfecto.
 
 David miró el vaso de agua que tenía junto al teclado. No recordaba cuándo lo había llenado.
 

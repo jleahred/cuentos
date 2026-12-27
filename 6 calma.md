@@ -40,11 +40,17 @@ Pararon en la de las tostadas pequeñas. David pidió una infusión y una tostad
 
 —Gracias.
 
-—¿Y el soplo?
+—¿Has vuelto a que te miren el soplo?
 
-—Igual.
+—He visto a cinco neurólogos, Enrique.
 
-—Ya. ¿Y qué tal la entrevista?
+—No te he preguntado cuántos.
+
+David miró hacia la barra.
+
+—¿Siempre tardan tanto con las tostadas?
+
+—Estarán buscando el pan. ¿Y qué tal la entrevista?
 
 —Andando.
 

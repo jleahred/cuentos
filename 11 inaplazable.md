@@ -100,11 +100,15 @@ Gema se quedó callada un segundo y le acarició los dedos con el pulgar. David 
 
 Ella le apretó la mano.
 
-—El hombre que yo conozco fue a Getafe a ayudar a Carlos. Se quedó por las noches y se dejó la espalda cargando cajas. Eso también eres tú.
+—El hombre que yo conozco fue a Getafe, escuchó a Carlos y dejó que Pilar le corrigiera el programa. Eso también eres tú.
 
 —No sé si lo habría hecho antes.
 
 Gema miró las manos de los dos.
+
+—También les mentí cuando me preguntaban cómo estaba —añadió David.
+
+—Sí. Esa parte no me gusta nada.
 
 Alguien llamó a la puerta. Era una enfermera. David soltó la mano de Gema para coger el bolígrafo, repasó los papeles despacio y firmó.
 
