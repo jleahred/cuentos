@@ -4,9 +4,65 @@ En la oficina habían puesto un árbol de Navidad pequeño, de plástico, en la 
 
 David se había acostumbrado a la bandeja azul. Los albaranes llegaban por la mañana, él los comprobaba con las facturas, apuntaba los que faltaban y los dejaba en la bandeja roja de Elena. A las cinco cerraba el ordenador y se iba a casa. Algunos días se quedaba un rato más. No por trabajo.
 
-—¿Has visto lo de Getafe? —preguntó Gema.
+Una tarde, Gema cruzó la oficina hacia la cocina. Al pasar junto a la mesa de David, él levantó la vista y se encontró con sus ojos; quiso volver a la pantalla, pero no supo cómo. Ella tampoco apartó la mirada mientras seguía andando, hasta que giró en el umbral con una media sonrisa y desapareció tras la puerta. David volvió a los albaranes y se dijo que no había sido nada raro: cualquiera se habría quedado igual ante unos ojos y una mirada como esa.
 
-Estaba de pie junto a su mesa, con una carpeta bajo el brazo. David levantó la vista un instante, la bajó a la pantalla y volvió a subirla; había descubierto que así evitaba quedarse bloqueado.
+Un par de minutos después Gema se detuvo junto a su mesa con dos tazas en la mano.
+
+—He puesto agua para una infusión y me he pasado. ¿Quieres?
+
+—Sí. Yo... Sí, gracias.
+
+Al apartar unos papeles para hacerle sitio, David empujó el bolígrafo al suelo. Se agachó a recogerlo y se golpeó la cabeza con el borde de la mesa.
+
+—¿Estás bien? —preguntó Gema.
+
+—Sí. Es que la mesa... —Se frotó la cabeza—. No la había visto.
+
+Ella dejó una taza junto al teclado y miró las bandejas.
+
+—Veo que te han enseñado lo importante.
+
+—La azul es mía. La roja, de Elena. El bolígrafo cambia de dueño según donde lo encuentres.
+
+Gema sonrió y apartó una silla con el pie.
+
+—Vas aprendiendo. Yo tardé meses en entender lo del bolígrafo.
+
+Se sentó mientras esperaba una llamada de la nave.
+
+—¿Qué tal el fin de semana? —preguntó.
+
+—Bien. Salí en bici. Con unos... No son amigos, bueno, sí, supongo. Los conocí hace poco.
+
+Gema esperó. David cogió la taza, aunque estaba demasiado caliente, y la volvió a dejar.
+
+—Fuimos a desayunar —continuó—. Uno quería ir a una cafetería que estaba cerrada. No ese día: cerrada del todo.
+
+—A lo mejor quería que pedalearais un poco más antes de comer.
+
+—Los demás decían que llevaba dos años cerrada.
+
+—Entonces llevaba dos años intentándolo.
+
+—¿Y tú? ¿Saliste...? Quiero decir, ¿qué tal el tuyo? El fin de semana, digo.
+
+—Bien. Comí con una amiga y luego no hice nada en toda la tarde.
+
+—Ah. Bien. Eso está... bien. Bueno... supongo, es bueno...
+
+Gema sonrió. David se llevó la taza a los labios y se quemó un poco la lengua. Ella iba a decir algo más cuando sonó su teléfono. Miró la pantalla y se levantó.
+
+—Luego me cuentas si encontrasteis desayuno.
+
+David la vio volver a su despacho. La infusión se había quedado demasiado tiempo en el agua, pero se la bebió entera.
+
+***
+
+Durante los días siguientes le ocurrió un par de veces más: Gema se acercaba a preguntarle por algún envío y, al mirar sus ojos o su sonrisa, él se quedaba bloqueado a mitad de una frase.
+
+—¿Has visto lo de Getafe? —preguntó ella una mañana.
+
+Estaba de pie junto a su mesa, con una carpeta bajo el brazo. David dejó la vista un segundo en la pantalla antes de mirarla; pensaba así evitaba quedarse en blanco, pero seguía pasando.
 
 —Sí. Esta mañana. Ya está entregado.
 
