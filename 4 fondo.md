@@ -210,7 +210,7 @@ David miró las cajas junto a la escalera.
 
 —En otro barrio —dijo David—. Lejos de aquí.
 
-A la mañana siguiente, el asesor tuvo que llamar dos veces al timbre. David se puso la ropa del día anterior y salió con él.
+A la mañana siguiente, el asesor tuvo que llamar dos veces al timbre. David cogió ropa del suelo, se vistió y salió con él.
 
 El piso era pequeño y amueblado, a diez minutos andando de una estación de metro. No había jardín. No había piscina. No conocía a nadie por allí. Firmó sin discutir el precio.
 

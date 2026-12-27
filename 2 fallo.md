@@ -292,7 +292,7 @@ David lo miró fijamente.
 
 —David, no estamos aquí para discutir sobre Andrés, pero es un buen ingeniero y conoce bien casi todos tus casos.
 
-—Entonces, ¿sobre qué estamos discutiendo? Y no, no lo es, y no tiene ni idea.
+—Entonces, ¿sobre qué estamos discutiendo? Y no, no lo es, no tiene ni idea.
 
 —Sobre ti.
 

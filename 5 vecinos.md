@@ -164,7 +164,7 @@ Luis asintió. La mujer ya había llegado a la esquina.
 
 —Tendría que alcanzar a mi madre antes de que se enfade. Hasta luego.
 
-David salió detrás de él. El sol le dio en la cara. Cerró los ojos un instante; notó el calor en la piel y no supo cuánto tiempo llevaba sin sentirlo. Caminó hasta una cafetería y pidió una infusión. En la mesa de al lado, dos mujeres hablaban de una compañera de trabajo. Él sacó el teléfono nuevo y lo dejó junto a la taza. No tenía ningún mensaje.
+David salió detrás de él. El sol le dio en la cara. Cerró los ojos un instante; notó el calor en la piel y no supo cuánto tiempo llevaba sin sentirlo. Fue a comprar pan. Mientras esperaba su turno, sacó el teléfono nuevo. No tenía ningún mensaje.
 
 ***
 
@@ -278,7 +278,7 @@ David lo miró. El hombre debía de tener más de sesenta años y esa bici...
 
 Los demás se echaron a reír.
 
-—Está jubilado —dijo uno—. Y lo único que hace es montar en bici.
+—Está jubilado —dijo uno—. Cobra la pensión y lo único que hace es montar en bici.
 
 —También desayuno —replicó Enrique—. Y no veo que tú faltes nunca.
 
@@ -356,13 +356,13 @@ La mujer cogió el teléfono y, después de colgar, miró a David.
 
 —Perdona. Un camión ha tenido un accidente y estamos intentando sacar adelante la entrega. Hoy tenemos un día de locos.
 
-Era una planta amplia y sencilla, sin tabiques, salvo las paredes de cristal del despacho del fondo y de la sala de reuniones. Había gente de pie junto a las mesas, mirando pantallas o hablando a la vez. Un hombre cruzó con una carpeta bajo el brazo.
+Era una planta amplia y sencilla, sin tabiques, salvo las paredes de cristal de un despacho al fondo y de la sala de reuniones. Había gente de pie junto a las mesas, mirando pantallas o hablando a la vez. Un hombre cruzó con una carpeta bajo el brazo.
 
 —¡El de Getafe no contesta! —gritó hacia el fondo.
 
 —¡Pues prueba al almacén! —le respondió alguien.
 
-Otro teléfono empezó a sonar. Una mujer descolgó mientras llamaba con la mano a un compañero, que pasó de largo sin verla. Desde la nave llegó el ruido de algo que caía, seguido de un grito.
+Otro teléfono empezó a sonar. Una mujer descolgó mientras llamaba con la mano a un compañero, que pasó de largo sin verla.
 
 —¿Se sabe algo del accidente? —preguntó alguien.
 
@@ -462,7 +462,7 @@ El lunes, Elena lo recibió en la oficina. Era delgada, menuda, de pelo castaño
 
 —Cualquier día de estos le doy un tirón de orejas y le digo que busque uno nuevo.
 
-David pensó que tenía confianza con su padrino. Antes de que pudiera preguntarle nada, un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, de pelo claro y algo despeinado, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
+Un transportista asomó por recepción pidiendo una firma y Elena lo despachó sobre la marcha. Después le enseñó las mesas de la oficina, la zona de entrada de mercancías y el programa donde registraban las entregas. Le presentó a Rafa, de pelo claro y algo despeinado, que estaba preparando unos envíos, y le indicó una mesa libre junto a la suya.
 
 —Rafa, no le asustes el primer día —dijo Elena.
 
