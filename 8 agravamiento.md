@@ -134,7 +134,7 @@ David dejó la taza sobre la mesa.
 
 —El otro día vino a dejarme una infusión y tiré el bolígrafo al suelo. Al agacharme me di con el borde de la mesa en la cabeza. Hoy con la factura, lo mismo. Ayer salí con ella a la cena de dirección (defendió a todo su equipo sin levantar la voz) y después caminamos un rato. Hasta cuando llegó su taxi me costó despedirme a tiempo. No sé, quizá me estoy volviendo más torpe de lo que pensaba.
 
-—¿Y cuando la oyes hablar o reírse con otros en la oficina te encuentras mal?
+—¿Y cuando la oyes hablar o reírse por la oficina te pone tenso?
 
 David tardó un momento en contestar.
 
