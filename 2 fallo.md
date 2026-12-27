@@ -156,7 +156,7 @@ Las cifras parecían no tener sentido. Sabía lo que significaba cada columna, p
 
 Andrés giró su portátil hacia el presidente.
 
-—Si me permites, lo tengo aquí desglosado —dijo—. El retorno sale de...
+—Si me permites, lo tengo aquí desglosado, conozco bien esta propuesta —dijo—. El retorno sale de...
 
 —No hace falta —lo cortó David.
 
@@ -278,9 +278,9 @@ David lo miró fijamente.
 
 —Es un ingeniero mediocre.
 
-—David, no estamos aquí para discutir sobre Andrés.
+—David, no estamos aquí para discutir sobre Andrés, pero es un buen ingeniero y conoce bien casi todos tus casos.
 
-—Entonces, ¿sobre qué estamos discutiendo?
+—Entonces, ¿sobre qué estamos discutiendo? Y no, no lo es, y no tiene ni idea.
 
 —Sobre ti.
 

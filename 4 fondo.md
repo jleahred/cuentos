@@ -6,7 +6,7 @@ Despidió al jardinero un lunes.
 
 —No.
 
-—Llevo seis años con usted.
+—Llevo cuatro años con usted.
 
 —Lo sé.
 
@@ -80,7 +80,7 @@ La televisión estaba encendida casi todo el tiempo. David la había llevado al 
 
 Dormía a ratos, sin saber si era de noche o de día. A veces se despertaba con hambre y pedía comida. Otras encontraba una bolsa junto a la cama y comía lo que quedaba dentro. Los vasos y los envases se fueron acumulando en la mesilla.
 
-La ropa limpia se mezclaba con la sucia en una silla y, cuando ya no cabía más, en el suelo. Las sábanas se habían soltado por una esquina. Una mañana buscó una camiseta entre las prendas que había junto a la cama, se la puso y volvió a tumbarse.
+La ropa limpia se mezclaba con la sucia en una silla y, cuando ya no hubo más espacio, en el suelo. Las sábanas se arrastraban. Una mañana buscó una camiseta entre las prendas que había junto a la cama, se la puso y volvió a tumbarse.
 
 En la cocina había platos sin lavar y bolsas de comida sobre la encimera. Algunas cartas del buzón estaban abiertas encima de la mesa, entre publicidad y un vaso vacío; otras seguían en el suelo del recibidor, donde las había dejado. Una vez tiró una bolsa de basura junto a la puerta para sacarla después. La apartó con el pie cada vez que pasó por allí.
 
@@ -125,6 +125,8 @@ Esa misma semana, ella le escribió.
 David miró por la ventana. El césped le llegaba a los tobillos. Las hojas de la piscina se habían hundido y el agua tenía un color verdoso. Escribió «Ya no queda mucho jardín» y lo borró. Después escribió «Estoy bien».
 
 Marta respondió enseguida: «No te he preguntado».
+
+Y le siguió otro mensaje: «Por favor, cuidate».
 
 Dejó el teléfono sobre la mesa. Al cabo de un rato volvió a cogerlo, pero no escribió nada más.
 
