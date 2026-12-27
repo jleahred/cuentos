@@ -108,7 +108,7 @@ Gema presentó a David y le fue diciendo los nombres. Él procuró quedarse con 
 
 —Nosotros subimos a Baqueira el veintiséis —dijo Salas—. En Navidad hay que desconectar, si no uno no llega a febrero.
 
-La mujer de Vidal preguntó si había nieve y acabaron hablando de estaciones y reservas. David escuchaba. Cuando le preguntaron por sus planes, dijo que todavía no había decidido nada.
+La mujer de Vidal preguntó si había nieve y acabaron hablando de estaciones y reservas. David escuchaba. Cuando le preguntaron si esquiaba, dijo que prefería la bicicleta.
 
 Sirvieron el primer plato. Salas dejó que el camarero se retirara y se volvió hacia Gema.
 
