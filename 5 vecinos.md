@@ -266,7 +266,7 @@ El semáforo cambió y arrancaron juntos. Al llegar a la rotonda, David tomó la
 
 —Es lo mejor para esto. ¿A qué te dedicas?
 
-—Ahora estoy en paro. Antes trabajaba en una oficina, con ordenadores.
+—Ahora estoy en paro. Antes trabajaba en una oficina, con ordenadores, números, informes...
 
 —Pues yo soy ciclista profesional.
 
@@ -324,7 +324,7 @@ David dudó.
 
 —No tengo experiencia en logística.
 
-—Allí te enseñarán.
+—Allí te pueden enseñar.
 
 Enrique le dio el nombre de la empresa y la dirección. David los anotó en el teléfono. Después vio alejarse al grupo y emprendió el camino en dirección contraria.
 
@@ -334,7 +334,7 @@ Dos días después llamó a la empresa y concertó una entrevista.
 
 ***
 
-Aquella mañana se duchó y se afeitó. Hacía tiempo que no se veía la cara sin barba. Se pasó la mano por la barbilla, recogió los pelos del lavabo y salió de casa.
+Aquella mañana se duchó y se afeitó. Hacía tiempo que no se veía la cara. Se pasó la mano por la barbilla, recogió los pelos del lavabo y salió de casa.
 
 La oficina estaba a quince minutos andando de su casa, junto a una nave con varios muelles de carga. En la fachada había un cartel con el nombre de la empresa de logística. Debajo, en letras más pequeñas, figuraba la dirección de su sede central.
 
@@ -370,7 +370,7 @@ Una mujer cruzó la oficina con una carpeta abierta.
 
 David esperó junto al mostrador. Al fondo había una puerta de cristal que daba a un despacho.
 
-La puerta se abrió. Una mujer alta y morena, con el pelo largo y espeso recogido en una coleta y sin apenas maquillaje, salió hablando por teléfono con una carpeta bajo el brazo. Escuchó unos segundos, miró el reloj y cruzó la oficina.
+La puerta se abrió. Una mujer alta y morena, hombros anchos, con el pelo largo y espeso recogido en una coleta y sin apenas maquillaje, salió hablando por teléfono con una carpeta bajo el brazo. Escuchó unos segundos, miró el reloj y cruzó la oficina.
 
 —Es Gema —le dijo la mujer de recepción, levantando un poco la voz—. ¡Gema! El de la entrevista.
 
@@ -416,10 +416,6 @@ Colgó y miró a David.
 
 —No.
 
-—¿Sabes usar Excel?
-
-—Sí.
-
 —¿Cuándo puedes empezar?
 
 —El lunes.
@@ -448,13 +444,13 @@ Se alejó con la carpeta y David regresó a recepción con la hoja en la mano. A
 
 ***
 
-El lunes, Elena lo recibió en la oficina. Era menuda, de pelo castaño largo y liso.
+El lunes, Elena lo recibió en la oficina. Era delgada, menuda, de pelo castaño largo y liso.
 
 —Tú eres David, ¿no? Soy Elena. Ven, te enseño esto antes de que empiecen a llegar los transportistas. ¿Cómo diste con nosotros?
 
 —Por Enrique, saliendo en bici. Me dijo que buscabais a alguien.
 
-—¿No me digas que te ha soltado lo del ciclista profesional? —Elena se echó a reír—. ¿Todavía va contando ese chiste?
+—Ahhh, Enrique. ¿No me digas que te ha soltado lo del ciclista profesional? —Elena se echó a reír—. ¿Todavía va contando ese chiste?
 
 —Me temo que sí.
 
@@ -500,7 +496,7 @@ David parpadeó. No había visto la segunda pestaña.
 
 —Perdona —dijo.
 
-—No pasa nada, el programa es un desastre. A mí me costó una semana entera. —Elena sonrió y cambió de pestaña—. Y Rafa todavía se equivoca de bandeja.
+—No pasa nada, el programa tiene muchos defectos. A mí me costó una semana entera. —Elena sonrió y cambió de pestaña—. Y Rafa todavía se equivoca de bandeja.
 
 —Yo no me equivoco —dijo Rafa desde su mesa—. Las pongo donde quiero.
 
