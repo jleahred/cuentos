@@ -14,7 +14,7 @@ Estaba de pie junto a su mesa, con una carpeta bajo el brazo.
 
 Se fue. David la siguió con la mirada hasta la puerta del despacho. Luego volvió a la pantalla.
 
-La miraba a menudo, siempre vigilando que nadie se diera cuenta. No todo el tiempo; lo justo para que pareciera que miraba el ordenador. Gema hablaba por teléfono, discutía con un transportista, se reía con Elena. A David le parecía que se reía de otra manera cuando estaba con Elena. No sabía qué hacer con eso.
+La miraba a menudo, siempre vigilando que nadie se diera cuenta. No todo el tiempo; lo justo para que pareciera que miraba el ordenador. Gema hablaba por teléfono, discutía con un transportista, se reía con Elena. A David le parecía que se reía de otra manera cuando estaba con Elena, y no entendía por qué se estaba fijando en eso.
 
 Un día estaba siguiendo a Gema con la mirada cuando, al girar la cabeza, se topó con Elena. Estaba a su lado, con una carpeta en la mano, y lo miraba como si acabara de ver un unicornio.
 
