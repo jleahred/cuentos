@@ -140,7 +140,7 @@ Poco después entró una mujer menuda y ágil, de pelo gris algo ahuecado, con u
 
 —¿Tiene cita?
 
-—No. Me temo que he venido sin avisar. Soy Beatriz Montes, de Valnera.
+—No. Me temo que he venido sin avisar. Soy Berta Montes, de Valnera.
 
 La recepcionista apuntó el nombre. No le sonaba la empresa.
 
@@ -148,7 +148,7 @@ La recepcionista apuntó el nombre. No le sonaba la empresa.
 
 —Muchas gracias.
 
-Beatriz se sentó junto al cliente. Desde allí se veía una parte de la oficina. Rafa caminaba detrás de Elena con un bolígrafo en la mano.
+Berta se sentó junto al cliente. Desde allí se veía una parte de la oficina. Rafa caminaba detrás de Elena con un bolígrafo en la mano.
 
 —Estaba en mi mesa —decía.
 
@@ -162,7 +162,7 @@ Elena abrió un cajón, sacó otro bolígrafo y se lo tendió. Rafa lo examinó.
 
 —Ya lo sé. El tuyo escribe.
 
-Beatriz sonrió. El cliente siguió su mirada.
+Berta sonrió. El cliente siguió su mirada.
 
 —Siempre están así —dijo—. A mí me gusta venir. Una vez le pregunté a Gema cómo lo conseguía.
 
@@ -214,7 +214,7 @@ Gema leyó el nombre y levantó la vista.
 
 —Son los que han comprado la empresa.
 
-La recepcionista miró a Beatriz, que seguía sentada hojeando una revista vieja. La mujer levantó la mano.
+La recepcionista miró a Berta, que seguía sentada hojeando una revista vieja. La mujer levantó la mano.
 
 —Puedo volver otro día, si les viene mal.
 
@@ -232,7 +232,7 @@ Gema entró un minuto después con el portátil y una memoria USB.
 
 Gema conectó el portátil y dejó la memoria junto a él.
 
-—Precisamente he venido por algunos detalles —dijo Beatriz—. ¿Le importa si nos tuteamos? Me paso el día pidiendo que me llamen Beatriz.
+—Precisamente he venido por algunos detalles —dijo Berta—. ¿Le importa si nos tuteamos? Me paso el día pidiendo que me llamen Berta.
 
 —Claro. Yo soy Gema.
 
@@ -244,11 +244,11 @@ Gema se sentó frente a ella.
 
 —De ti, demasiado. De tus superiores, no tanto.
 
-Beatriz abrió la carpeta. Dentro llevaba unas hojas con anotaciones a lápiz.
+Berta abrió la carpeta. Dentro llevaba unas hojas con anotaciones a lápiz.
 
 —La empresa en conjunto no iba tan bien como parecía. Dos sedes sostenían buena parte de los resultados, y algunos movimientos entre partidas ayudaban a que el informe general tuviera mejor aspecto. Mis ingenieros están revisando cuáles eran ajustes justificados y cuáles no.
 
-Gema miró las hojas, pero Beatriz no se las acercó.
+Gema miró las hojas, pero Berta no se las acercó.
 
 —Salas y Vidal estaban muy satisfechos con las cifras —continuó—. Durante la venta insistieron mucho en ellas. También nos recomendaron reducir plantilla.
 
@@ -270,7 +270,7 @@ Hubo un silencio largo.
 
 —¿Cuándo? —preguntó Gema—. Si hay que recortar, empieza por mí. Sin ellos esto no funciona.
 
-Beatriz dejó pasar unos segundos antes de cerrar la carpeta.
+Berta dejó pasar unos segundos antes de cerrar la carpeta.
 
 —Ah, no te lo he dicho. Los despidos ya se han ejecutado. Esta mañana.
 
@@ -282,13 +282,13 @@ Gema levantó la vista de golpe.
 
 —¿Qué?
 
-—Salas nos entregó un informe para justificar el recorte aquí —explicó Beatriz—. Aquel viernes yo estaba en su despacho cerrando datos de la compra cuando le avisaron de que habíais salvado las entregas de Getafe. Quiso presumir delante de mí de cómo fichaba talento, puso el manos libres y llamó a tu administrativo para ofrecerle tu puesto. El chico le dijo que se fuera al infierno y le colgó.
+—Salas nos entregó un informe para justificar el recorte aquí —explicó Berta—. Aquel viernes yo estaba en su despacho cerrando datos de la compra cuando le avisaron de que habíais salvado las entregas de Getafe. Quiso presumir delante de mí de cómo fichaba talento, puso el manos libres y llamó a tu administrativo para ofrecerle tu puesto. El chico le dijo que se fuera al infierno y le colgó.
 
 Gema abrió los ojos.
 
 —¿Delante de ti?
 
-—Delante de mí. El lunes pidió su cabeza por indisciplinado. —Beatriz esbozó una sonrisa breve—. Además, a ese administrativo tuyo, ya lo tenía calado, me crucé con él en una cena de Navidad, un par de sillas más allá de Vidal. Alguien peleaba por su gente mientras otros miraban la hora.
+—Delante de mí. El lunes pidió su cabeza por indisciplinado. —Berta esbozó una sonrisa breve—. Además, a ese administrativo tuyo, ya lo tenía calado, me crucé con él en una cena de Navidad, un par de sillas más allá de Vidal. Alguien peleaba por su gente mientras otros miraban la hora.
 
 Gema soltó el aire de golpe y se le escapó una risa nerviosa.
 
@@ -302,13 +302,13 @@ Gema soltó el aire de golpe y se le escapó una risa nerviosa.
 
 —Yo intenté que tuvieran lo que necesitaban.
 
-Beatriz recogió la carpeta.
+Berta recogió la carpeta.
 
 —He visto una máquina de café al entrar. ¿Te importa si vamos? El médico dice que me levante de vez en cuando, y estas sillas deben de haberse diseñado para que uno le haga caso.
 
 ***
 
-Gema puso un vaso bajo la máquina y pulsó el botón. Beatriz esperaba a su lado con otro vaso vacío.
+Gema puso un vaso bajo la máquina y pulsó el botón. Berta esperaba a su lado con otro vaso vacío.
 
 —Mis ingenieros me trajeron los informes y me explicaron las cifras. Pero había algo que no me cuadraba. Les dije: «Aquí hay algo raro. Seguid buscando».
 
@@ -332,19 +332,19 @@ Gema sonrió.
 
 —Que sí, que había entendido bien.
 
-Rafa apareció con su taza. Saludó a Beatriz y se colocó detrás de ellas.
+Rafa apareció con su taza. Saludó a Berta y se colocó detrás de ellas.
 
 —Gema, ¿qué tal con el ogro de la empresa que nos ha comprado?
 
-Gema abrió mucho los ojos e intentó señalar a Beatriz con disimulo. Beatriz se volvió hacia ella justo a tiempo de sorprenderla con la mano levantada. Sonrió y después miró a Rafa.
+Gema abrió mucho los ojos e intentó señalar a Berta con disimulo. Berta se volvió hacia ella justo a tiempo de sorprenderla con la mano levantada. Sonrió y después miró a Rafa.
 
-—Todavía no lo sabemos —dijo—. Soy Beatriz Montes, puedes llamarme ogro.
+—Todavía no lo sabemos —dijo—. Soy Berta Montes, puedes llamarme ogro.
 
 Rafa miró a Gema y luego su taza.
 
 —Creo que voy a buscar un agujero donde meterme.
 
-—Si encuentras uno grande, avísame —dijo Beatriz—. Esta mañana no he tenido tiempo de peinarme.
+—Si encuentras uno grande, avísame —dijo Berta—. Esta mañana no he tenido tiempo de peinarme.
 
 Rafa se pasó una mano por el pelo y se marchó con la taza vacía.
 
@@ -356,13 +356,13 @@ Gema esperó a que doblara la esquina.
 
 —Puedo preguntarle a Elena. Seguro que ha tomado notas.
 
-Beatriz sonrió y cogió el segundo café.
+Berta sonrió y cogió el segundo café.
 
 —En tu presentación las previsiones estaban redondeadas. La mayoría de los informes que me pasan traen decimales hasta llenar todo el espacio disponible.
 
 —Manías de mi tío. Dice que poner tantos decimales solo sirve para disimular que no sabemos tanto.
 
-Beatriz probó el café y asintió.
+Berta probó el café y asintió.
 
 —Tiene buen criterio tu tío. —Sujetó el vaso un momento—. Durante un tiempo habrá un vacío arriba y quiero que esta zona dependa directamente de mí, sin nadie que os cambie la manera de trabajar.
 
@@ -378,7 +378,7 @@ Gema sonrió, todavía con el pulso rápido.
 
 Gema cogió el vaso otra vez. Esta vez pudo beber.
 
-—El equipo funciona y los clientes también. Quería ver por qué en persona. —Beatriz apoyó la carpeta en el brazo—. Pero no todo son buenas noticias, querida. Nos conocemos desde hace poco y todavía no tenemos mucha confianza, pero tengo que pedirte ayuda.
+—El equipo funciona y los clientes también. Quería ver por qué en persona. —Berta apoyó la carpeta en el brazo—. Pero no todo son buenas noticias, querida. Nos conocemos desde hace poco y todavía no tenemos mucha confianza, pero tengo que pedirte ayuda.
 
 —Tú dirás.
 
@@ -392,7 +392,7 @@ Gema dejó el vaso junto a la máquina.
 
 —¿En otras empresas también?
 
-—Ya te he dicho que no todo eran buenas noticias. —Beatriz sonrió—. Por supuesto, tendrás un nuevo cargo, un nuevo sueldo y formarás tu propio equipo. Pero dime qué necesitas. Y qué quieres tú, Gema. No hace falta que me contestes hoy.
+—Ya te he dicho que no todo eran buenas noticias. —Berta sonrió—. Por supuesto, tendrás un nuevo cargo, un nuevo sueldo y formarás tu propio equipo. Y un consejo: móntate un pequeño grupo de ingenieros, tu guardia pretoriana. Si les marcas el rumbo hacen maravillas; solos se pierden entre modelos y decimales. Lo difícil no es encontrar gente lista, sino a alguien que sepa señalarles el camino. Pero dime qué necesitas. Y qué quieres tú, Gema. No hace falta que me contestes hoy.
 
 David salió del pasillo con una carpeta en la mano. Al verlas, se acercó a Gema, le dio un beso y dejó la carpeta junto a su café.
 
@@ -402,11 +402,11 @@ David salió del pasillo con una carpeta en la mano. Al verlas, se acercó a Gem
 
 —Dice que es el mismo de ayer, que todavía no lo he arreglado.
 
-Beatriz los miró. David se volvió hacia ella y se detuvo un segundo.
+Berta los miró. David se volvió hacia ella y se detuvo un segundo.
 
 —Te vi en la cena de Navidad —dijo—. Estabas cerca de Vidal.
 
-—Alguien tenía que escuchar —dijo Beatriz—. Soy Beatriz Montes.
+—Alguien tenía que escuchar —dijo Berta—. Soy Berta Montes.
 
 —David.
 
@@ -418,7 +418,7 @@ David le tendió la mano.
 
 —Igualmente.
 
-Beatriz dejó el vaso vacío junto a la máquina y recogió su carpeta. Miró a David de arriba abajo y luego a Gema.
+Berta dejó el vaso vacío junto a la máquina y recogió su carpeta. Miró a David de arriba abajo y luego a Gema.
 
 —Por cierto, ya tengo el primer cotilleo —dijo, bajando un poco la voz—. Y es bastante guapo. Ándate con ojo, que a mí todavía me queda cuerda.
 
@@ -430,4 +430,4 @@ Se despidió de Gema y dio unos pasos hacia la salida. Antes de llegar a la puer
 
 —Ah, por cierto, David… —Hizo una pausa—. Vete al infierno.
 
-David se quedó mirándola. Beatriz salió riéndose.
+David se quedó mirándola. Berta salió riéndose.

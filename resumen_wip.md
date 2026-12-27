@@ -62,13 +62,13 @@ Luis, vecino del piso de abajo, ofrece ayuda a David desde su llegada y le arreg
 
 Carlos organiza las salidas en Getafe. Pilar conoce los detalles prácticos de la nave y corrige tanto las rutas como los errores del programa de David. Ambos, junto con los conductores, aportan conocimientos imprescindibles para cumplir el objetivo. Gema advierte además que Carlos necesita salir a su hora por unas pruebas médicas de su mujer, aunque él no lo haya pedido.
 
-### Doctora Ferrer, Salas, Vidal y Beatriz
+### Doctora Ferrer, Salas, Vidal y Berta
 
 La doctora Ferrer escucha a David, revisa las pruebas, confirma la fístula mediante una angiografía y le explica el tratamiento y sus riesgos. Dirige la intervención y sigue su recuperación.
 
 Salas, director general, y Vidal, responsable financiero, representan una dirección centrada en las cifras y en apretar a la plantilla. Salas amenaza con recortes, plantea un objetivo condicionado por los problemas de Getafe y después ofrece a David un puesto por encima de Gema. David lo rechaza.
 
-Beatriz Montes, de Valnera, asiste discretamente a la cena de Navidad y más tarde aparece como responsable de la empresa compradora. Investiga las cuentas, reconoce el valor del equipo de Gema y despide a Salas y Vidal. Tiene humor, escucha a clientes y empleados y pregunta a Gema qué quiere para su futuro. Estaba presente cuando Salas llamó a David y retoma en broma su «vete al infierno».
+Berta Montes, de Valnera, asiste discretamente a la cena de Navidad y más tarde aparece como responsable de la empresa compradora. Investiga las cuentas, reconoce el valor del equipo de Gema y despide a Salas y Vidal. Tiene humor, escucha a clientes y empleados y pregunta a Gema qué quiere para su futuro. Estaba presente cuando Salas llamó a David y retoma en broma su «vete al infierno».
 
 ## Resumen por capítulos
 
@@ -104,7 +104,7 @@ Elena descubre un error en una presentación importante para Gema y, muy angusti
 
 ### 7. Cena
 
-Elena se da cuenta de que a David le gusta Gema y organiza que la acompañe a la cena de Navidad de la dirección. En la mesa, David se mueve con soltura y rebate algunas afirmaciones de Salas. Gema, por su parte, defiende al equipo y consigue implicar al concejal en un problema de acceso al polígono. Una mujer que escucha en silencio, más tarde identificada como Beatriz, está presente.
+Elena se da cuenta de que a David le gusta Gema y organiza que la acompañe a la cena de Navidad de la dirección. En la mesa, David se mueve con soltura y rebate algunas afirmaciones de Salas. Gema, por su parte, defiende al equipo y consigue implicar al concejal en un problema de acceso al polígono. Una mujer que escucha en silencio, más tarde identificada como Berta, está presente.
 
 Después pasean y hablan de la presentación, de cómo Gema contrató a David y de la capacidad de Elena para saber a quién pedir ayuda. Gema le agradece su compañía y lo abraza antes de coger un taxi. La cena establece un contraste con la del primer capítulo y permite ver las capacidades de ambos.
 
@@ -136,7 +136,7 @@ Durante la espera, Gema busca información sobre el pasado de David y reconoce s
 
 Durante la recuperación, David y Gema retoman la conversación sobre su pasado y sobre lo que él ocultó. Ella comparte la historia de sus padres y de quienes la criaron. En una salida juntos se besan y comienzan su relación. David regresa al trabajo, aunque todavía se cansa y su recuperación es gradual.
 
-La venta de la empresa a Valnera, que llevaba semanas paralizando decisiones de la matriz, se hace oficial. Beatriz Montes visita la oficina, explica que auditan las cuentas y revela que Salas y Vidal habían pedido despedir a Gema y David; ella ha despedido a ambos directivos. Estaba en la cena de Navidad y también en el despacho de Salas cuando este puso el manos libres y David lo mandó al infierno. Valora los resultados y la cohesión del equipo, deja la zona bajo su dependencia directa y pide a Gema que piense qué quiere para su futuro. David sigue puliendo el programa de rutas y Pilar continúa señalándole errores.
+La venta de la empresa a Valnera, que llevaba semanas paralizando decisiones de la matriz, se hace oficial. Berta Montes visita la oficina, explica que auditan las cuentas y revela que Salas y Vidal habían pedido despedir a Gema y David; ella ha despedido a ambos directivos. Estaba en la cena de Navidad y también en el despacho de Salas cuando este puso el manos libres y David lo mandó al infierno. Valora los resultados y la cohesión del equipo, deja la zona bajo su dependencia directa y pide a Gema que piense qué quiere para su futuro. David sigue puliendo el programa de rutas y Pilar continúa señalándole errores.
 
 ### 13. Comienzo
 

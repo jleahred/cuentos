@@ -106,7 +106,7 @@ El camarero sirvió el vino y siguió alrededor de la mesa. Gema se inclinó hac
 
 ***
 
-Al otro lado de la mesa estaban Salas, el director general, y su mujer. Vidal, el de finanzas, había venido con la suya, y el concejal Romero estaba sentado junto a su esposa. Un par de sitios más allá había una mujer menuda de unos sesenta años, de pelo gris, que escuchaba con el vaso de agua delante.
+Al otro lado de la mesa estaban Salas, el director general, y su mujer. Vidal, el de finanzas, había venido con la suya, y el concejal Romero estaba sentado junto a su esposa. Un par de sitios más allá había una mujer menuda de unos sesenta y cinco años, de pelo gris, que escuchaba con el vaso de agua delante.
 
 Gema presentó a David y le fue diciendo los nombres. Él procuró quedarse con alguno.
 

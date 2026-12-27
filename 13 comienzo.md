@@ -74,7 +74,7 @@ Rafa lo abrió. En la primera página estaba escrito el nombre de David, con una
 
 Gema pasó por allí con una carpeta y se detuvo junto a la mesa.
 
-—¿Has pensado lo de Beatriz? —le preguntó David.
+—¿Has pensado lo de Berta? —le preguntó David.
 
 —Un poco.
 
@@ -114,7 +114,7 @@ Luego cogió el móvil, buscó el número antiguo de Marta entre sus notas y le 
 
 ***
 
-Un par de noches después, Gema seguía pensando en la visita de Beatriz.
+Un par de noches después, Gema seguía pensando en la visita de Berta.
 
 —Nadie me había preguntado nunca qué quería yo —dijo—. Al menos, no de esa manera.
 
@@ -142,7 +142,7 @@ Estaban cenando en casa de David. Él había preparado una ensalada y había cor
 
 David sonrió.
 
-—¿Y crees que Beatriz aceptará?
+—¿Y crees que Berta aceptará?
 
 —Ella me ha dicho que pida.
 

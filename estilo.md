@@ -27,7 +27,7 @@ Referencia breve para mantener la voz de la novela al escribir o revisar capítu
 - **Gema:** cercana, rápida, práctica y divertida. Dirige sin grandilocuencia; se le nota el cansancio y el miedo en detalles pequeños.
 - **Enrique:** observador, burlón, económico al hablar. Nunca da sermones largos: lanza una pregunta o una imagen y deja que el otro piense.
 - **Rafa y Elena:** humor cotidiano, complicidad y conocimiento práctico de la oficina; contrapeso ligero sin caer en caricatura.
-- **Beatriz:** seca, aguda y curiosa. Ve más de lo que aparenta y pregunta en vez de juzgar.
+- **Berta:** seca, aguda y curiosa. Ve más de lo que aparenta y pregunta en vez de juzgar.
 
 ## Recordatorios de continuidad
 
