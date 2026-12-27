@@ -106,7 +106,7 @@ Ella le apretó la mano.
 
 Gema miró las manos de los dos.
 
-—También les mentí cuando me preguntaban cómo estaba —añadió David.
+—También te mentí cuando me preguntabas cómo estaba —añadió David.
 
 —Sí. Esa parte no me gusta nada.
 

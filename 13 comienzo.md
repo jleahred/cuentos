@@ -132,7 +132,7 @@ Estaban cenando en casa de David. Él había preparado una ensalada y había cor
 
 —Eso es más trabajo.
 
-—Y más sueldo. Además, tengo un arma secreta: conozco a un genio de los ordenadores que nos ayudará a automatizar y mejorar los procedimientos. Seguramente terminemos incluso con menos trabajo.
+—Y más sueldo. Además, tengo un arma secreta: conozco a un genio de los ordenadores que nos ayudará a automatizar la mitad de este jaleo. Seguramente terminemos incluso con menos trabajo.
 
 —¿Cómo lo vas a convencer?
 
@@ -140,9 +140,9 @@ Estaban cenando en casa de David. Él había preparado una ensalada y había cor
 
 David sonrió.
 
-—¿Y con Beatriz?
+—¿Y crees que Beatriz aceptará?
 
-—Con ella ya he hablado.
+—Ella me ha dicho que pida.
 
 David apartó los platos y Gema le ayudó a recoger. Al dejar la tabla en la cocina, ella se quedó apoyada en la encimera.
 

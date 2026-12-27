@@ -18,9 +18,11 @@ Gema le dio un sorbo a la infusión.
 
 —Pensando que con eso ya hemos terminado de hablar.
 
-—Un amigo de la bici fue quien me mandó a Ferrer —dijo David.
+David giró la taza entre las manos.
 
-—Pues habrá que invitarlo también a cenar.
+—Hay más cosas que no te he contado. Un amigo de la bici fue quien me mandó a Ferrer.
+
+—Pues habrá que invitarlo a cenar.
 
 —Le gustará. Sobre todo si elige él el restaurante.
 
