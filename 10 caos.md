@@ -218,7 +218,7 @@ Esa tarde lo llamó Gema. Tenía la voz más ligera que al principio de la seman
 
 —Todavía queda lo más feo de la zona sur —contestó él, mirando la pantalla.
 
-—Ya, pero ahora tiene forma. —Hizo una pausa breve—. Oye, eran unas horas y llevas tres días metido ahí. Deberías volver y dejar que sigan ellos. Carlos ya controla el programa.
+—Ya, pero ahora tiene forma. Carlos me ha preguntado de dónde te he sacado; dice que Pilar ya no quiere ni abrir el programa viejo. —Hizo una pausa breve—. Oye, eran unas horas y llevas tres días metido ahí. Deberías volver y dejar que sigan ellos. Él ya controla el tuyo.
 
 —Todavía hay que ajustarlo cada noche. Cuando terminemos el viernes, paro.
 
