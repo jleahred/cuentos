@@ -190,7 +190,7 @@ Gema salió del despacho.
 
 —¿Te han dicho algo?
 
-—Tengo que esperar unos resultados.
+—Me han dado unos papeles. Tengo que leerlos con calma.
 
 Gema lo miró un momento.
 
@@ -318,7 +318,7 @@ David se quedó en la esquina. Quería ir detrás de ella. Todavía podía alcan
 
 Metió la mano en el bolsillo y encontró la servilleta con chocolate. En el otro llevaba los papeles del hospital.
 
-Podía morirse. Podía necesitar que alguien lo ayudara a vestirse, a comer, a salir de casa. ¿Cómo iba a pedirle a Gema que empezara algo en un momento así? Tenía buenas razones para haberla apartado.
+Podía morirse. Podía necesitar que alguien lo ayudara a vestirse, a comer, a salir de casa. ¿Cómo iba a pedirle a Gema que empezara algo en un momento así? Tenía buenas razones para haberla apartado, eso se repetía.
 
 Y podía salir bien. Podía volver a tener la cabeza de antes.
 

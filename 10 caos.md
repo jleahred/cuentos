@@ -36,7 +36,7 @@ David volvió a la primera página.
 
 —¿Cuándo te lo dijeron?
 
-—Ayer, al final del día. Llevo desde entonces haciendo cuentas.
+—Esta mañana, a primera hora. Llevo desde entonces haciendo cuentas.
 
 David acercó una silla. Gema giró el portátil hacia él y abrió una hoja de cálculo. Le enseñó los pedidos pendientes, los vehículos disponibles y las horas de carga.
 
@@ -270,7 +270,7 @@ David miró el vaso de agua que tenía junto al teclado. No recordaba cuándo lo
 
 —Quedan cosas.
 
-—Mañana también quedarán.
+—Te esperarán hasta mañana.
 
 Se despidieron. David revisó una vez más las entregas del polígono. Encontró una restricción que había anotado Pilar y cambió el orden de dos paradas. Cuando terminó, apoyó la cabeza sobre los brazos. El soplo seguía ahí. No sabía si se había dormido cuando el teléfono volvió a vibrar: Pilar había conseguido contactar con el último conductor.
 
@@ -410,7 +410,7 @@ Gema apretó sus dedos.
 
 —Ya me lo contarás —dijo ella.
 
-—Tengo miedo —tuvo que detenerse para respirar—. Quizá yo cambie. Quizá no quieras volver a verme... o quizá no debas. Pero cuando estás cerca no me importa nada. Quería estar contigo, no podía esperar.
+—Tengo miedo —tuvo que detenerse para respirar—. Quizá yo cambie. Quizá no quieras volver a verme... o quizá no debas. Pero cuando estoy contigo no me importa nada. Quería volver a verte, no podía esperar.
 
 Gema le apartó el pelo de la frente y se quedó mirándolo un segundo. Después se inclinó y apoyó la frente junto a la suya, sin soltarle la mano.
 

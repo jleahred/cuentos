@@ -80,7 +80,7 @@ David asintió.
 
 —Eso no te tocaba decidirlo a ti.
 
-—Ya lo sé. —Se quedó mirando el bolígrafo—. También tenía miedo.
+—Es posible, pero no te podía meter en esto. —Se quedó mirando el bolígrafo—. También tenía miedo.
 
 Gema esperó.
 
@@ -96,7 +96,7 @@ Gema asintió despacio. Él siguió mirando sus manos.
 
 Gema se quedó callada un segundo y le acarició los dedos con el pulgar. David quiso decirle que ahora era distinto, pero no estaba seguro de qué parte de él había cambiado y cuál había dejado de funcionar.
 
-—Es extraño. No quiero morir ni quedarme mal, pero lo que más me asusta es arrastrarte a eso. O volver a ser el de antes y perderte.
+—Es extraño. No quiero morir ni quedarme mal, pero lo que más me asusta es arrastrarte a eso. O perderte, quizá si vuelvo a ser el de antes...
 
 Ella le apretó la mano.
 
@@ -306,7 +306,7 @@ David se rio. Tuvo que parar porque le dolía.
 
 Al darle el alta, la doctora le explicó qué cuidados necesitaba y cuándo volvería a verlo. Gema lo acompañó a casa. Subió la bolsa, dejó las medicinas sobre la mesa y leyó con él las indicaciones. Se quedó aquella noche en el sofá y al día siguiente trabajó desde el piso. Después volvió a su casa, pero pasó a verlo cada día.
 
-El tercer día, cuando Gema estaba en la oficina y David se quedó sin fruta ni pan, miró la lista de contactos y bajó un dedo hasta el piso de abajo. Llamó a Luis. A los diez minutos apareció con dos bolsas, Dani detrás sujetando la barra de pan partida por la mitad, y se quedó veinte minutos arreglando una persiana que ni siquiera estaba rota.
+El tercer día, cuando Gema estaba en la oficina y David se quedó sin fruta ni pan, abrió la agenda y llamó a Luis. A los diez minutos apareció con dos bolsas, Dani detrás sujetando la barra de pan partida por la mitad, y se quedó veinte minutos arreglando una persiana que ni siquiera estaba rota.
 
 Una tarde Gema estaba preparando una infusión y tardó en encontrar las tazas. David estuvo a punto de levantarse para enseñarle dónde estaban, pero ella abrió el armario correcto.
 

@@ -72,7 +72,7 @@ Ninguno se levantó. Un niño pasó por delante arrastrando un patinete y volvi�
 
 —Ahora sí —dijo ella.
 
-David recogió los vasos. Caminaron hasta el portal y se quedaron hablando junto a la puerta. Cuando Gema le dijo que subiera a descansar, discutieron sobre si él estaba ya para subir las escaleras sin parar en el segundo. David la besó antes de que pudiera mandárselo otra vez. Ella le devolvió el beso.
+David recogió los vasos. Caminaron hasta el portal y se quedaron hablando junto a la puerta. Cuando Gema le dijo que subiera a descansar, discutieron sobre si él estaba ya para subir las escaleras sin parar en el segundo. David la besó antes de que pudiera insistir. Ella le devolvió el beso.
 
 —La primera queda pagada —dijo él.
 
@@ -112,7 +112,7 @@ Mientras él batía los huevos, ella empezó a contarle lo que había pasado en 
 
 David puso la sartén al fuego. Gema terminó de contarle lo de Getafe y se quedó sentada junto a él, apoyada en la encimera. Después de cenar buscaron una tapa para guardar lo que había sobrado. Probaron tres antes de encontrar una que cerrara.
 
-Se sentaron en el sofá. Gema siguió contándole algo del trabajo, pero poco a poco fue dejando de hablar. Se tumbó de lado, con la cabeza sobre los muslos de David. Él le apartó el pelo de la cara y ella le cogió la mano, dejándosela junto a la mejilla.
+Se sentaron en el sofá. Gema siguió contándole algo del trabajo, pero poco a poco fue dejando de hablar. Se recostó contra él, con la cabeza apoyada en su pecho. Él le apartó el pelo de la cara y ella le cogió la mano, dejándosela junto a la mejilla.
 
 Al cabo de un rato, David pensó en preguntarle si quería acostarse. Estaba dormida. Dejó la pregunta para después y siguió acariciándole despacio la espalda.
 
@@ -226,7 +226,7 @@ Gema entró un minuto después con el portátil y una memoria USB.
 
 —Perdone. Estaba cogiendo la presentación de los resultados.
 
-—No se preocupe. Ya he visto los informes. Tengo un equipo de ingenieros al que le encanta masticar números y buscar patrones; son buenísimos y yo les tengo un cariño enorme. Solo les marco hacia dónde mirar y procuro cuidarlos bien. Son tan listos para las cifras... y tan tontos para las cosas de la vida.
+—No se preocupe. Ya he visto los informes. Tengo un equipo de ingenieros al que le encanta masticar números y buscar patrones; son buenísimos y yo les tengo un cariño enorme. Solo les marco hacia dónde mirar y procuro cuidarlos bien. Son tan listos para las cifras... y tan torpes para las cosas de la vida.
 
 —Por si necesita consultar algún detalle.
 
@@ -364,7 +364,7 @@ Berta sonrió y cogió el segundo café.
 
 Berta probó el café y asintió.
 
-—Tiene buen criterio tu tío. —Sujetó el vaso un momento—. Durante un tiempo habrá un vacío arriba y quiero que esta zona dependa directamente de mí, sin nadie que os cambie la manera de trabajar.
+—Me cae bien tu tío. —Sujetó el vaso un momento—. Durante un tiempo habrá un vacío arriba y quiero que esta zona dependa directamente de mí, sin nadie que os cambie la manera de trabajar.
 
 —Entonces eres mi nueva jefa.
 
