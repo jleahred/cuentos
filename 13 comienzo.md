@@ -1,6 +1,6 @@
 ### 13. Comienzo
 
-Elena llevaba un rato mirando la pantalla cuando David se acercó a su mesa.
+Elena llevaba un rato mirando la pantalla con el ceño fruncido, pendiente del reloj, cuando David se acercó a su mesa.
 
 —¿Qué pasa?
 
@@ -22,15 +22,23 @@ Elena abrió otro archivo. Allí estaban los tres, registrados dos veces.
 
 Elena corrigió las entradas y comprobó el total. Esta vez cuadraba. David se quedó mirando la pantalla un momento. Hacía meses que no podía retener una columna entera de cifras mientras buscaba combinaciones en ella. No había tenido que esforzarse: los números habían encajado solos.
 
-—Gracias —dijo Elena, mirando el reloj—. Me acabas de salvar la cena con mi chico.
+—Gracias —dijo Elena, soltando el aire—. Me acabas de salvar la cena con mi chico.
 
 —De nada.
 
-—Puedes quedarte ahí mientras termino. Solo por si acaso, no te confundas —dijo sonriendo.
+Elena apagó el ordenador y cogió sus cosas. David se asomó al despacho de Gema.
+
+—¿Te queda mucho?
+
+—Un par de correos. Quédate si quieres, por si necesito ayuda.
+
+—¿Con dos correos?
+
+—Nunca se sabe. Siempre viene bien tener un genio al lado, por si acaso —dijo ella sin apartar la vista de la pantalla—. No te confundas.
 
 David arrastró una silla y se sentó a su lado.
 
-—Me quedo un rato, pero solo por si acaso.
+—Vale, me quedo. Pero solo por si acaso.
 
 ***
 
@@ -83,12 +91,6 @@ Gema pasó por allí con una carpeta, se detuvo junto a la mesa y miró el cómi
 —Todavía no lo he leído —dijo David.
 
 —Se nota. Está como nuevo.
-
-Elena levantó la vista de su pantalla.
-
-—David, ¿te acuerdas del transportista que llamaste el martes? Necesito el teléfono.
-
-Él lo dijo sin consultar la agenda. Elena lo apuntó y llamó. David volvió a mirar la portada del cómic. Recordaba el número completo, la conversación que había tenido con el transportista y la matrícula de la furgoneta que había venido aquella mañana. También recordaba cuánto tiempo había deseado volver a poder hacerlo.
 
 ***
 
