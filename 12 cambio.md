@@ -88,7 +88,7 @@ Gema llevaba toda la mañana atendiendo llamadas. La última había sido de Carl
 
 A las doce llegó un cliente que preguntó por ella. La recepcionista le dijo que tendría que esperar unos minutos.
 
-Poco después entró una mujer menuda y ágil, de pelo blanco algo ahuecado, con un abrigo claro y una carpeta bajo el brazo. No tenía un solo retoque en la cara: cada arruga le acompañaba el gesto y le daba una seguridad que imponía sin esfuerzo.
+Poco después entró una mujer menuda y ágil, de pelo blanco algo ahuecado, con un abrigo claro y una carpeta bajo el brazo. Cada arruga en su rostro le acompañaba el gesto y le daba una seguridad que imponía sin esfuerzo.
 
 —Buenos días. ¿Podría ver a Gema?
 
@@ -142,7 +142,7 @@ Gema salió del despacho y saludó al hombre.
 
 —No quería robarte tiempo. Solo venía a traerte esto y a darte las gracias por lo del jueves.
 
-Le entregó el sobre. Gema miró dentro y sacó una caja de pastas.
+Le entregó el sobre. Gema miró dentro y sacó una caja con galletas caseras.
 
 —Te tendría que haber cobrado el doble.
 
@@ -178,9 +178,9 @@ La recepcionista miró a Beatriz, que seguía sentada hojeando una revista vieja
 
 Gema entró un minuto después con el portátil y una memoria USB.
 
-—Perdone. Estaba preparando la presentación de los resultados.
+—Perdone. Estaba cogiendo la presentación de los resultados.
 
-—No se preocupe. Ya he visto los informes. Tengo un equipo de ingenieros al que le encanta masticar números y buscar patrones; son buenísimos y yo les tengo un cariño enorme. Solo les marco hacia dónde mirar y procuro cuidarlos bien. Son tan listos para las cifras... y tan tontos para lo que de verdad importa.
+—No se preocupe. Ya he visto los informes. Tengo un equipo de ingenieros al que le encanta masticar números y buscar patrones; son buenísimos y yo les tengo un cariño enorme. Solo les marco hacia dónde mirar y procuro cuidarlos bien. Son tan listos para las cifras... y tan tontos para las cosas de la vida.
 
 —Por si necesita consultar algún detalle.
 
@@ -216,7 +216,7 @@ Gema se quedó quieta. Notó un frío rápido en el estómago. Pensó en David, 
 
 —¿Por mí? —preguntó, procurando que no le temblara la voz.
 
-—Decían que eras muy blandita con la gente. Que no apretabas lo suficiente. Y de David dijeron que era indisciplinado.
+—Decían que eras muy blandita con la gente. Que no apretabas lo suficiente. Y de David dijeron que era indisciplinado. Y luego... que habían demostrado que con una plantilla menor podían procesar los mismos pedidos... bla, bla, bla...
 
 Gema miró la carpeta abierta sobre la mesa. Empezó a pensar cómo se lo diría a su equipo.
 
@@ -226,11 +226,11 @@ Hubo un silencio largo.
 
 Beatriz dejó pasar unos segundos antes de cerrar la carpeta.
 
-—Ah, no te lo he dicho. Los despidos ya se han hecho. Esta mañana.
+—Ah, no te lo he dicho. Los despidos ya se han ejecutado. Esta mañana.
 
-—¿Cómo? ¿Eso significa que...?
+—¿Cómo? ¿Eso significa que...? ¿Quién? ¿Nadie me ha dicho nada? ¿Cómo?
 
-—A Salas y a Vidal.
+—Quizá Salas y Vidal no tuvieran muchas ganas de charlar.
 
 Gema levantó la vista de golpe.
 
@@ -242,9 +242,9 @@ Gema abrió los ojos.
 
 —¿Delante de ti?
 
-—Delante de mí. El lunes pidió su cabeza por indisciplinado. —Beatriz esbozó una sonrisa breve—. Además, ya os había visto en la cena de Navidad, un par de sillas más allá de Vidal. Vi quién defendió a su gente y quién se miró el reloj.
+—Delante de mí. El lunes pidió su cabeza por indisciplinado. —Beatriz esbozó una sonrisa breve—. Además, a ese administrativo tuyo, ya lo tenía calado, me crucé con él en una cena de Navidad, un par de sillas más allá de Vidal. Alguien peleaba por su gente mientras otros miraban la hora.
 
-Gema soltó el aire de golpe y se le escapó una risa.
+Gema soltó el aire de golpe y se le escapó una risa reviosa.
 
 —Aquel viernes lo sacaron adelante entre todos, los de aquí y los de Getafe. David se dejó la piel allí con Carlos y Pilar.
 
@@ -266,7 +266,7 @@ Gema puso un vaso bajo la máquina y pulsó el botón. Beatriz esperaba a su lad
 
 —Mis ingenieros me trajeron los informes y me explicaron las cifras. Pero había algo que no me cuadraba. Les dije: «Aquí hay algo raro. Seguid buscando».
 
-—¿Y qué encontraron?
+—¿Encontraron algo raro?
 
 —Cuatro personas de tu equipo siguieron trabajando después de llegar a su objetivo, sabiendo que el año que viene les pedirían más. Porque el equipo lo necesitaba.
 
@@ -276,13 +276,11 @@ Gema recogió el primer vaso antes de que la máquina terminara de zumbar.
 
 —¿Lo sabías?
 
-—Claro que lo sabía. Aun así, quisieron terminarlo.
-
 Gema sonrió.
 
-—Son maravillosos.
+—Claro. Son un grupo maravilloso.
 
-—Eso me han dicho. Uno de mis ingenieros llamó para preguntar por una operación. Le contestaron que querían cerrar el mes entre todos. Pensó que había entendido mal y llamó a otra persona.
+—Uno de mis ingenieros llamó para preguntar por una operación. Le contestaron que querían cerrar el mes entre todos. Pensó que había entendido mal y llamó a otra persona.
 
 —¿Y qué le dijo?
 
@@ -314,9 +312,9 @@ Gema esperó a que doblara la esquina.
 
 Beatriz sonrió y cogió el segundo café.
 
-—En tu presentación las previsiones estaban redondeadas. La mayoría de los informes que me pasan traen decimales hasta para adivinar qué pasará dentro de tres años.
+—En tu presentación las previsiones estaban redondeadas. La mayoría de los informes que me pasan traen decimales hasta llenar todo el espacio disponible.
 
-—Manías de mi tío. Dice que poner tantos decimales solo sirve para disimular que no sabemos tanto.
+—Manías de inculcó mi tío. Dice que poner tantos decimales solo sirve para disimular que no sabemos tanto.
 
 Beatriz probó el café y asintió.
 
@@ -330,7 +328,7 @@ Gema sonrió, todavía con el pulso rápido.
 
 —¿Y si hay problemas?
 
-—También. Pero espero que cuando me llames con uno traigas alguna idea para resolverlo. Yo haré lo mismo.
+—OK. Pero espero que cuando me llames con uno traigas alguna idea para resolverlo. Yo haré lo mismo.
 
 Gema cogió el vaso otra vez. Esta vez pudo beber.
 
@@ -338,7 +336,7 @@ Gema cogió el vaso otra vez. Esta vez pudo beber.
 
 —Dime.
 
-—¿Qué quieres? ¿Qué necesitas? ¿Un puesto más alto?, ¿más responsabilidad?, ¿más sueldo?, ¿cambiar algo de aquí?
+—¿Qué quieres? ¿Qué necesitas? ¿Un puesto más alto?, ¿más responsabilidad?, ¿más sueldo?, ¿cambiar algo de aquí? Entiéndelo bien, qué quieres para ti. Seguro que ya me darás la tabarra con lo que quieres para tus chicos.
 
 Gema la miró.
 
@@ -380,6 +378,6 @@ Gema se rio, algo colorada.
 
 Se despidió de Gema y dio unos pasos hacia la salida. Antes de llegar a la puerta, se volvió.
 
-—Ah, por cierto, David: vete al infierno.
+—Ah, por cierto, David, esperó unos segudos... -"vete al infierno".
 
 David se quedó mirándola. Beatriz salió riéndose.

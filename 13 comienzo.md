@@ -26,9 +26,9 @@ Elena corrigió las entradas y comprobó el total. Esta vez cuadraba. David se q
 
 —De nada.
 
-—Puedes quedarte ahí mientras termino. Solo por si acaso.
+—Puedes quedarte ahí mientras termino. Solo por si acaso, no te confundas. -"dijo sonriendo"
 
-David arrastró una silla y se sentó a su lado.
+David arrastró una silla y se sentó a su lado. Me quedo un rato, pero sólo por si acaso.
 
 ***
 
@@ -108,7 +108,7 @@ Aquella noche, en casa, David abrió el cuaderno del seminario que había salvad
 
 Lo vio al instante. Era un cambio de variable elemental. Sonrió, cerró el cuaderno y lo dejó en la estantería.
 
-Luego cogió el móvil, buscó el número antiguo de Marta entre sus notas y le escribió desde el número nuevo: «Tenías razón. No todo el mundo quiere lo mismo. Estoy bien».
+Luego cogió el móvil, buscó el número antiguo de Marta entre sus notas y le escribió desde el número nuevo: «Tenías razón. No todo el mundo quiere lo mismo. Estoy bien, estoy aprendiendo».
 
 ***
 
@@ -234,7 +234,7 @@ Enrique bebió un poco de vino. David miró hacia la puerta. Todavía faltaban u
 
 —Eso también podría significar que te has vuelto tonto del todo.
 
-—Sí. Lo he pensado. Me gusta bastante más que lo de antes.
+—Sí. Lo he pensado. Pero me gusta, nunca he sido tan feliz y tenido tanta paz.
 
 Enrique sonrió.
 
@@ -270,11 +270,11 @@ David sonrió. Enrique dejó la copa y miró el teléfono.
 
 —¿Ya lo conoces?
 
-—Todavía no me lo han presentado.
+—Todavía no me lo ha presentado.
 
 —Entonces ¿cómo sabes que no te gusta?
 
-—Cualquiera que crea estar a la altura de mi ahijada tiene que ser un completo idiota.
+—Cualquiera que crea estar a la altura de mi ahijada es un completo idiota.
 
 —Eso es una tontería. Con ese argumento, tu ahijada no podría tener pareja nunca.
 
@@ -292,7 +292,7 @@ David miró el reloj.
 
 —Desde hace poco.
 
-—Ya era hora.
+—Me alegro por ti.
 
 Enrique dejó el teléfono boca abajo sobre la mesa.
 
@@ -304,9 +304,7 @@ Enrique dejó el teléfono boca abajo sobre la mesa.
 
 —Eso dices tú. Acabas de contarme que odias al novio de tu ahijada sin conocerlo.
 
-—No he dicho que lo odie.
-
-—Todavía.
+—No he dicho que lo odie, todavía.
 
 Enrique se recostó en la silla y lo miró un momento.
 
@@ -314,7 +312,7 @@ Enrique se recostó en la silla y lo miró un momento.
 
 David dejó el vaso sobre la mesa.
 
-—¿Cómo? ¿Qué cosa?
+—¿Cómo? ¿Qué cosa? ¿Cómo es posible? Yo te aprecio como a nadie.
 
 Enrique no contestó. David esperó, buscando alguna señal de broma, pero el viejo había bajado los ojos a la copa con una sombra de sonrisa.
 
