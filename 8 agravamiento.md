@@ -64,7 +64,7 @@ Otra vez, pensó. Aquello iba a peor.
 
 ***
 
-Al salir del trabajo entró en una taberna del barrio. Se sentó solo, junto a la ventana, y pidió un vaso de agua. En la televisión sin sonido hablaba un hombre delante de un edificio oficial. David intentó repasar en orden lo que había hecho por la tarde, pero las horas de la oficina se le confundían. Apoyó los codos en la mesa y se apretó los ojos con los dedos.
+Al salir del trabajo caminó un rato sin rumbo para despejarse. El frío empezó a calarle y entró en una taberna del barrio. Se sentó solo, junto a la ventana, y pidió una infusión. En la televisión sin sonido hablaba un hombre delante de un edificio oficial. David intentó repasar en orden lo que había hecho por la tarde, pero las horas de la oficina se le confundían. Apoyó los codos en la mesa y se apretó los ojos con los dedos.
 
 —Vaya cara —dijo alguien.
 
@@ -94,7 +94,7 @@ El camarero trajo un café y una copa pequeña de vino. Enrique esperó a que se
 
 —Claro. Y yo salgo en bici para ir a por el pan.
 
-David apretó los labios y volvió a mirar el vaso de agua.
+David apretó los labios y volvió a mirar la taza.
 
 —He dormido mal. Eso es todo.
 
@@ -102,7 +102,7 @@ David apretó los labios y volvió a mirar el vaso de agua.
 
 —En la oficina todo bien.
 
-—Estupendo. Entonces quédate ahí mirando el agua, que yo leo un rato.
+—Estupendo. Entonces quédate ahí mirando la infusión, que yo leo un rato.
 
 Pasaron unos segundos en silencio. Enrique pasó una página despacio.
 
@@ -118,19 +118,19 @@ Enrique dobló el periódico y lo dejó junto a la copa.
 
 —Ya. Eso ya no suena a dormir mal.
 
-David giró el vaso entre los dedos sin beber.
+David giró la taza entre los dedos sin beber.
 
 —Con quince años entré en la universidad —dijo en voz baja—. Antes de los treinta cerraba operaciones de millones en una multinacional. Nunca tenía que apuntar nada. Todo me resultaba fácil. Luego empecé a fallar. Olvidaba nombres, tardaba horas en seguir cálculos que había hecho yo mismo. Un día me desmayé delante de mi equipo. Dejé la empresa, perdí buena parte de lo que tenía ahorrado y acabé encerrado en casa. —Se pasó una mano por la cara—. Me estoy volviendo tonto, Enrique.
 
-Enrique escuchaba sin interrumpirlo. David bebió un sorbo de agua.
+Enrique escuchaba sin interrumpirlo. David dio un sorbo a la infusión.
 
 —Y ahora esto. Mi jefa me ha preguntado por una factura que acababa de revisar, la tenía abierta delante de las narices y me he quedado en blanco.
 
-—¿Con tus otros compañeros también te has quedado en blanco?
+—¿Con tus otros compañeros también te quedas en blanco?
 
 —No. Con Rafa o con Elena no. Pero ellos no son mis jefes.
 
-David soltó el vaso sobre la mesa.
+David dejó la taza sobre la mesa.
 
 —El otro día vino a dejarme una infusión y tiré el bolígrafo al suelo. Al agacharme me di con el borde de la mesa en la cabeza. Hoy con la factura, lo mismo. Ayer salí con ella a la cena de dirección (defendió a todo su equipo sin levantar la voz) y después caminamos un rato. Hasta cuando llegó su taxi me costó despedirme a tiempo. No sé, quizá me estoy volviendo más torpe de lo que pensaba.
 
