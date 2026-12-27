@@ -308,7 +308,7 @@ Elena salió con el portátil bajo el brazo, el puño apretado y la cara de habe
 
 —¡Me has salvado la vida! Muchas gracias.
 
-David se quedó inmóvil un instante. Cuando ella lo soltó, volvió a dejar el bolígrafo sobre la mesa.
+David se quedó inmóvil un instante. Cuando ella lo soltó, dejó el bolígrafo sobre la mesa.
 
 —Solo eran unos números.
 
