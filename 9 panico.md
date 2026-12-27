@@ -6,7 +6,7 @@ David llamó a primera hora al número de la servilleta. Le atendió una secreta
 
 —Me llamo David. Enrique me dio este teléfono.
 
-—Ah, el ciclista profesional —dijo ella.
+—Sí, el ciclista profesional me avisó que llamarías —dijo ella.
 
 Le preguntó si podía acercarse al hospital esa misma mañana con todas las pruebas que tuviera.
 
@@ -104,7 +104,7 @@ Unos días después de la angiografía, David avisó otra vez en la oficina y vo
 
 David se inclinó hacia la pantalla.
 
-—¿Por eso no puedo pensar?
+—¿Por eso no puedo pensar bien?
 
 —Es muy posible. También explicaría el soplo y los demás síntomas.
 

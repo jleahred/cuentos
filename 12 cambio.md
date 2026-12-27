@@ -392,7 +392,7 @@ Gema dejó el vaso junto a la máquina.
 
 —¿En otras empresas también?
 
-—Ya te he dicho que no todo eran buenas noticias. —Berta sonrió—. Por supuesto, tendrás un nuevo cargo, un nuevo sueldo y formarás tu propio equipo. Y un consejo: móntate un pequeño grupo de ingenieros, tu guardia pretoriana. Si les marcas el rumbo hacen maravillas; solos se pierden entre modelos y decimales. Lo difícil no es encontrar gente lista, sino a alguien que sepa señalarles el camino. Pero dime qué necesitas. Y qué quieres tú, Gema. No hace falta que me contestes hoy.
+—Ya te he dicho que no todo eran buenas noticias. —Berta sonrió—. Por supuesto, tendrás un nuevo cargo, un nuevo sueldo y formarás tu propio equipo. Te recomiendo unos cuantos ingenieros: tu guardia pretoriana. Tú procura que resuelvan los problemas que hacen falta; tienden a perderse entre modelos y números. Pero dime qué necesitas. Y qué quieres tú, Gema. No hace falta que me contestes hoy.
 
 David salió del pasillo con una carpeta en la mano. Al verlas, se acercó a Gema, le dio un beso y dejó la carpeta junto a su café.
 
