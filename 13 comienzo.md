@@ -4,29 +4,27 @@ Elena llevaba un rato mirando la pantalla con el ceño fruncido, pendiente del r
 
 —¿Qué pasa?
 
-—Estoy intentando cuadrar esto. El total del mes no coincide con las facturas.
+—Esta tarde tengo una cena importante con mi chico y no consigo cerrar esto —dijo Elena—. El programa nuevo ya avisa en cuanto algo no cuadra, que está fenomenal, pero la factura que nos ha mandado el transportista viene en un PDF hecho un desastre. Me marca cuatro mil ochocientos treinta y seis con cincuenta de más. Si tengo que meter el desglose entero a mano para ver de dónde salen, voy a llegar tarde a la cena.
 
-David miró la hoja. Ella señaló dos columnas.
+David se inclinó sobre la mesa. En una mitad de la pantalla estaba el aviso del sistema, con los envíos de las dos sedes ya ordenados; en la otra, un listado interminable del proveedor.
 
-—Faltan cuatro mil ochocientos treinta y seis con cincuenta.
+Repasó las líneas con la vista, cogió un bolígrafo y señaló tres importes en el PDF.
 
-Él repasó las cifras, cogió un bolígrafo y señaló tres importes.
+—Estos tres suman exactamente eso. Son envíos de la semana pasada que ya cobraron en la liquidación anterior; solo les han cambiado la referencia.
 
-—Estos suman exactamente eso. ¿Están también en la otra tabla?
-
-Elena abrió otro archivo. Allí estaban los tres, registrados dos veces.
+Elena abrió el archivo de la semana pasada y comprobó las fechas. Allí estaban los tres, ya facturados.
 
 —¿Lo has sumado de cabeza?
 
 —Sí.
 
-Elena corrigió las entradas y comprobó el total. Esta vez cuadraba. David se quedó mirando la pantalla un momento. Hacía meses que no podía retener una columna entera de cifras mientras buscaba combinaciones en ella. No había tenido que esforzarse: los números habían encajado solos.
+Elena anotó las referencias en un correo de reclamación y cerró el archivo. David se quedó mirando la pantalla un momento. Hacía meses que no podía retener una columna entera de cifras mientras buscaba combinaciones en ella. No había tenido que esforzarse: los números habían encajado solos.
 
-—Gracias —dijo Elena, soltando el aire—. Me acabas de salvar la cena con mi chico.
+—Gracias —dijo Elena, soltando el aire—. Me acabas de salvar la noche.
 
 —De nada.
 
-Elena apagó el ordenador y cogió sus cosas. David se asomó al despacho de Gema.
+Elena apagó el ordenador y cogió sus cosas. Antes de implantar el programa en las dos sedes, a esa hora todavía habría habido alguien peleándose con las rutas del día siguiente; ahora la oficina estaba casi vacía. David se asomó al despacho de Gema.
 
 —¿Te queda mucho?
 
@@ -34,7 +32,7 @@ Elena apagó el ordenador y cogió sus cosas. David se asomó al despacho de Gem
 
 —¿Con dos correos?
 
-—Nunca se sabe. Siempre viene bien tener un genio al lado, por si acaso —dijo ella sin apartar la vista de la pantalla—. No te confundas.
+—Siempre viene bien tener un ingeniero listo cerca —dijo sin apartar la vista de la pantalla—. Y guapo —añadió susurrando—. Por si acaso, nunca se sabe.
 
 David arrastró una silla y se sentó a su lado.
 
@@ -110,9 +108,9 @@ Un par de noches después estaban cenando en casa de David. Él había preparado
 
 —Eso no va a pasar.
 
-—¿Y para las dos sedes? —preguntó David.
+—¿Y para el siguiente paso? —preguntó David.
 
-—A Carlos al frente de Getafe y presupuesto para jubilar de una vez el programa viejo y levantar un sistema en condiciones, a partir del que montaste tú allí. Si quiere que después coordine el resto de España, tenemos que empezar por ahí.
+—Confirmar a Carlos al frente de Getafe y presupuesto para convertir el programa que ya estamos usando en las dos sedes en un sistema en condiciones para el resto de España. Solo con haberlo puesto en marcha aquí y en Getafe ya salimos a nuestra hora; imagínate cuando jubilemos del todo el viejo.
 
 —Eso es más trabajo.
 
@@ -194,7 +192,7 @@ El camarero se acercó. Saludó a Enrique y preguntó a David si quería algo. �
 
 —¿Qué tal la cabeza? —preguntó Enrique cuando se quedaron solos.
 
-—Bien. El otro día sumé tres facturas de un vistazo y hoy me he acordado de que tenía que comprar pan antes de salir de casa.
+—Bien. El otro día cuadré una factura de un vistazo y hoy me he acordado de que tenía que comprar pan antes de salir de casa.
 
 —¿Y lo has comprado?
 
@@ -328,7 +326,7 @@ David dejó el vaso sobre la mesa.
 
 —¿Todavía no lo sabes?
 
-David lo miró. Enrique le mantuvo la mirada con gesto muy serio.
+David lo miró sin entender. Enrique bajó la vista hacia su copa, conteniendo una sonrisa.
 
 —Perdonad el retraso —dijo Gema al llegar a la mesa.
 
